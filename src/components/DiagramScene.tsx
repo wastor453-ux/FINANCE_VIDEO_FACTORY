@@ -3,6 +3,7 @@ import { useCurrentFrame } from "remotion";
 import { useLook, withAlpha } from "../style/StyleContext";
 import { Beat, findEvent, local } from "./common";
 import { Stage, useGlass, exitOf, SourceTile } from "./stage";
+import { localWindows, pick, windowP } from "../motion/cues.mjs";
 import { eased, lerp } from "../motion/math.mjs";
 import { textOn } from "../motion/color.mjs";
 
@@ -34,10 +35,9 @@ export const DiagramScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   const settle = eased(l.pack, build.ease, frame, firstStart - Math.round(l.fps * 0.5), firstStart + Math.round(l.fps * 0.1));
   const title = content.headline ?? beat.onScreenText[0];
   const titleP = eased(l.pack, "ease-out", frame, Math.max(0, firstStart - Math.round(l.fps * 0.45)), firstStart);
-  const dur = build.endFrame - build.startFrame, win = dur * 0.6, off = n > 1 ? (dur - win) / (n - 1) : 0;
-  const prog = (i: number) => perItem ? eased(l.pack, itemEvs[i].ease, frame, itemEvs[i].startFrame, itemEvs[i].endFrame) : eased(l.pack, build.ease, frame, build.startFrame + i * off, build.startFrame + i * off + win);
+  const wins = localWindows(l.pack, beat, l.fps), prog = (i: number) => windowP(l.pack, pick(wins, "item", i), frame);
   // arrow into item i: draws first, then the node settles (per-item) or follows the stagger
-  const arrowP = (i: number) => perItem ? Math.min(1, prog(i) * 1.7) : eased(l.pack, build.ease, frame, build.startFrame + i * off, build.startFrame + i * off + win * 0.5);
+  const arrowP = (i: number) => perItem ? Math.min(1, prog(i) * 1.7) : windowP(l.pack, pick(wins, "arrow", i), frame);
   const nodeP = (i: number) => perItem && i > 0 ? Math.max(0, (prog(i) - 0.3) / 0.7) : prog(i);
 
   const chip = (i: number, size: number, p: number): React.ReactNode => (

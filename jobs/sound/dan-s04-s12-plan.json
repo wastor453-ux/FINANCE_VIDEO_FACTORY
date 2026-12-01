@@ -1,0 +1,5111 @@
+{
+  "schema_version": "2.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 14628,
+  "style": {
+    "packId": "owner-pale-glass",
+    "background": "cool-blue-fog"
+  },
+  "scenes": [
+    {
+      "id": "S04",
+      "startFrame": 0,
+      "endFrame": 1412,
+      "beats": [
+        {
+          "id": "S04B1",
+          "startFrame": 0,
+          "endFrame": 385,
+          "mode": "process_flow",
+          "purpose": "Here's the design that makes it work.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 6,
+              "endFrame": 36,
+              "holdUntilFrame": 385,
+              "exitFrame": 385,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 0,
+                "word": "Here's",
+                "startMs": 320,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 89,
+              "endFrame": 119,
+              "holdUntilFrame": 385,
+              "exitFrame": 385,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 7,
+                "word": "One",
+                "startMs": 3110,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 143,
+              "endFrame": 173,
+              "holdUntilFrame": 385,
+              "exitFrame": 385,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 11,
+                "word": "a",
+                "startMs": 4890,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 224,
+              "endFrame": 254,
+              "holdUntilFrame": 385,
+              "exitFrame": 385,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 3
+              },
+              "anchor": {
+                "wordIndex": 20,
+                "word": "a",
+                "startMs": 7600,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e5",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 0,
+              "endFrame": 180,
+              "holdUntilFrame": 180,
+              "exitFrame": 385,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Here's the design that makes it work"
+              },
+              {
+                "label": "One bot in charge"
+              },
+              {
+                "label": "A few bots with a single job"
+              },
+              {
+                "label": "A rule for passing work along"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S04B2",
+          "startFrame": 385,
+          "endFrame": 605,
+          "mode": "annotation_callout",
+          "purpose": "The bot in charge is the chief of staff.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 389,
+              "endFrame": 398,
+              "holdUntilFrame": 605,
+              "exitFrame": 605,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 398,
+              "endFrame": 413,
+              "holdUntilFrame": 455,
+              "exitFrame": 605,
+              "ease": "ease-out",
+              "params": {
+                "words": 3
+              },
+              "anchor": {
+                "wordIndex": 35,
+                "word": "Everything",
+                "startMs": 13390,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 413,
+              "endFrame": 431,
+              "holdUntilFrame": 605,
+              "exitFrame": 605,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 36,
+                "word": "routes",
+                "startMs": 13900,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 413,
+              "endFrame": 593,
+              "holdUntilFrame": 593,
+              "exitFrame": 605,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Everything routes through",
+                "mark": "routes through"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S04B3",
+          "startFrame": 605,
+          "endFrame": 906,
+          "mode": "annotation_callout",
+          "purpose": "Keep each bot narrow.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 605,
+              "endFrame": 614,
+              "holdUntilFrame": 906,
+              "exitFrame": 906,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 605,
+              "endFrame": 620,
+              "holdUntilFrame": 671,
+              "exitFrame": 906,
+              "ease": "ease-out",
+              "params": {
+                "words": 4
+              },
+              "anchor": {
+                "wordIndex": 51,
+                "word": "Keep",
+                "startMs": 20310,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 629,
+              "endFrame": 647,
+              "holdUntilFrame": 906,
+              "exitFrame": 906,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 53,
+                "word": "bot",
+                "startMs": 21100,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 629,
+              "endFrame": 809,
+              "holdUntilFrame": 809,
+              "exitFrame": 906,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Keep each bot narrow",
+                "mark": "bot narrow"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S04B4",
+          "startFrame": 906,
+          "endFrame": 1284,
+          "mode": "process_flow",
+          "purpose": "The handoff is the part most people skip.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 906,
+              "endFrame": 936,
+              "holdUntilFrame": 1284,
+              "exitFrame": 1284,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 75,
+                "word": "The",
+                "startMs": 30340,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 994,
+              "endFrame": 1024,
+              "holdUntilFrame": 1284,
+              "exitFrame": 1284,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 83,
+                "word": "When",
+                "startMs": 33250,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 1039,
+              "endFrame": 1069,
+              "holdUntilFrame": 1284,
+              "exitFrame": 1284,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 87,
+                "word": "the",
+                "startMs": 34770,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 1039,
+              "endFrame": 1197,
+              "holdUntilFrame": 1284,
+              "exitFrame": 1284,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "vertical",
+          "content": {
+            "items": [
+              {
+                "label": "The handoff is the part most people skip"
+              },
+              {
+                "label": "When something urgent lands"
+              },
+              {
+                "label": "The mail bot flags the chief of staff"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S04B5",
+          "startFrame": 1284,
+          "endFrame": 1412,
+          "mode": "annotation_callout",
+          "purpose": "By the time you see it, the work has a slot.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 1288,
+              "endFrame": 1297,
+              "holdUntilFrame": 1412,
+              "exitFrame": 1412,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 1297,
+              "endFrame": 1312,
+              "holdUntilFrame": 1412,
+              "exitFrame": 1412,
+              "ease": "ease-out",
+              "params": {
+                "words": 3
+              },
+              "anchor": {
+                "wordIndex": 118,
+                "word": "You",
+                "startMs": 43380,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 1314,
+              "endFrame": 1332,
+              "holdUntilFrame": 1412,
+              "exitFrame": 1412,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 119,
+                "word": "don't",
+                "startMs": 43940,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 1284,
+              "endFrame": 1347,
+              "holdUntilFrame": 1412,
+              "exitFrame": 1412,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "You don't discover",
+                "mark": "don't discover"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "startFrame": 1412,
+      "endFrame": 3238,
+      "beats": [
+        {
+          "id": "S05B1",
+          "startFrame": 1412,
+          "endFrame": 1533,
+          "mode": "hero_number",
+          "purpose": "Say your inbox eats two hours a day.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [
+            {
+              "label": "Hours a week",
+              "value": 10,
+              "unit": "hours",
+              "source": "McKinsey Global Institute, Capturing business value with social technologies, November 2012",
+              "asOf": "2026",
+              "claimId": "C05"
+            }
+          ],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "count_up",
+              "role": "primary",
+              "startFrame": 1416,
+              "endFrame": 1440,
+              "holdUntilFrame": 1533,
+              "exitFrame": 1533,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 9,
+                "word": "ten",
+                "startMs": 48340,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 1412,
+              "endFrame": 1485,
+              "holdUntilFrame": 1533,
+              "exitFrame": 1533,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "number",
+          "transitionIn": {
+            "type": "clean_wipe",
+            "startFrame": 1412,
+            "endFrame": 1427
+          }
+        },
+        {
+          "id": "S05B2",
+          "startFrame": 1533,
+          "endFrame": 1696,
+          "mode": "hero_number",
+          "purpose": "Over fifty working weeks, that's five hundred hours a year.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [
+            {
+              "label": "Hours a year",
+              "value": 500,
+              "unit": "hours",
+              "source": "McKinsey Global Institute, Capturing business value with social technologies, November 2012",
+              "asOf": "2026",
+              "claimId": "C05"
+            }
+          ],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "count_up",
+              "role": "primary",
+              "startFrame": 1537,
+              "endFrame": 1561,
+              "holdUntilFrame": 1696,
+              "exitFrame": 1696,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 18,
+                "word": "five",
+                "startMs": 51350,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 1537,
+              "endFrame": 1696,
+              "holdUntilFrame": 1696,
+              "exitFrame": 1696,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "number"
+        },
+        {
+          "id": "S05B3",
+          "startFrame": 1696,
+          "endFrame": 2069,
+          "mode": "annotation_callout",
+          "purpose": "Now give the morning to two bots.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 1696,
+              "endFrame": 1705,
+              "holdUntilFrame": 2069,
+              "exitFrame": 2069,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 1696,
+              "endFrame": 1711,
+              "holdUntilFrame": 1789,
+              "exitFrame": 2069,
+              "ease": "ease-out",
+              "params": {
+                "words": 7
+              },
+              "anchor": {
+                "wordIndex": 29,
+                "word": "Now",
+                "startMs": 56680,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 1729,
+              "endFrame": 1747,
+              "holdUntilFrame": 2069,
+              "exitFrame": 2069,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 34,
+                "word": "two",
+                "startMs": 57780,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 1729,
+              "endFrame": 1909,
+              "holdUntilFrame": 1909,
+              "exitFrame": 2069,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Now give the morning to two bots",
+                "mark": "two bots"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S05B4",
+          "startFrame": 2069,
+          "endFrame": 2202,
+          "mode": "annotation_callout",
+          "purpose": "Every Monday, add a view for the whole week, so the brief shows the week, not just the day",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 2073,
+              "endFrame": 2082,
+              "holdUntilFrame": 2202,
+              "exitFrame": 2202,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 2082,
+              "endFrame": 2097,
+              "holdUntilFrame": 2175,
+              "exitFrame": 2202,
+              "ease": "ease-out",
+              "params": {
+                "words": 7
+              },
+              "anchor": {
+                "wordIndex": 68,
+                "word": "add",
+                "startMs": 69530,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 2107,
+              "endFrame": 2125,
+              "holdUntilFrame": 2202,
+              "exitFrame": 2202,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 73,
+                "word": "whole",
+                "startMs": 70360,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 2069,
+              "endFrame": 2202,
+              "holdUntilFrame": 2202,
+              "exitFrame": 2202,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Add a view for the whole week",
+                "mark": "whole week"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S05B5",
+          "startFrame": 2202,
+          "endFrame": 2347,
+          "mode": "process_flow",
+          "purpose": "Keep it under one page.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 2202,
+              "endFrame": 2232,
+              "holdUntilFrame": 2347,
+              "exitFrame": 2347,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 85,
+                "word": "Keep",
+                "startMs": 73530,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 2247,
+              "endFrame": 2277,
+              "holdUntilFrame": 2347,
+              "exitFrame": 2347,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 90,
+                "word": "A",
+                "startMs": 75030,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 2287,
+              "endFrame": 2317,
+              "holdUntilFrame": 2347,
+              "exitFrame": 2347,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 95,
+                "word": "A",
+                "startMs": 76350,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 2202,
+              "endFrame": 2347,
+              "holdUntilFrame": 2347,
+              "exitFrame": 2347,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "chevron",
+          "content": {
+            "items": [
+              {
+                "label": "Keep it under one page"
+              },
+              {
+                "label": "A short brief gets read"
+              },
+              {
+                "label": "A long one gets skipped"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S05B6",
+          "startFrame": 2347,
+          "endFrame": 2541,
+          "mode": "annotation_callout",
+          "purpose": "The second bot sorts the mail and drafts replies in your voice, using the messages you alr",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 2347,
+              "endFrame": 2356,
+              "holdUntilFrame": 2541,
+              "exitFrame": 2541,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 2351,
+              "endFrame": 2366,
+              "holdUntilFrame": 2453,
+              "exitFrame": 2541,
+              "ease": "ease-out",
+              "params": {
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 101,
+                "word": "second",
+                "startMs": 78500,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 2401,
+              "endFrame": 2419,
+              "holdUntilFrame": 2541,
+              "exitFrame": 2541,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 107,
+                "word": "drafts",
+                "startMs": 80180,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 2347,
+              "endFrame": 2527,
+              "holdUntilFrame": 2527,
+              "exitFrame": 2541,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "Second bot sorts the mail and drafts replies",
+                "mark": "drafts replies"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S05B7",
+          "startFrame": 2541,
+          "endFrame": 2729,
+          "mode": "process_flow",
+          "purpose": "Feed it twenty messages you sent and liked, and tell it the ones you would never send.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 2541,
+              "endFrame": 2571,
+              "holdUntilFrame": 2729,
+              "exitFrame": 2729,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 121,
+                "word": "Feed",
+                "startMs": 84820,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 2617,
+              "endFrame": 2647,
+              "holdUntilFrame": 2729,
+              "exitFrame": 2729,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 130,
+                "word": "tell",
+                "startMs": 87380,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 2669,
+              "endFrame": 2699,
+              "holdUntilFrame": 2729,
+              "exitFrame": 2729,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 138,
+                "word": "That's",
+                "startMs": 89270,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 2541,
+              "endFrame": 2721,
+              "holdUntilFrame": 2721,
+              "exitFrame": 2729,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Feed it twenty messages you sent and liked"
+              },
+              {
+                "label": "Tell it the ones you would never send"
+              },
+              {
+                "label": "That's how it learns your voice"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S05B8",
+          "startFrame": 2729,
+          "endFrame": 2938,
+          "mode": "annotation_callout",
+          "purpose": "For the first few weeks, it only drafts.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 2729,
+              "endFrame": 2738,
+              "holdUntilFrame": 2938,
+              "exitFrame": 2938,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 2729,
+              "endFrame": 2744,
+              "holdUntilFrame": 2831,
+              "exitFrame": 2938,
+              "ease": "ease-out",
+              "params": {
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 144,
+                "word": "For",
+                "startMs": 91100,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 2765,
+              "endFrame": 2783,
+              "holdUntilFrame": 2938,
+              "exitFrame": 2938,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 150,
+                "word": "only",
+                "startMs": 92300,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 2765,
+              "endFrame": 2938,
+              "holdUntilFrame": 2938,
+              "exitFrame": 2938,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "For the first few weeks, it only drafts",
+                "mark": "only drafts"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S05B9",
+          "startFrame": 2938,
+          "endFrame": 3131,
+          "mode": "annotation_callout",
+          "purpose": "Over time the drafts need fewer edits.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 2938,
+              "endFrame": 2947,
+              "holdUntilFrame": 3131,
+              "exitFrame": 3131,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 2938,
+              "endFrame": 2953,
+              "holdUntilFrame": 3031,
+              "exitFrame": 3131,
+              "ease": "ease-out",
+              "params": {
+                "words": 7
+              },
+              "anchor": {
+                "wordIndex": 169,
+                "word": "Over",
+                "startMs": 98060,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 2978,
+              "endFrame": 2996,
+              "holdUntilFrame": 3131,
+              "exitFrame": 3131,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 174,
+                "word": "fewer",
+                "startMs": 99400,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 2978,
+              "endFrame": 3131,
+              "holdUntilFrame": 3131,
+              "exitFrame": 3131,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Over time the drafts need fewer edits",
+                "mark": "fewer edits"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S05B10",
+          "startFrame": 3131,
+          "endFrame": 3238,
+          "mode": "process_flow",
+          "purpose": "You open one short list of decisions, not a full inbox to process.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 3131,
+              "endFrame": 3155,
+              "holdUntilFrame": 3238,
+              "exitFrame": 3238,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 191,
+                "word": "You",
+                "startMs": 104490,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 3184,
+              "endFrame": 3208,
+              "holdUntilFrame": 3238,
+              "exitFrame": 3238,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 198,
+                "word": "not",
+                "startMs": 106550,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 3131,
+              "endFrame": 3238,
+              "holdUntilFrame": 3238,
+              "exitFrame": 3238,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "vertical",
+          "content": {
+            "items": [
+              {
+                "label": "You open one short list of decisions"
+              },
+              {
+                "label": "Not a full inbox to process"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "startFrame": 3238,
+      "endFrame": 5083,
+      "beats": [
+        {
+          "id": "S06B1",
+          "startFrame": 3238,
+          "endFrame": 3484,
+          "mode": "annotation_callout",
+          "purpose": "And here's where it stops being about work.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 3247,
+              "endFrame": 3256,
+              "holdUntilFrame": 3484,
+              "exitFrame": 3484,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 3256,
+              "endFrame": 3271,
+              "holdUntilFrame": 3358,
+              "exitFrame": 3484,
+              "ease": "ease-out",
+              "params": {
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 0,
+                "word": "And",
+                "startMs": 108680,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 3297,
+              "endFrame": 3315,
+              "holdUntilFrame": 3484,
+              "exitFrame": 3484,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 6,
+                "word": "about",
+                "startMs": 110020,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 3297,
+              "endFrame": 3477,
+              "holdUntilFrame": 3477,
+              "exitFrame": 3484,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "And here's where it stops being about work",
+                "mark": "about work"
+              }
+            ]
+          },
+          "transitionIn": {
+            "type": "card_to_chart_zoom",
+            "startFrame": 3238,
+            "endFrame": 3256
+          }
+        },
+        {
+          "id": "S06B2",
+          "startFrame": 3484,
+          "endFrame": 3778,
+          "mode": "annotation_callout",
+          "purpose": "Your people bot remembers the people you meet.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 3484,
+              "endFrame": 3493,
+              "holdUntilFrame": 3778,
+              "exitFrame": 3778,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 3484,
+              "endFrame": 3499,
+              "holdUntilFrame": 3568,
+              "exitFrame": 3778,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 21,
+                "word": "Your",
+                "startMs": 116280,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 3531,
+              "endFrame": 3549,
+              "holdUntilFrame": 3778,
+              "exitFrame": 3778,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 25,
+                "word": "the",
+                "startMs": 117820,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 3531,
+              "endFrame": 3711,
+              "holdUntilFrame": 3711,
+              "exitFrame": 3778,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Your people bot remembers the people",
+                "mark": "the people"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S06B3",
+          "startFrame": 3778,
+          "endFrame": 3950,
+          "mode": "process_flow",
+          "purpose": "Ask it who you met last month that you should introduce to someone, and it answers in one ",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 3778,
+              "endFrame": 3808,
+              "holdUntilFrame": 3950,
+              "exitFrame": 3950,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 46,
+                "word": "Ask",
+                "startMs": 126070,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 3883,
+              "endFrame": 3913,
+              "holdUntilFrame": 3950,
+              "exitFrame": 3950,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 60,
+                "word": "it",
+                "startMs": 129560,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 3778,
+              "endFrame": 3950,
+              "holdUntilFrame": 3950,
+              "exitFrame": 3950,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Ask it who you met last month"
+              },
+              {
+                "label": "It answers in one line"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S06B4",
+          "startFrame": 3950,
+          "endFrame": 4234,
+          "mode": "annotation_callout",
+          "purpose": "For travel, one bot holds your preferences, compares flights and hotels, sends the top thr",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 3968,
+              "endFrame": 3977,
+              "holdUntilFrame": 4234,
+              "exitFrame": 4234,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 3977,
+              "endFrame": 3992,
+              "holdUntilFrame": 4052,
+              "exitFrame": 4234,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 67,
+                "word": "one",
+                "startMs": 132710,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 4006,
+              "endFrame": 4024,
+              "holdUntilFrame": 4234,
+              "exitFrame": 4234,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 70,
+                "word": "your",
+                "startMs": 133660,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 4006,
+              "endFrame": 4186,
+              "holdUntilFrame": 4186,
+              "exitFrame": 4234,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "One bot holds your preferences",
+                "mark": "your preferences"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S06B5",
+          "startFrame": 4234,
+          "endFrame": 4435,
+          "mode": "annotation_callout",
+          "purpose": "Running late, or a flight moves?",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 4234,
+              "endFrame": 4243,
+              "holdUntilFrame": 4435,
+              "exitFrame": 4435,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 4234,
+              "endFrame": 4249,
+              "holdUntilFrame": 4318,
+              "exitFrame": 4435,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 91,
+                "word": "Running",
+                "startMs": 141260,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 4269,
+              "endFrame": 4287,
+              "holdUntilFrame": 4435,
+              "exitFrame": 4435,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 95,
+                "word": "flight",
+                "startMs": 142440,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 4269,
+              "endFrame": 4435,
+              "holdUntilFrame": 4435,
+              "exitFrame": 4435,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "Running late, or a flight moves",
+                "mark": "flight moves"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S06B6",
+          "startFrame": 4435,
+          "endFrame": 4726,
+          "mode": "process_flow",
+          "purpose": "At home, one bot holds the kids' appointments, school events, and sports, and reminds you ",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 4435,
+              "endFrame": 4465,
+              "holdUntilFrame": 4726,
+              "exitFrame": 4726,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 111,
+                "word": "At",
+                "startMs": 147950,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 4465,
+              "endFrame": 4495,
+              "holdUntilFrame": 4726,
+              "exitFrame": 4726,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 113,
+                "word": "one",
+                "startMs": 148730,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 4522,
+              "endFrame": 4552,
+              "holdUntilFrame": 4726,
+              "exitFrame": 4726,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 119,
+                "word": "school",
+                "startMs": 150870,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 4588,
+              "endFrame": 4618,
+              "holdUntilFrame": 4726,
+              "exitFrame": 4726,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 3
+              },
+              "anchor": {
+                "wordIndex": 124,
+                "word": "reminds",
+                "startMs": 153080,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e5",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 4636,
+              "endFrame": 4666,
+              "holdUntilFrame": 4726,
+              "exitFrame": 4726,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 4
+              },
+              "anchor": {
+                "wordIndex": 129,
+                "word": "with",
+                "startMs": 154650,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e6",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 4435,
+              "endFrame": 4615,
+              "holdUntilFrame": 4615,
+              "exitFrame": 4726,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "chevron",
+          "content": {
+            "items": [
+              {
+                "label": "At home"
+              },
+              {
+                "label": "One bot holds the kids' appointments"
+              },
+              {
+                "label": "School events"
+              },
+              {
+                "label": "Reminds you the night before"
+              },
+              {
+                "label": "With the time"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S06B7",
+          "startFrame": 4726,
+          "endFrame": 4901,
+          "mode": "annotation_callout",
+          "purpose": "The family bot can even fill out forms when you ask, and it gets your okay before it submi",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 4726,
+              "endFrame": 4735,
+              "holdUntilFrame": 4901,
+              "exitFrame": 4901,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 4733,
+              "endFrame": 4748,
+              "holdUntilFrame": 4835,
+              "exitFrame": 4901,
+              "ease": "ease-out",
+              "params": {
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 139,
+                "word": "family",
+                "startMs": 157900,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 4779,
+              "endFrame": 4797,
+              "holdUntilFrame": 4901,
+              "exitFrame": 4901,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 145,
+                "word": "forms",
+                "startMs": 159440,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 4726,
+              "endFrame": 4901,
+              "holdUntilFrame": 4901,
+              "exitFrame": 4901,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Family bot can even fill out forms when",
+                "mark": "forms when"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S06B8",
+          "startFrame": 4901,
+          "endFrame": 5083,
+          "mode": "process_flow",
+          "purpose": "None of these bots decide for you.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 4901,
+              "endFrame": 4925,
+              "holdUntilFrame": 5083,
+              "exitFrame": 5083,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 158,
+                "word": "None",
+                "startMs": 163510,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 4977,
+              "endFrame": 5001,
+              "holdUntilFrame": 5083,
+              "exitFrame": 5083,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 165,
+                "word": "They",
+                "startMs": 166030,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 5005,
+              "endFrame": 5029,
+              "holdUntilFrame": 5083,
+              "exitFrame": 5083,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 167,
+                "word": "they",
+                "startMs": 166950,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 5029,
+              "endFrame": 5053,
+              "holdUntilFrame": 5083,
+              "exitFrame": 5083,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 3
+              },
+              "anchor": {
+                "wordIndex": 170,
+                "word": "the",
+                "startMs": 168140,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e5",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 4901,
+              "endFrame": 5081,
+              "holdUntilFrame": 5081,
+              "exitFrame": 5083,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "vertical",
+          "content": {
+            "items": [
+              {
+                "label": "None of these bots decide"
+              },
+              {
+                "label": "They remember"
+              },
+              {
+                "label": "They remind"
+              },
+              {
+                "label": "The decision stays yours"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "startFrame": 5083,
+      "endFrame": 6452,
+      "beats": [
+        {
+          "id": "S07B1",
+          "startFrame": 5083,
+          "endFrame": 5315,
+          "mode": "annotation_callout",
+          "purpose": "Now scale it.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 5089,
+              "endFrame": 5098,
+              "holdUntilFrame": 5315,
+              "exitFrame": 5315,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 5098,
+              "endFrame": 5113,
+              "holdUntilFrame": 5146,
+              "exitFrame": 5315,
+              "ease": "ease-out",
+              "params": {
+                "words": 2
+              },
+              "anchor": {
+                "wordIndex": 0,
+                "word": "Now",
+                "startMs": 170060,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 5113,
+              "endFrame": 5131,
+              "holdUntilFrame": 5315,
+              "exitFrame": 5315,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 0,
+                "word": "Now",
+                "startMs": 170060,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 5113,
+              "endFrame": 5293,
+              "holdUntilFrame": 5293,
+              "exitFrame": 5315,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Now scale",
+                "mark": "Now scale"
+              }
+            ]
+          },
+          "transitionIn": {
+            "type": "shape_mask",
+            "startFrame": 5083,
+            "endFrame": 5101
+          }
+        },
+        {
+          "id": "S07B2",
+          "startFrame": 5315,
+          "endFrame": 5632,
+          "mode": "annotation_callout",
+          "purpose": "Put the team bot in a shared room, where everyone can ask it.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 5315,
+              "endFrame": 5324,
+              "holdUntilFrame": 5632,
+              "exitFrame": 5632,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 5315,
+              "endFrame": 5330,
+              "holdUntilFrame": 5417,
+              "exitFrame": 5632,
+              "ease": "ease-out",
+              "params": {
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 22,
+                "word": "Put",
+                "startMs": 177290,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 5356,
+              "endFrame": 5374,
+              "holdUntilFrame": 5632,
+              "exitFrame": 5632,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 28,
+                "word": "shared",
+                "startMs": 178660,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 5356,
+              "endFrame": 5536,
+              "holdUntilFrame": 5536,
+              "exitFrame": 5632,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "Put the team bot in a shared room",
+                "mark": "shared room"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S07B3",
+          "startFrame": 5632,
+          "endFrame": 5803,
+          "mode": "process_flow",
+          "purpose": "A new hire asks how the team handles refunds.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 5636,
+              "endFrame": 5666,
+              "holdUntilFrame": 5803,
+              "exitFrame": 5803,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 54,
+                "word": "A",
+                "startMs": 188010,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 5708,
+              "endFrame": 5738,
+              "holdUntilFrame": 5803,
+              "exitFrame": 5803,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 61,
+                "word": "The",
+                "startMs": 190410,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 5743,
+              "endFrame": 5773,
+              "holdUntilFrame": 5803,
+              "exitFrame": 5803,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 65,
+                "word": "the",
+                "startMs": 191640,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 5632,
+              "endFrame": 5725,
+              "holdUntilFrame": 5725,
+              "exitFrame": 5803,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "chevron",
+          "content": {
+            "items": [
+              {
+                "label": "A designer asks for the brand rules"
+              },
+              {
+                "label": "The bot answers"
+              },
+              {
+                "label": "The meeting never gets booked"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S07B4",
+          "startFrame": 5803,
+          "endFrame": 6048,
+          "mode": "process_flow",
+          "purpose": "One bot answers the same ten questions all day.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 5803,
+              "endFrame": 5833,
+              "holdUntilFrame": 6048,
+              "exitFrame": 6048,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 70,
+                "word": "One",
+                "startMs": 193570,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 5923,
+              "endFrame": 5953,
+              "holdUntilFrame": 6048,
+              "exitFrame": 6048,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 79,
+                "word": "Another",
+                "startMs": 197560,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 5803,
+              "endFrame": 5983,
+              "holdUntilFrame": 5983,
+              "exitFrame": 6048,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "One bot answers the same ten questions"
+              },
+              {
+                "label": "Another watches the pipeline overnight"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S07B5",
+          "startFrame": 6048,
+          "endFrame": 6246,
+          "mode": "annotation_callout",
+          "purpose": "When the bot gets something wrong, one person fixes it inside the bot, and the whole team ",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 6048,
+              "endFrame": 6057,
+              "holdUntilFrame": 6246,
+              "exitFrame": 6246,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 6048,
+              "endFrame": 6063,
+              "holdUntilFrame": 6132,
+              "exitFrame": 6246,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 91,
+                "word": "When",
+                "startMs": 201740,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 6070,
+              "endFrame": 6088,
+              "holdUntilFrame": 6246,
+              "exitFrame": 6246,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 95,
+                "word": "something",
+                "startMs": 202460,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 6070,
+              "endFrame": 6246,
+              "holdUntilFrame": 6246,
+              "exitFrame": 6246,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "When the bot gets something wrong",
+                "mark": "something wrong"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S07B6",
+          "startFrame": 6246,
+          "endFrame": 6452,
+          "mode": "annotation_callout",
+          "purpose": "That's how a team gets faster without hiring.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 6246,
+              "endFrame": 6255,
+              "holdUntilFrame": 6452,
+              "exitFrame": 6452,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 6246,
+              "endFrame": 6261,
+              "holdUntilFrame": 6348,
+              "exitFrame": 6452,
+              "ease": "ease-out",
+              "params": {
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 112,
+                "word": "That's",
+                "startMs": 208330,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 6291,
+              "endFrame": 6309,
+              "holdUntilFrame": 6452,
+              "exitFrame": 6452,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 118,
+                "word": "without",
+                "startMs": 209820,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 6246,
+              "endFrame": 6414,
+              "holdUntilFrame": 6452,
+              "exitFrame": 6452,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "That's how a team gets faster without hiring",
+                "mark": "without hiring"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "startFrame": 6452,
+      "endFrame": 8504,
+      "beats": [
+        {
+          "id": "S08B1",
+          "startFrame": 6452,
+          "endFrame": 6840,
+          "mode": "process_flow",
+          "purpose": "Now the part that saves you from building bots for everything.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 6456,
+              "endFrame": 6486,
+              "holdUntilFrame": 6840,
+              "exitFrame": 6840,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 2,
+                "word": "part",
+                "startMs": 215320,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 6569,
+              "endFrame": 6599,
+              "holdUntilFrame": 6840,
+              "exitFrame": 6840,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 12,
+                "word": "factory",
+                "startMs": 219100,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 6452,
+              "endFrame": 6594,
+              "holdUntilFrame": 6594,
+              "exitFrame": 6840,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "vertical",
+          "content": {
+            "items": [
+              {
+                "label": "Part that saves you from building bots"
+              },
+              {
+                "label": "Factory novel from nineteen eighty four"
+              }
+            ]
+          },
+          "transitionIn": {
+            "type": "clean_wipe",
+            "startFrame": 6452,
+            "endFrame": 6467
+          }
+        },
+        {
+          "id": "S08B2",
+          "startFrame": 6840,
+          "endFrame": 7023,
+          "mode": "annotation_callout",
+          "purpose": "Every system has one constraint, the single step that limits the whole thing.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 6844,
+              "endFrame": 6853,
+              "holdUntilFrame": 7023,
+              "exitFrame": 7023,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 6853,
+              "endFrame": 6868,
+              "holdUntilFrame": 7023,
+              "exitFrame": 7023,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 36,
+                "word": "Fix",
+                "startMs": 228570,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 6894,
+              "endFrame": 6912,
+              "holdUntilFrame": 7023,
+              "exitFrame": 7023,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 40,
+                "word": "nothing",
+                "startMs": 229920,
+                "confidence": "ok"
+              }
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "Fix anything else and nothing changes",
+                "mark": "nothing changes"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S08B3",
+          "startFrame": 7023,
+          "endFrame": 7318,
+          "mode": "annotation_callout",
+          "purpose": "Picture a five lane road that narrows to one.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 7027,
+              "endFrame": 7036,
+              "holdUntilFrame": 7318,
+              "exitFrame": 7318,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 7036,
+              "endFrame": 7051,
+              "holdUntilFrame": 7120,
+              "exitFrame": 7318,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 51,
+                "word": "Widening",
+                "startMs": 234670,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 7081,
+              "endFrame": 7099,
+              "holdUntilFrame": 7318,
+              "exitFrame": 7318,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 55,
+                "word": "changes",
+                "startMs": 236160,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 7023,
+              "endFrame": 7117,
+              "holdUntilFrame": 7117,
+              "exitFrame": 7318,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Widening the five lanes changes nothing",
+                "mark": "changes nothing"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S08B4",
+          "startFrame": 7318,
+          "endFrame": 7655,
+          "mode": "action_checklist",
+          "purpose": "As reported by the book's summaries, the five steps are simple.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "checklist_build",
+              "role": "primary",
+              "startFrame": 7322,
+              "endFrame": 7343,
+              "holdUntilFrame": 7655,
+              "exitFrame": 7655,
+              "ease": "ease-out",
+              "params": {
+                "item": 0,
+                "words": 3
+              },
+              "anchor": {
+                "wordIndex": 75,
+                "word": "Find",
+                "startMs": 244200,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "checklist_build",
+              "role": "primary",
+              "startFrame": 7426,
+              "endFrame": 7447,
+              "holdUntilFrame": 7655,
+              "exitFrame": 7655,
+              "ease": "ease-out",
+              "params": {
+                "item": 1,
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 83,
+                "word": "Set",
+                "startMs": 247660,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "checklist_build",
+              "role": "primary",
+              "startFrame": 7495,
+              "endFrame": 7516,
+              "holdUntilFrame": 7655,
+              "exitFrame": 7655,
+              "ease": "ease-out",
+              "params": {
+                "item": 2,
+                "words": 2
+              },
+              "anchor": {
+                "wordIndex": 89,
+                "word": "Add",
+                "startMs": 249950,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 7495,
+              "endFrame": 7655,
+              "holdUntilFrame": 7655,
+              "exitFrame": 7655,
+              "ease": "ease-in-out"
+            }
+          ],
+          "content": {
+            "items": [
+              {
+                "label": "Find the constraint"
+              },
+              {
+                "label": "Set everything else to its pace"
+              },
+              {
+                "label": "Add capacity"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S08B5",
+          "startFrame": 7655,
+          "endFrame": 7949,
+          "mode": "annotation_callout",
+          "purpose": "Apply it to your week.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 7655,
+              "endFrame": 7664,
+              "holdUntilFrame": 7949,
+              "exitFrame": 7949,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 7655,
+              "endFrame": 7670,
+              "holdUntilFrame": 7730,
+              "exitFrame": 7949,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 99,
+                "word": "Apply",
+                "startMs": 255310,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 7671,
+              "endFrame": 7689,
+              "holdUntilFrame": 7949,
+              "exitFrame": 7949,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 102,
+                "word": "your",
+                "startMs": 255840,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 7671,
+              "endFrame": 7851,
+              "holdUntilFrame": 7851,
+              "exitFrame": 7949,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Apply it to your week",
+                "mark": "your week"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S08B6",
+          "startFrame": 7949,
+          "endFrame": 8163,
+          "mode": "annotation_callout",
+          "purpose": "Subordinate the rest.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 7949,
+              "endFrame": 7958,
+              "holdUntilFrame": 8163,
+              "exitFrame": 8163,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 7949,
+              "endFrame": 7964,
+              "holdUntilFrame": 8006,
+              "exitFrame": 8163,
+              "ease": "ease-out",
+              "params": {
+                "words": 3
+              },
+              "anchor": {
+                "wordIndex": 127,
+                "word": "Subordinate",
+                "startMs": 265100,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 7964,
+              "endFrame": 7982,
+              "holdUntilFrame": 8163,
+              "exitFrame": 8163,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 128,
+                "word": "the",
+                "startMs": 265560,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 7964,
+              "endFrame": 8144,
+              "holdUntilFrame": 8144,
+              "exitFrame": 8163,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "Subordinate the rest",
+                "mark": "the rest"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S08B7",
+          "startFrame": 8163,
+          "endFrame": 8504,
+          "mode": "process_flow",
+          "purpose": "Only then add capacity, a new bot, a new routine.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 8163,
+              "endFrame": 8193,
+              "holdUntilFrame": 8504,
+              "exitFrame": 8504,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 145,
+                "word": "Only",
+                "startMs": 272230,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 8230,
+              "endFrame": 8260,
+              "holdUntilFrame": 8504,
+              "exitFrame": 8504,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 149,
+                "word": "a",
+                "startMs": 274460,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 8230,
+              "endFrame": 8396,
+              "holdUntilFrame": 8504,
+              "exitFrame": 8504,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Only then add capacity"
+              },
+              {
+                "label": "A new bot, a new routine"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "startFrame": 8504,
+      "endFrame": 9829,
+      "beats": [
+        {
+          "id": "S09B1",
+          "startFrame": 8504,
+          "endFrame": 8596,
+          "mode": "annotation_callout",
+          "purpose": "Money gets its own bot, with its own rule.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 8508,
+              "endFrame": 8517,
+              "holdUntilFrame": 8596,
+              "exitFrame": 8596,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 8517,
+              "endFrame": 8532,
+              "holdUntilFrame": 8592,
+              "exitFrame": 8596,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 9,
+                "word": "It",
+                "startMs": 284020,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 8557,
+              "endFrame": 8575,
+              "holdUntilFrame": 8596,
+              "exitFrame": 8596,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 12,
+                "word": "never",
+                "startMs": 285360,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 8504,
+              "endFrame": 8576,
+              "holdUntilFrame": 8576,
+              "exitFrame": 8596,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "It watches, it never moves",
+                "mark": "never moves"
+              }
+            ]
+          },
+          "transitionIn": {
+            "type": "card_to_chart_zoom",
+            "startFrame": 8504,
+            "endFrame": 8522
+          }
+        },
+        {
+          "id": "S09B2",
+          "startFrame": 8596,
+          "endFrame": 8853,
+          "mode": "annotation_callout",
+          "purpose": "Every morning it sends one line: cash in the bank, yesterday's money in, yesterday's money",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 8596,
+              "endFrame": 8605,
+              "holdUntilFrame": 8853,
+              "exitFrame": 8853,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 8596,
+              "endFrame": 8611,
+              "holdUntilFrame": 8680,
+              "exitFrame": 8853,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 14,
+                "word": "Every",
+                "startMs": 286660,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 8625,
+              "endFrame": 8643,
+              "holdUntilFrame": 8853,
+              "exitFrame": 8853,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 18,
+                "word": "one",
+                "startMs": 287620,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 8625,
+              "endFrame": 8805,
+              "holdUntilFrame": 8805,
+              "exitFrame": 8853,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Every morning it sends one line",
+                "mark": "one line"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S09B3",
+          "startFrame": 8853,
+          "endFrame": 9037,
+          "mode": "process_flow",
+          "purpose": "Set the subject line to the cash number, so you see the health of the business before you ",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 8853,
+              "endFrame": 8883,
+              "holdUntilFrame": 9037,
+              "exitFrame": 9037,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 33,
+                "word": "Set",
+                "startMs": 295220,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 8926,
+              "endFrame": 8956,
+              "holdUntilFrame": 9037,
+              "exitFrame": 9037,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 42,
+                "word": "you",
+                "startMs": 297680,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 8853,
+              "endFrame": 9033,
+              "holdUntilFrame": 9033,
+              "exitFrame": 9037,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "vertical",
+          "content": {
+            "items": [
+              {
+                "label": "Set the subject line to the cash number"
+              },
+              {
+                "label": "You see the health of the business before"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S09B4",
+          "startFrame": 9037,
+          "endFrame": 9271,
+          "mode": "process_flow",
+          "purpose": "Bills due this week, a strange charge, a subscription you forgot.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9037,
+              "endFrame": 9067,
+              "holdUntilFrame": 9271,
+              "exitFrame": 9271,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 55,
+                "word": "Bills",
+                "startMs": 301380,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9088,
+              "endFrame": 9118,
+              "holdUntilFrame": 9271,
+              "exitFrame": 9271,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 59,
+                "word": "a",
+                "startMs": 303070,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9121,
+              "endFrame": 9151,
+              "holdUntilFrame": 9271,
+              "exitFrame": 9271,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 62,
+                "word": "a",
+                "startMs": 304160,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9176,
+              "endFrame": 9206,
+              "holdUntilFrame": 9271,
+              "exitFrame": 9271,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 3
+              },
+              "anchor": {
+                "wordIndex": 66,
+                "word": "It",
+                "startMs": 306010,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e5",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9211,
+              "endFrame": 9241,
+              "holdUntilFrame": 9271,
+              "exitFrame": 9271,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 4
+              },
+              "anchor": {
+                "wordIndex": 69,
+                "word": "It",
+                "startMs": 307390,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e6",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 9037,
+              "endFrame": 9217,
+              "holdUntilFrame": 9217,
+              "exitFrame": 9271,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "chevron",
+          "content": {
+            "items": [
+              {
+                "label": "Bills due this week"
+              },
+              {
+                "label": "A strange charge"
+              },
+              {
+                "label": "A subscription you forgot"
+              },
+              {
+                "label": "It flags them"
+              },
+              {
+                "label": "It never pays them"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S09B5",
+          "startFrame": 9271,
+          "endFrame": 9464,
+          "mode": "annotation_callout",
+          "purpose": "That rule isn't a preference.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 9271,
+              "endFrame": 9280,
+              "holdUntilFrame": 9464,
+              "exitFrame": 9464,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 9271,
+              "endFrame": 9286,
+              "holdUntilFrame": 9346,
+              "exitFrame": 9464,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 73,
+                "word": "That",
+                "startMs": 309150,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 9295,
+              "endFrame": 9313,
+              "holdUntilFrame": 9464,
+              "exitFrame": 9464,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 76,
+                "word": "a",
+                "startMs": 309960,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 9295,
+              "endFrame": 9464,
+              "holdUntilFrame": 9464,
+              "exitFrame": 9464,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "That rule isn't a preference",
+                "mark": "a preference"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S09B6",
+          "startFrame": 9464,
+          "endFrame": 9669,
+          "mode": "annotation_callout",
+          "purpose": "Check the cash line every morning before your first meeting.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 9464,
+              "endFrame": 9473,
+              "holdUntilFrame": 9669,
+              "exitFrame": 9669,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 9464,
+              "endFrame": 9479,
+              "holdUntilFrame": 9557,
+              "exitFrame": 9669,
+              "ease": "ease-out",
+              "params": {
+                "words": 7
+              },
+              "anchor": {
+                "wordIndex": 91,
+                "word": "Check",
+                "startMs": 315600,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 9505,
+              "endFrame": 9523,
+              "holdUntilFrame": 9669,
+              "exitFrame": 9669,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 96,
+                "word": "morning",
+                "startMs": 316980,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 9505,
+              "endFrame": 9669,
+              "holdUntilFrame": 9669,
+              "exitFrame": 9669,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Check the cash line every morning before",
+                "mark": "morning before"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S09B7",
+          "startFrame": 9669,
+          "endFrame": 9829,
+          "mode": "process_flow",
+          "purpose": "You keep the send button, and the bot keeps the watch.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9669,
+              "endFrame": 9693,
+              "holdUntilFrame": 9829,
+              "exitFrame": 9829,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 114,
+                "word": "You",
+                "startMs": 322430,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9721,
+              "endFrame": 9745,
+              "holdUntilFrame": 9829,
+              "exitFrame": 9829,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 120,
+                "word": "the",
+                "startMs": 324160,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 9775,
+              "endFrame": 9799,
+              "holdUntilFrame": 9829,
+              "exitFrame": 9829,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 125,
+                "word": "That",
+                "startMs": 326060,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 9669,
+              "endFrame": 9829,
+              "holdUntilFrame": 9829,
+              "exitFrame": 9829,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "You keep the send button"
+              },
+              {
+                "label": "The bot keeps the watch"
+              },
+              {
+                "label": "That split is the whole rule"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "startFrame": 9829,
+      "endFrame": 11869,
+      "beats": [
+        {
+          "id": "S10B1",
+          "startFrame": 9829,
+          "endFrame": 10142,
+          "mode": "annotation_callout",
+          "purpose": "Bots get things wrong.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 9838,
+              "endFrame": 9847,
+              "holdUntilFrame": 10142,
+              "exitFrame": 10142,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 9847,
+              "endFrame": 9862,
+              "holdUntilFrame": 9913,
+              "exitFrame": 10142,
+              "ease": "ease-out",
+              "params": {
+                "words": 4
+              },
+              "anchor": {
+                "wordIndex": 0,
+                "word": "Bots",
+                "startMs": 328380,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 9868,
+              "endFrame": 9886,
+              "holdUntilFrame": 10142,
+              "exitFrame": 10142,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 2,
+                "word": "things",
+                "startMs": 329070,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 9868,
+              "endFrame": 10048,
+              "holdUntilFrame": 10048,
+              "exitFrame": 10142,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Bots get things wrong",
+                "mark": "things wrong"
+              }
+            ]
+          },
+          "transitionIn": {
+            "type": "shape_mask",
+            "startFrame": 9829,
+            "endFrame": 9847
+          }
+        },
+        {
+          "id": "S10B2",
+          "startFrame": 10142,
+          "endFrame": 10501,
+          "mode": "annotation_callout",
+          "purpose": "That's why every bot starts in review mode.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 10142,
+              "endFrame": 10151,
+              "holdUntilFrame": 10501,
+              "exitFrame": 10501,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 10142,
+              "endFrame": 10157,
+              "holdUntilFrame": 10244,
+              "exitFrame": 10501,
+              "ease": "ease-out",
+              "params": {
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 29,
+                "word": "That's",
+                "startMs": 338200,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 10208,
+              "endFrame": 10226,
+              "holdUntilFrame": 10501,
+              "exitFrame": 10501,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 35,
+                "word": "review",
+                "startMs": 340400,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 10208,
+              "endFrame": 10388,
+              "holdUntilFrame": 10388,
+              "exitFrame": 10501,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "That's why every bot starts in review mode",
+                "mark": "review mode"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S10B3",
+          "startFrame": 10501,
+          "endFrame": 10826,
+          "mode": "process_flow",
+          "purpose": "Money is the hard line.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 10501,
+              "endFrame": 10531,
+              "holdUntilFrame": 10826,
+              "exitFrame": 10826,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 55,
+                "word": "Money",
+                "startMs": 350150,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 10531,
+              "endFrame": 10561,
+              "holdUntilFrame": 10826,
+              "exitFrame": 10826,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 57,
+                "word": "the",
+                "startMs": 351140,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 10531,
+              "endFrame": 10711,
+              "holdUntilFrame": 10711,
+              "exitFrame": 10826,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "vertical",
+          "content": {
+            "items": [
+              {
+                "label": "Money is"
+              },
+              {
+                "label": "The hard line"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S10B4",
+          "startFrame": 10826,
+          "endFrame": 11145,
+          "mode": "annotation_callout",
+          "purpose": "Passwords are the second line.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 10826,
+              "endFrame": 10835,
+              "holdUntilFrame": 11145,
+              "exitFrame": 11145,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 10826,
+              "endFrame": 10841,
+              "holdUntilFrame": 10901,
+              "exitFrame": 11145,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 81,
+                "word": "Passwords",
+                "startMs": 361000,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 10855,
+              "endFrame": 10873,
+              "holdUntilFrame": 11145,
+              "exitFrame": 11145,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 84,
+                "word": "second",
+                "startMs": 361980,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 10855,
+              "endFrame": 11035,
+              "holdUntilFrame": 11035,
+              "exitFrame": 11145,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Passwords are the second line",
+                "mark": "second line"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S10B5",
+          "startFrame": 11145,
+          "endFrame": 11429,
+          "mode": "annotation_callout",
+          "purpose": "The tool has its own guardrails.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 11145,
+              "endFrame": 11154,
+              "holdUntilFrame": 11429,
+              "exitFrame": 11429,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 11145,
+              "endFrame": 11160,
+              "holdUntilFrame": 11229,
+              "exitFrame": 11429,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 110,
+                "word": "The",
+                "startMs": 371640,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 11176,
+              "endFrame": 11194,
+              "holdUntilFrame": 11429,
+              "exitFrame": 11429,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 114,
+                "word": "own",
+                "startMs": 372680,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 11176,
+              "endFrame": 11356,
+              "holdUntilFrame": 11356,
+              "exitFrame": 11429,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "The tool has its own guardrails",
+                "mark": "own guardrails"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S10B6",
+          "startFrame": 11429,
+          "endFrame": 11709,
+          "mode": "process_flow",
+          "purpose": "Here's the rule for what stays human.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 11429,
+              "endFrame": 11459,
+              "holdUntilFrame": 11709,
+              "exitFrame": 11709,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 137,
+                "word": "Here's",
+                "startMs": 381100,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 11500,
+              "endFrame": 11530,
+              "holdUntilFrame": 11709,
+              "exitFrame": 11709,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 144,
+                "word": "If",
+                "startMs": 383470,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 11569,
+              "endFrame": 11599,
+              "holdUntilFrame": 11709,
+              "exitFrame": 11709,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 151,
+                "word": "a",
+                "startMs": 385770,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 11609,
+              "endFrame": 11639,
+              "holdUntilFrame": 11709,
+              "exitFrame": 11709,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 3
+              },
+              "anchor": {
+                "wordIndex": 155,
+                "word": "If",
+                "startMs": 387110,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e5",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 11649,
+              "endFrame": 11679,
+              "holdUntilFrame": 11709,
+              "exitFrame": 11709,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 4
+              },
+              "anchor": {
+                "wordIndex": 160,
+                "word": "a",
+                "startMs": 388660,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e6",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 11429,
+              "endFrame": 11609,
+              "holdUntilFrame": 11609,
+              "exitFrame": 11709,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "chevron",
+          "content": {
+            "items": [
+              {
+                "label": "Here's the rule for what stays human"
+              },
+              {
+                "label": "If it needs judgment or an apology"
+              },
+              {
+                "label": "A person does"
+              },
+              {
+                "label": "If it's sorting or reminding"
+              },
+              {
+                "label": "A bot does"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S10B7",
+          "startFrame": 11709,
+          "endFrame": 11869,
+          "mode": "annotation_callout",
+          "purpose": "That line's the whole point.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 11709,
+              "endFrame": 11718,
+              "holdUntilFrame": 11869,
+              "exitFrame": 11869,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 11709,
+              "endFrame": 11724,
+              "holdUntilFrame": 11784,
+              "exitFrame": 11869,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 164,
+                "word": "That",
+                "startMs": 390440,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 11736,
+              "endFrame": 11754,
+              "holdUntilFrame": 11869,
+              "exitFrame": 11869,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 167,
+                "word": "whole",
+                "startMs": 391340,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 11709,
+              "endFrame": 11869,
+              "holdUntilFrame": 11869,
+              "exitFrame": 11869,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "That line's the whole point",
+                "mark": "whole point"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "startFrame": 11869,
+      "endFrame": 13528,
+      "beats": [
+        {
+          "id": "S11B1",
+          "startFrame": 11869,
+          "endFrame": 12106,
+          "mode": "action_checklist",
+          "purpose": "Start with one bot, not ten.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "checklist_build",
+              "role": "primary",
+              "startFrame": 11884,
+              "endFrame": 11905,
+              "holdUntilFrame": 12106,
+              "exitFrame": 12106,
+              "ease": "ease-out",
+              "params": {
+                "item": 0,
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 0,
+                "word": "Start",
+                "startMs": 396280,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "checklist_build",
+              "role": "primary",
+              "startFrame": 11958,
+              "endFrame": 11979,
+              "holdUntilFrame": 12106,
+              "exitFrame": 12106,
+              "ease": "ease-out",
+              "params": {
+                "item": 1,
+                "words": 8
+              },
+              "anchor": {
+                "wordIndex": 6,
+                "word": "Pick",
+                "startMs": 398740,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 11869,
+              "endFrame": 12049,
+              "holdUntilFrame": 12049,
+              "exitFrame": 12106,
+              "ease": "ease-in-out"
+            }
+          ],
+          "content": {
+            "items": [
+              {
+                "label": "Start with one bot, not ten"
+              },
+              {
+                "label": "Pick the job that eats the most hours"
+              }
+            ]
+          },
+          "transitionIn": {
+            "type": "clean_wipe",
+            "startFrame": 11869,
+            "endFrame": 11884
+          }
+        },
+        {
+          "id": "S11B2",
+          "startFrame": 12106,
+          "endFrame": 12327,
+          "mode": "annotation_callout",
+          "purpose": "Build the chief of staff first.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 12106,
+              "endFrame": 12115,
+              "holdUntilFrame": 12327,
+              "exitFrame": 12327,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 12106,
+              "endFrame": 12121,
+              "holdUntilFrame": 12190,
+              "exitFrame": 12327,
+              "ease": "ease-out",
+              "params": {
+                "words": 6
+              },
+              "anchor": {
+                "wordIndex": 20,
+                "word": "Build",
+                "startMs": 403660,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 12141,
+              "endFrame": 12159,
+              "holdUntilFrame": 12327,
+              "exitFrame": 12327,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 24,
+                "word": "staff",
+                "startMs": 404840,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 12141,
+              "endFrame": 12321,
+              "holdUntilFrame": 12321,
+              "exitFrame": 12327,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Build the chief of staff first",
+                "mark": "staff first"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S11B3",
+          "startFrame": 12327,
+          "endFrame": 12562,
+          "mode": "annotation_callout",
+          "purpose": "Then build the inbox bot.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 12327,
+              "endFrame": 12336,
+              "holdUntilFrame": 12562,
+              "exitFrame": 12562,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 12327,
+              "endFrame": 12342,
+              "holdUntilFrame": 12402,
+              "exitFrame": 12562,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 41,
+                "word": "Then",
+                "startMs": 411020,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 12350,
+              "endFrame": 12368,
+              "holdUntilFrame": 12562,
+              "exitFrame": 12562,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 44,
+                "word": "inbox",
+                "startMs": 411800,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 12350,
+              "endFrame": 12530,
+              "holdUntilFrame": 12530,
+              "exitFrame": 12562,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "Then build the inbox bot",
+                "mark": "inbox bot"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S11B4",
+          "startFrame": 12562,
+          "endFrame": 12923,
+          "mode": "process_flow",
+          "purpose": "Show it one workflow, and save it as a routine.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 12562,
+              "endFrame": 12592,
+              "holdUntilFrame": 12923,
+              "exitFrame": 12923,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 64,
+                "word": "Show",
+                "startMs": 418880,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 12614,
+              "endFrame": 12644,
+              "holdUntilFrame": 12923,
+              "exitFrame": 12923,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 69,
+                "word": "save",
+                "startMs": 420600,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 12673,
+              "endFrame": 12703,
+              "holdUntilFrame": 12923,
+              "exitFrame": 12923,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 75,
+                "word": "add",
+                "startMs": 422580,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 12727,
+              "endFrame": 12757,
+              "holdUntilFrame": 12923,
+              "exitFrame": 12923,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 3
+              },
+              "anchor": {
+                "wordIndex": 78,
+                "word": "when",
+                "startMs": 424360,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e5",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 12768,
+              "endFrame": 12798,
+              "holdUntilFrame": 12923,
+              "exitFrame": 12923,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 4
+              },
+              "anchor": {
+                "wordIndex": 82,
+                "word": "the",
+                "startMs": 425740,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e6",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 12562,
+              "endFrame": 12742,
+              "holdUntilFrame": 12742,
+              "exitFrame": 12923,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "Show it one workflow"
+              },
+              {
+                "label": "Save it as a routine"
+              },
+              {
+                "label": "Add one handoff"
+              },
+              {
+                "label": "When something is urgent"
+              },
+              {
+                "label": "The inbox bot tells the chief of staff"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S11B5",
+          "startFrame": 12923,
+          "endFrame": 13240,
+          "mode": "risks_grid",
+          "purpose": "Write the rules down.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "checklist_build",
+              "role": "primary",
+              "startFrame": 12927,
+              "endFrame": 12948,
+              "holdUntilFrame": 13240,
+              "exitFrame": 13240,
+              "ease": "ease-out",
+              "params": {
+                "item": 0,
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 98,
+                "word": "What",
+                "startMs": 431020,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "checklist_build",
+              "role": "primary",
+              "startFrame": 12972,
+              "endFrame": 12993,
+              "holdUntilFrame": 13240,
+              "exitFrame": 13240,
+              "ease": "ease-out",
+              "params": {
+                "item": 1,
+                "words": 4
+              },
+              "anchor": {
+                "wordIndex": 104,
+                "word": "what",
+                "startMs": 432540,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 12972,
+              "endFrame": 13151,
+              "holdUntilFrame": 13240,
+              "exitFrame": 13240,
+              "ease": "ease-in-out"
+            }
+          ],
+          "content": {
+            "items": [
+              {
+                "label": "What the bot may do",
+                "tone": "watch"
+              },
+              {
+                "label": "What it never touches",
+                "tone": "stop"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S11B6",
+          "startFrame": 13240,
+          "endFrame": 13386,
+          "mode": "annotation_callout",
+          "purpose": "If the inbox isn't your biggest drain, start there instead.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 13244,
+              "endFrame": 13253,
+              "holdUntilFrame": 13386,
+              "exitFrame": 13386,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 13253,
+              "endFrame": 13268,
+              "holdUntilFrame": 13328,
+              "exitFrame": 13386,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 133,
+                "word": "The",
+                "startMs": 441900,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 13268,
+              "endFrame": 13286,
+              "holdUntilFrame": 13386,
+              "exitFrame": 13386,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 124,
+                "word": "the",
+                "startMs": 438720,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 13240,
+              "endFrame": 13331,
+              "holdUntilFrame": 13331,
+              "exitFrame": 13386,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "The method is the same",
+                "mark": "the same"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S11B7",
+          "startFrame": 13386,
+          "endFrame": 13528,
+          "mode": "process_flow",
+          "purpose": "At the end of the week, count the hours you got back.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 13386,
+              "endFrame": 13416,
+              "holdUntilFrame": 13528,
+              "exitFrame": 13528,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 147,
+                "word": "At",
+                "startMs": 446330,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 13416,
+              "endFrame": 13446,
+              "holdUntilFrame": 13528,
+              "exitFrame": 13528,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 153,
+                "word": "count",
+                "startMs": 447200,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 13468,
+              "endFrame": 13498,
+              "holdUntilFrame": 13528,
+              "exitFrame": 13528,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 160,
+                "word": "decide",
+                "startMs": 449280,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 13386,
+              "endFrame": 13528,
+              "holdUntilFrame": 13528,
+              "exitFrame": 13528,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "chevron",
+          "content": {
+            "items": [
+              {
+                "label": "At the end of the week"
+              },
+              {
+                "label": "Count the hours you got back"
+              },
+              {
+                "label": "Decide what the second bot"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "startFrame": 13528,
+      "endFrame": 14628,
+      "beats": [
+        {
+          "id": "S12B1",
+          "startFrame": 13528,
+          "endFrame": 13940,
+          "mode": "annotation_callout",
+          "purpose": "The clicks aren't the job.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 13537,
+              "endFrame": 13546,
+              "holdUntilFrame": 13940,
+              "exitFrame": 13940,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 13546,
+              "endFrame": 13561,
+              "holdUntilFrame": 13621,
+              "exitFrame": 13940,
+              "ease": "ease-out",
+              "params": {
+                "words": 5
+              },
+              "anchor": {
+                "wordIndex": 0,
+                "word": "The",
+                "startMs": 451680,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 13561,
+              "endFrame": 13579,
+              "holdUntilFrame": 13940,
+              "exitFrame": 13940,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 0,
+                "word": "The",
+                "startMs": 451680,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 13561,
+              "endFrame": 13741,
+              "holdUntilFrame": 13741,
+              "exitFrame": 13940,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "default",
+          "content": {
+            "items": [
+              {
+                "label": "The clicks aren't the job",
+                "mark": "the job"
+              }
+            ]
+          },
+          "transitionIn": {
+            "type": "card_to_chart_zoom",
+            "startFrame": 13528,
+            "endFrame": 13546
+          }
+        },
+        {
+          "id": "S12B2",
+          "startFrame": 13940,
+          "endFrame": 14101,
+          "mode": "annotation_callout",
+          "purpose": "Seven in ten people say they would hand as much work as possible to a bot, to lighten the ",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 13944,
+              "endFrame": 13953,
+              "holdUntilFrame": 14101,
+              "exitFrame": 14101,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 13953,
+              "endFrame": 13968,
+              "holdUntilFrame": 14019,
+              "exitFrame": 14101,
+              "ease": "ease-out",
+              "params": {
+                "words": 4
+              },
+              "anchor": {
+                "wordIndex": 38,
+                "word": "That's",
+                "startMs": 465220,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 13969,
+              "endFrame": 13987,
+              "holdUntilFrame": 14101,
+              "exitFrame": 14101,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 40,
+                "word": "of",
+                "startMs": 465760,
+                "confidence": "ok"
+              }
+            }
+          ],
+          "variant": "banner",
+          "content": {
+            "items": [
+              {
+                "label": "That's most of us",
+                "mark": "of us"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S12B3",
+          "startFrame": 14101,
+          "endFrame": 14295,
+          "mode": "process_flow",
+          "purpose": "Start with one bot and one routine, and let the week prove it works.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 14101,
+              "endFrame": 14125,
+              "holdUntilFrame": 14295,
+              "exitFrame": 14295,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 0
+              },
+              "anchor": {
+                "wordIndex": 50,
+                "word": "Start",
+                "startMs": 470160,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e2",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 14188,
+              "endFrame": 14212,
+              "holdUntilFrame": 14295,
+              "exitFrame": 14295,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 1
+              },
+              "anchor": {
+                "wordIndex": 58,
+                "word": "let",
+                "startMs": 473060,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "process_flow_build",
+              "role": "primary",
+              "startFrame": 14241,
+              "endFrame": 14265,
+              "holdUntilFrame": 14295,
+              "exitFrame": 14295,
+              "ease": "ease-in-out",
+              "params": {
+                "item": 2
+              },
+              "anchor": {
+                "wordIndex": 64,
+                "word": "That's",
+                "startMs": 475050,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 14101,
+              "endFrame": 14281,
+              "holdUntilFrame": 14281,
+              "exitFrame": 14295,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "vertical",
+          "content": {
+            "items": [
+              {
+                "label": "Start with one bot and one routine"
+              },
+              {
+                "label": "Let the week prove it works"
+              },
+              {
+                "label": "That's the whole start"
+              }
+            ]
+          }
+        },
+        {
+          "id": "S12B4",
+          "startFrame": 14295,
+          "endFrame": 14628,
+          "mode": "annotation_callout",
+          "purpose": "And a last word.",
+          "usesCharacter": false,
+          "onScreenText": [],
+          "data": [],
+          "events": [
+            {
+              "id": "e1",
+              "recipe": "callout_in",
+              "role": "secondary",
+              "startFrame": 14295,
+              "endFrame": 14304,
+              "holdUntilFrame": 14628,
+              "exitFrame": 14628,
+              "ease": "ease-out"
+            },
+            {
+              "id": "e2",
+              "recipe": "text_reveal_line",
+              "role": "primary",
+              "startFrame": 14295,
+              "endFrame": 14310,
+              "holdUntilFrame": 14361,
+              "exitFrame": 14628,
+              "ease": "ease-out",
+              "params": {
+                "words": 4
+              },
+              "anchor": {
+                "wordIndex": 68,
+                "word": "And",
+                "startMs": 476620,
+                "confidence": "ok"
+              }
+            },
+            {
+              "id": "e3",
+              "recipe": "highlight",
+              "role": "secondary",
+              "startFrame": 14310,
+              "endFrame": 14328,
+              "holdUntilFrame": 14628,
+              "exitFrame": 14628,
+              "ease": "ease-out",
+              "anchor": {
+                "wordIndex": 70,
+                "word": "last",
+                "startMs": 476880,
+                "confidence": "low",
+                "fallback": true
+              }
+            },
+            {
+              "id": "e4",
+              "recipe": "camera_push",
+              "role": "secondary",
+              "startFrame": 14310,
+              "endFrame": 14490,
+              "holdUntilFrame": 14490,
+              "exitFrame": 14628,
+              "ease": "ease-in-out"
+            }
+          ],
+          "variant": "spotlight",
+          "content": {
+            "items": [
+              {
+                "label": "And a last word",
+                "mark": "last word"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

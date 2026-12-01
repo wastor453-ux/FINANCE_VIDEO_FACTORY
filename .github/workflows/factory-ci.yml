@@ -17,10 +17,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-      - name: Install ffmpeg (media tests must run, not skip)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg and the synth libraries (media and sound tests must run, not skip)
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet numpy scipy
       - name: Unit tests (no network, no render)
         env:
           FFX_REQUIRE_FFMPEG: "1"

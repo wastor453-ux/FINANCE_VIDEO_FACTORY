@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "id": "calm-pad",
+  "_comment": "Music bed recipe (tools/synth_music.py). Calm, sparse, no melody, no vocals, around 80 BPM: slow pads, a soft root, and a quiet arpeggio. The 800 Hz-3 kHz range is kept thin so it never fights the voice. Generated from this file and a seed, so it is original and the same file always gives the same music. Any licensed track can be used instead (job: musicFile).",
+  "origin": "synthesized",
+  "license": "original (generated from this file; no third-party audio)",
+  "bpm": 80,
+  "seed": 20261,
+  "rootHz": 130.81,
+  "progression": [
+    { "name": "Cmaj7", "semis": [0, 4, 7, 11] },
+    { "name": "Am9", "semis": [-3, 0, 4, 7, 11] },
+    { "name": "Fmaj7", "semis": [-7, -3, 0, 4] },
+    { "name": "Gsus2", "semis": [-5, 2, 7, 9] }
+  ],
+  "barsPerChord": 2,
+  "pad": { "level": 1.0, "attackSec": 1.6, "releaseSec": 2.2, "lowpassHz": 1400, "detuneCents": 7 },
+  "bass": { "level": 0.5, "octave": -1 },
+  "pluck": { "level": 0.22, "everyBeats": 2, "decaySec": 1.1, "octave": 1, "lowpassHz": 1800 },
+  "reverbSec": 2.4,
+  "introFadeSec": 2.0,
+  "outroFadeSec": 4.0
+}

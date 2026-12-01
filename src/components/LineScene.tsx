@@ -3,6 +3,7 @@ import { useCurrentFrame } from "remotion";
 import { useLook, withAlpha } from "../style/StyleContext";
 import { Beat, appear, findEvent, unitParts } from "./common";
 import { textOn, strongestSeries } from "../motion/color.mjs";
+import { localWindows, pick, windowP } from "../motion/cues.mjs";
 import { eased, formatNumber, decimalsOf, lerp } from "../motion/math.mjs";
 import { lineDomain, plotPoints, compact } from "../motion/chart.mjs";
 import { smoothPath } from "./KpiCard";
@@ -18,7 +19,7 @@ export const LineScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   const stagger = Math.round(sc.staggerSec * fps);
   const step = (i: number) => eased(l.pack, line.ease, frame, line.startFrame - Math.round(fps * 0.5) + i * stagger, line.startFrame - Math.round(fps * 0.5) + Math.round(fps * 0.6) + i * stagger);
   const settle = step(0), axesP = axes ? appear(l, axes, frame) : 1, pillP = appear(l, pill, frame);
-  const drawn = eased(l.pack, line.ease, frame, line.startFrame, line.endFrame);
+  const drawn = windowP(l.pack, pick(localWindows(l.pack, beat, fps), "draw"), frame);
   const camP = cam ? eased(l.pack, cam.ease, frame, cam.startFrame, cam.endFrame) : 0;
   const exitFrame = line.exitFrame, exit = exitFrame === undefined ? 1 : 1 - eased(l.pack, "exit", frame, exitFrame - Math.round(l.pack.motion.durationSec.clean_wipe[0] * fps), exitFrame);
 

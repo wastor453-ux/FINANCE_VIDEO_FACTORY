@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "plan": "jobs/sound/dan-s04-s12-plan.json",
+  "voice": "jobs/sound/dan-s04-s12-voice.json",
+  "voiceDir": "jobs/sound/voice-s04-s12",
+  "timings": "jobs/sound/dan-s04-s12-timings.json"
+}

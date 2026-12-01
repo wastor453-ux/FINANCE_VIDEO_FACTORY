@@ -1,0 +1,67 @@
+name: Sound Preview (audio only, no video)
+
+# Mixes the narration, the quiet sound effects and the music bed for one video and publishes the result as an artifact to LISTEN to
+# (full mix, separate narration/effects/music stems, a phone-speaker version, a loudness report and a sound timeline).
+# It renders no video frames, so it is cheap and fast. Dispatch only after the owner has asked for the sound preview.
+# All logic lives in factory/bin/ffx.mjs (unit-tested); no input is interpolated into shell code.
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_file:
+        description: "Path of the sound preview job, e.g. jobs/sound/2026-W48.json"
+        required: true
+      confirm:
+        description: "Type PREVIEW to confirm"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sound-preview-${{ inputs.job_file }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Require typed confirmation and a safe path
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+          JOB_FILE: ${{ inputs.job_file }}
+        run: |
+          [ "$CONFIRM" = "PREVIEW" ] || { echo "confirm must be exactly PREVIEW"; exit 1; }
+          case "$JOB_FILE" in jobs/sound/*.json) ;; *) echo "job_file must be jobs/sound/<name>.json"; exit 1;; esac
+          case "$JOB_FILE" in *..*) echo "no .. in path"; exit 1;; esac
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg and the synth libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet numpy scipy
+      - name: Build the sound preview
+        env:
+          JOB_FILE: ${{ inputs.job_file }}
+        run: node factory/bin/ffx.mjs sound-preview --job "$JOB_FILE" --out sound-preview-out
+      - name: Publish what to listen to
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sound-preview
+          path: |
+            sound-preview-out/*.m4a
+            sound-preview-out/report.json
+            sound-preview-out/timeline.html
+            sound-preview-out/sound_plan.json
+          if-no-files-found: warn
+          retention-days: 14

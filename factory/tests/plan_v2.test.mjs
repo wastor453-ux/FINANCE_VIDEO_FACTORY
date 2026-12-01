@@ -62,7 +62,7 @@ const cases = [
   ["character in video", (p) => { beat(p, 0).usesCharacter = true; }, /character/],
   ["long text line", (p) => { beat(p, 0).onScreenText = ["w".repeat(95)]; }, /over 90/],
   ["heavy overlap", (p) => { const e = beat(p, 2).events; e.push({ id: "e9", recipe: "line_draw", role: "secondary", startFrame: 360, endFrame: 385, holdUntilFrame: 415, exitFrame: 570, ease: "ease-out" }); }, /heavy events/],
-  ["dead air", (p) => { const b = beat(p, 0); b.endFrame = 400; p.scenes[0].beats[1].startFrame = 400; }, /no new event/],
+  ["dead air", (p) => { const b = beat(p, 0); b.endFrame = 700; p.scenes[0].beats[1].startFrame = 700; }, /no new event/],
   ["three same modes", (p) => { for (let i = 0; i < 3; i++) { const b = beat(p, i === 2 ? 3 : i); } beat(p, 1).mode = "hook_question"; beat(p, 2).mode = "hook_question"; }, /three beats in a row/],
   ["unknown transition", (p) => { beat(p, 1).transitionIn = { type: "spin" }; }, /unknown transition/],
 ];

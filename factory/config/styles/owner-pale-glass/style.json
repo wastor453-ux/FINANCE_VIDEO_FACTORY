@@ -302,7 +302,8 @@
     "deadWindowSec": 3,
     "maxAmp": 1.5,
     "maxEmptySec": 0.6,
-    "maxFloatPx": 10
+    "maxFloatPx": 10,
+    "maxStaticSec": 14
    },
    "floatPx": 5,
    "floatPeriodSec": 6.5,

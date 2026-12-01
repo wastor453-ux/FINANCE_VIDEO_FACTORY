@@ -34,6 +34,11 @@
           "sfx": {
             "type": "string"
           },
+          "sample": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "start sample at 48 kHz: the sound's own hit moment lands exactly on the cue frame"
+          },
           "pool": {
             "type": "string"
           },

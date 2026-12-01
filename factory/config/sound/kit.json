@@ -1,0 +1,234 @@
+{
+  "schema_version": "3.0",
+  "id": "glass-felt",
+  "origin": "synthesized",
+  "license": "original (designed and generated from this file; no third-party audio)",
+  "_comment": "A designed sound family: 'Glass & Felt'. Struck-glass taps for elements arriving, a felt pat for panels, a weighted soft landing for key figures, bell notes when a chart finishes, an airy sweep for scene changes. Pitched sounds are tuned to the music bed's key (tuning), so effects and music sit in one harmony. Which sound plays for which motion is the `cues` table; WHEN is derived from the same animation windows the picture uses (src/motion/cues.mjs), so a sound lands on the exact frame its element does. Levels are relative to the narrator. A new kit is a new file.",
+  "tuning": {
+    "rootHz": 523.25,
+    "scaleSemis": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12,
+      14,
+      16
+    ],
+    "_comment": "C major pentatonic from C5: the music bed is built on C, Am, F, G chords, so every note here is consonant with it."
+  },
+  "levels": {
+    "sfxMasterDb": 0,
+    "sfxToMaskerDb": 0,
+    "sfxMinRelDb": -12,
+    "sfxMaxOverMaskerDb": 6,
+    "musicGapDb": -11,
+    "musicDuckedDb": -17
+  },
+  "ducking": {
+    "attackSec": 0.15,
+    "holdSec": 0.35,
+    "releaseSec": 0.6,
+    "mergeGapSec": 1.2
+  },
+  "profile": "balanced",
+  "profiles": {
+    "minimal": [
+      "count_land",
+      "bar_done",
+      "draw_done",
+      "transition"
+    ],
+    "balanced": [
+      "item",
+      "callout",
+      "count_tick",
+      "count_land",
+      "bar",
+      "bar_done",
+      "draw",
+      "draw_done",
+      "transition"
+    ],
+    "rich": [
+      "item",
+      "callout",
+      "pill",
+      "count_tick",
+      "count_land",
+      "bar",
+      "bar_done",
+      "draw",
+      "draw_done",
+      "transition",
+      "highlight"
+    ]
+  },
+  "limits": {
+    "maxPerSec": 3,
+    "minGapAnyFrames": 4,
+    "minGapCountFrames": 3,
+    "maxPerMinute": 30,
+    "perBeatMax": 9,
+    "maxRelDb": -6,
+    "speechRelDb": -1,
+    "maxSfxSec": 1.2,
+    "alignToleranceSamples": 96
+  },
+  "sfx": {
+    "tick": {
+      "kind": "glass_tick",
+      "tuned": true,
+      "variants": 8,
+      "durSec": 0.18,
+      "octave": 1
+    },
+    "count": {
+      "kind": "count_tick",
+      "tuned": true,
+      "variants": 8,
+      "durSec": 0.07,
+      "octave": 1
+    },
+    "tap": {
+      "kind": "felt_pop",
+      "freq": 330,
+      "variants": 3,
+      "durSec": 0.2
+    },
+    "land": {
+      "kind": "land",
+      "freq": 523.25,
+      "variants": 2,
+      "durSec": 0.5
+    },
+    "chime": {
+      "kind": "chime2",
+      "freq": 523.25,
+      "variants": 2,
+      "durSec": 0.6
+    },
+    "whoosh": {
+      "kind": "air_whoosh",
+      "freq": 900,
+      "variants": 3,
+      "durSec": 0.55
+    },
+    "draw_s": {
+      "kind": "draw_swell",
+      "freq": 523.25,
+      "variants": 1,
+      "durSec": 0.45
+    },
+    "draw_m": {
+      "kind": "draw_swell",
+      "freq": 523.25,
+      "variants": 1,
+      "durSec": 0.75
+    },
+    "draw_l": {
+      "kind": "draw_swell",
+      "freq": 523.25,
+      "variants": 1,
+      "durSec": 1.1
+    }
+  },
+  "cues": {
+    "item": {
+      "sfx": "tick",
+      "degree": "item",
+      "atProgress": 0.3,
+      "relDb": -12,
+      "priority": 2,
+      "reason": "element arrives"
+    },
+    "callout": {
+      "sfx": "tap",
+      "atProgress": 0.25,
+      "relDb": -11,
+      "priority": 2,
+      "reason": "callout appears"
+    },
+    "pill": {
+      "sfx": "tap",
+      "atProgress": 0.3,
+      "relDb": -14,
+      "priority": 1,
+      "reason": "tag appears"
+    },
+    "highlight": {
+      "sfx": "count",
+      "degree": "fixed:4",
+      "atProgress": 0.3,
+      "relDb": -16,
+      "priority": 1,
+      "reason": "phrase highlighted"
+    },
+    "count_tick": {
+      "sfx": "count",
+      "degree": "rise",
+      "ticks": 6,
+      "relDb": -15,
+      "priority": 1,
+      "reason": "number counts"
+    },
+    "count_land": {
+      "sfx": "land",
+      "atProgress": 0.985,
+      "relDb": -7,
+      "priority": 5,
+      "reason": "key figure lands"
+    },
+    "bar": {
+      "sfx": "tick",
+      "degree": "item",
+      "atProgress": 0.85,
+      "relDb": -12,
+      "priority": 2,
+      "reason": "bar reaches its height"
+    },
+    "bar_done": {
+      "sfx": "chime",
+      "afterFrames": 2,
+      "relDb": -9,
+      "priority": 4,
+      "reason": "bars finished"
+    },
+    "draw": {
+      "sfx": "draw_m",
+      "atProgress": 0.97,
+      "relDb": -14,
+      "priority": 2,
+      "reason": "line is drawn",
+      "bySeconds": [
+        [
+          0.6,
+          "draw_s"
+        ],
+        [
+          0.95,
+          "draw_m"
+        ],
+        [
+          99,
+          "draw_l"
+        ]
+      ]
+    },
+    "draw_done": {
+      "sfx": "chime",
+      "afterFrames": 1,
+      "relDb": -9,
+      "priority": 4,
+      "reason": "chart finished"
+    },
+    "transition": {
+      "sfx": "whoosh",
+      "peakAt": 0.85,
+      "relDb": -8,
+      "priority": 5,
+      "reason": "scene transition"
+    }
+  }
+}

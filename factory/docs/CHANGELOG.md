@@ -161,3 +161,62 @@
 - Cards float: `useGlass` (stage.tsx) adds the CSS `translate` property per layer, so no scene component changed; back plates move against the front card for depth. Glass sheen sweeps once per beat (`scene.life.sheen`), colour from the surface (light kits) or ink (dark kits).
 - Camera pushes toward the beat's main item: key origin from `scene.life.focus` per mode, interpolated so it never jumps.
 - Pack gates: float size/period and sheen limits; kits scale float with `amp`. New test for origin range, float within limits, sheen window. 243 JS tests.
+
+## Patch 41 - automatic design drafting
+- `lib/design-draft.mjs` and `ffx design-draft`: script + verified claims -> a lint-clean beat design file with no hand work, plus a per-beat confidence report. Repair loop downgrades failing beats; overrides win. Tested on the pay_b and Dan fixtures (both lint clean, at least three modes, no three in a row, only verified numbers).
+- Docs: BEAT_DESIGN.md section. 250 JS tests.
+
+## Patch 42 - design-draft label quality (from Muse's Dan S01-S03 run)
+- Sentence cut keeps the end (drops leading articles first), so "called Grok Bot" is no longer cut to "called Grok".
+- Figure labels come from the words after the figure ("Of each day on email", "A month"); clause lists skip clauses that would be cut mid-phrase; bars share one unit; labels start with a capital.
+- 251 JS tests.
+
+## Patch 43 - fixes from the Dan S04-S12 run (5 lint problems, 35 weak beats)
+- Lint: with the life layer the camera, background and cards never stop (motion gate), so the "no new event, camera move or ambient motion" rule now allows up to `scene.life.limits.maxStaticSec` (14 s) of unchanged content before it is an error. This was the cause of S10B3, S10B4, S11B5 and S12B1.
+- Planner: when the empty-lead fix moves a cut, a camera push shortened below its 2 s minimum is dropped (S12B2/e4).
+- Drafter: risk grids need an explicit warning word (watch for, risks, mistakes, pitfalls...) and tones come from the item ("stop" only for never/avoid/no), so "name, spelled right, how you met" is no longer a risk list; bar charts need a stated % or $ and no unit-less number followed by a different quantity word ("fifty weeks / five hundred hours" is no longer a chart); a cut label never ends on a verb or filler (has, all, day...); a callout prefers the first sentence (the one spoken when the beat starts) so its cue is not late; long beats with no structure fall back to phrases in order.
+- 253 JS tests.
+
+## Patch 44
+- Design draft: a one-line beat that would be the third callout in a row is split into two steps (comma, verb or middle); variety alternatives now include phrase lists. Fixes the S08B7 and S10B3 'three in a row' errors.
+
+## Patch 45 - sound from the event list
+- `config/sound/kit.json`: sound kit as data (how each sound is synthesised, which recipe gets which sound, gains, density limits, music bed, ducking). A new kit is a new file.
+- `tools/synth_sfx.py`: deterministic synthesiser (seeded per sound; same kit = identical files) + manifest with origin/licence/sha256.
+- `lib/sound-plan.mjs`: `planSound` turns the plan's events and transitions into a sound_plan (reason per sound, sound peak aligned to the visual frame, transition whoosh peaks before the cut, density per second and per beat, pool rotation, lowered under speech); `checkSound` is the gate.
+- `ffx sfx-render`, `ffx sound-plan`, `ffx sound-check`; the existing `ffx mix-audio` does the mix. Test: every motion recipe must be mapped or silent on purpose, so a new recipe cannot ship without a sound decision.
+
+## Patch 46 - quiet sound, music bed, audio-only GitHub preview (replaces the sound kit of patch 45)
+- Sound kit v2 (`quiet-finance`): levels are RELATIVE to the narrator's measured loudness. Sounds only for a key figure landing, a chart finishing, a scene change; panels, callouts, highlights, list items and text reveals are silent. Max 1 per second, 1 per beat, 8 per minute, 400 ms each, kept out of 2-5 kHz. Dan S01-S03: 48 sounds -> 7.
+- `tools/synth_sfx.py`: layered (transient + body + soft tail), band-limited; manifest now records rmsDb and the 2-5 kHz share.
+- `tools/synth_music.py` + `config/sound/music.json`: generated calm bed (80 BPM pads, soft root, quiet arpeggio, voice range thinned), exact length, seeded, original. A licensed track can replace it (`musicFile`).
+- `lib/duck.mjs`: ducking from the real word timings (down one attack before the first word, hold, slow release, short gaps bridged).
+- `lib/stem-mix.mjs`: separate narration / effects / music stems, one linear gain to the loudness target, peak limit, phone-speaker version; measured results returned.
+- `lib/sound-preview.mjs`, `ffx sound-preview`, `schemas/sound_preview_job.schema.json`, `.github/workflows/sound-preview.yml` (confirm PREVIEW): audio only, publishes mix, stems, phone version, report and a sound timeline.
+- CI installs numpy/scipy so the sound tests run instead of skipping.
+
+## Patch 47 - schema-clean figures, music no longer pumps
+- Design draft: a figure needs a unit (%, $) or a counted noun (hours, people...) and gets it as its `unit`; a bare number is not shown as a hero figure. `designAndVerify` now also validates the compiled plan against scene_plan_v2.schema and repairs the beat the schema names (S05B1/S05B2 had no unit: passed lint, failed schema).
+- Sound kit: `mergeGapSec` 0.6 -> 1.2. Real narration has 0.7-1 s breaths between sentences; at 0.6 the music would rise and fall at every breath. It now lifts only at real pauses. The ducking measurement windows follow.
+
+## Patch 48 - effects were inaudible
+- Owner heard voice and music but no effects. Cause: levels were set relative to the narration's LOUDNESS, but speech peaks run ~15 dB above its loudness, so effects peaked ~25 dB under the voice. Kit relDb raised (thud -9, chime -12, whoosh -10/-11) so effects peak about 10-15 dB under the narration peaks. One knob moves all: `levels.sfxMasterDb`.
+- The stem mixer now measures this on the real files and warns when effects peak more than 20 dB under the narration (inaudible) or less than 5 dB under it (competing). Report: `mix.audibility`.
+- Test voice is now speech-like (peaky), so level tests match real speech.
+
+## Patch 49 - effects fitted to what is playing under them
+- Still inaudible after patch 48. Audit of the earlier mix showed the effects were present (6-8 dB bump over the music floor in pauses) but far too quiet to notice.
+- Each effect is now FITTED: its level in its own frequency band is set against the narration+music playing at that moment (`levels.sfxToMaskerDb`, default 0 dB); the per-sound `relDb` is a ceiling vs the narration, `levels.sfxMinRelDb` the floor. The report lists every sound with its measured level vs the local mix and what limited it (`mix.events`, `audibility.effectToMaskerDb`), and warns when effects are more than 9 dB under their masker. `timeline.html` shows the same table.
+- New listening aid `mix_effects_louder.m4a` (effects +9 dB): if the sounds are audible there, they exist and only need a higher level.
+
+## Patch 50 - effects audible in pauses; A/B listening file
+- Owner heard nothing in the effects-only stem. Cause (mine): patch 49 fitted each effect to what was under it, but in a pause that is only the very quiet music, so whooshes got -24 to -32 dB re narration (peaks -18 to -27 dBFS). The listener listens for the narrator, not the music, so the floor is now -13 dB re narration (`levels.sfxMinRelDb`); ceilings -8 (thud), -9 (whoosh), -10 (chime). Effects now peak about -11 to -15 dBFS in the master.
+- `ab_check.m4a`: for every sound, 4 s of the mix with it, a pause, the same 4 s without it. The report and timeline list the times to listen at. The first sound is at 47 s, because scene 4 has none.
+
+## Patch 51 - our own sound family, frame-exact (kit v3 "Glass & Felt")
+- Owner: the effects were weak and sounded "ai generated"; he wants our OWN professional SaaS-motion sounds, aligned frame by frame. No third-party packs: everything is synthesised from `config/sound/kit.json` by `tools/synth_sfx.py` (modal struck-glass partials, felt pat, weighted "land", bell chime, airy stereo whoosh, draw swell, counter ticks; short plate tails). Pitched sounds are tuned to the music bed's key (C major pentatonic from C5), so effects and music are one harmony. Hit sounds stay out of the consonant band (2-5 kHz share < 0.15, checked in tests).
+- WHEN a sound plays now comes from `src/motion/cues.mjs` (new; the scene components animate with the same windows). `lib/sound-plan.mjs` is rewritten: for each beat it takes `elementWindows`, picks the cue (item, callout, pill, highlight, count ticks rising + land, bars + chime, line draw + chime, transition whoosh), and places it on the first frame the element reaches the cue's progress. Lone callouts get one sound, not two. Sound count is set by a profile in the kit: `minimal` / `balanced` (default) / `rich` (job field `profile`).
+- Sample-accurate: each rendered sound has a measured hit moment in its manifest (`onsetSec` for hits, `peakSec` for sweeps). The planner starts the file at `target sample - hit moment`, so the hit lands on the exact sample of the cue frame. Events carry `sample`, `targetFrame`, `targetSample`, `alignSec`.
+- The stem mixer places by `sample` and audits its own output: it cross-correlates every sound in the rendered effects stem against its source file and reports `alignment` (tolerance 96 samples = 2 ms); a miss is a warning. New `lib/wav.mjs`.
+- Levels: cue ceilings raised about 3 dB (item -12, callout -11, count land -7, chime -9, whoosh -8), floor -12 re narration, and a new cap `levels.sfxMaxOverMaskerDb` (6) so a sound in a pause never shouts over the quiet music.
+- `ffx sound-plan` takes `--sfx-dir`, `--pack`, `--profile`; the preview job takes `pack` and `profile`.

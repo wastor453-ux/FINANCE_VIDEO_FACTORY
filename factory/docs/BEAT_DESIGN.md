@@ -36,3 +36,8 @@ Every script beat needs an entry (a missing one is an error, never a guess). Fie
 Cues keep their order; each step needs its hold (1 s, or the reading time); a late cue is moved earlier and reported as a NOTE; an anchor whose event had to move is reported as low confidence.
 Camera push starts with the beat unless a long static stretch needs it. Each scene after the first starts early enough that its entry transition (clean wipe, card-to-chart zoom, shape mask in rotation) ends as the first word is cued.
 Words listed in `--blocked` (timing words known to sit on pauses) become low-confidence fallback anchors.
+
+## Automatic draft (`ffx design-draft`)
+`ffx design-draft --script script.json --voice voice_manifest.json [--timings ...] [--kit id] [--scenes S01,S02] [--overrides beats.json] --out beat_design.json`
+writes a complete design file from the script and its verified claims, then compiles it with the real planner and lints it. Any beat named in a lint error is downgraded (callout, then clauses as steps, then clauses as ticks) until the whole plan is clean. Rules it follows: numbers only from verified claims (a bare "one" or "two" is a word; a year is not a figure); on-screen words come from the narration; ordinals make steps; "watch for ..." lists make risks; imperative sentences make a checklist; compare words make a two-item flow; otherwise a callout; never three of a mode in a row.
+`beat_design.report.json` lists every beat with its mode and a confidence (high / medium / low / set) and the reason. Low-confidence beats (guessed labels, cut sentences) are the ones an agent or the owner may refine: put a full entry for that beat in the `--overrides` file and re-run; an override is used exactly as written and still passes through the same lint.

@@ -1,0 +1,8300 @@
+[
+ {
+  "sceneId": "S04",
+  "audioSec": 45.04,
+  "words": [
+   {
+    "word": "Here's",
+    "startSec": 0.32,
+    "endSec": 0.76,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 0.76,
+    "endSec": 0.84,
+    "source": "asr"
+   },
+   {
+    "word": "design",
+    "startSec": 0.84,
+    "endSec": 1.34,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 1.34,
+    "endSec": 1.68,
+    "source": "asr"
+   },
+   {
+    "word": "makes",
+    "startSec": 1.68,
+    "endSec": 1.88,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 1.88,
+    "endSec": 2.12,
+    "source": "asr"
+   },
+   {
+    "word": "work.",
+    "startSec": 2.12,
+    "endSec": 2.32,
+    "source": "asr"
+   },
+   {
+    "word": "One",
+    "startSec": 3.11,
+    "endSec": 3.42,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 3.42,
+    "endSec": 3.7,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 3.7,
+    "endSec": 3.84,
+    "source": "asr"
+   },
+   {
+    "word": "charge,",
+    "startSec": 3.84,
+    "endSec": 4.3,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 4.89,
+    "endSec": 5.0,
+    "source": "asr"
+   },
+   {
+    "word": "few",
+    "startSec": 5.0,
+    "endSec": 5.2,
+    "source": "asr"
+   },
+   {
+    "word": "bots",
+    "startSec": 5.2,
+    "endSec": 5.48,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 5.48,
+    "endSec": 5.82,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 5.82,
+    "endSec": 5.94,
+    "source": "asr"
+   },
+   {
+    "word": "single",
+    "startSec": 5.94,
+    "endSec": 6.24,
+    "source": "asr"
+   },
+   {
+    "word": "job",
+    "startSec": 6.24,
+    "endSec": 6.58,
+    "source": "asr"
+   },
+   {
+    "word": "each,",
+    "startSec": 6.58,
+    "endSec": 6.94,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 7.43,
+    "endSec": 7.6,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 7.6,
+    "endSec": 7.88,
+    "source": "asr"
+   },
+   {
+    "word": "rule",
+    "startSec": 7.88,
+    "endSec": 8.16,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 8.16,
+    "endSec": 8.54,
+    "source": "asr"
+   },
+   {
+    "word": "passing",
+    "startSec": 8.54,
+    "endSec": 8.88,
+    "source": "asr"
+   },
+   {
+    "word": "work",
+    "startSec": 8.88,
+    "endSec": 9.22,
+    "source": "asr"
+   },
+   {
+    "word": "along.",
+    "startSec": 9.22,
+    "endSec": 9.56,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 10.56,
+    "endSec": 10.8,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 10.8,
+    "endSec": 10.98,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 10.98,
+    "endSec": 11.2,
+    "source": "asr"
+   },
+   {
+    "word": "charge",
+    "startSec": 11.2,
+    "endSec": 11.56,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 11.56,
+    "endSec": 11.88,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 11.88,
+    "endSec": 12.1,
+    "source": "asr"
+   },
+   {
+    "word": "chief",
+    "startSec": 12.1,
+    "endSec": 12.26,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 12.26,
+    "endSec": 12.5,
+    "source": "asr"
+   },
+   {
+    "word": "staff.",
+    "startSec": 12.5,
+    "endSec": 12.87,
+    "source": "asr"
+   },
+   {
+    "word": "Everything",
+    "startSec": 13.39,
+    "endSec": 13.9,
+    "source": "asr"
+   },
+   {
+    "word": "routes",
+    "startSec": 13.9,
+    "endSec": 14.29,
+    "source": "asr"
+   },
+   {
+    "word": "through",
+    "startSec": 14.3,
+    "endSec": 14.6,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 14.6,
+    "endSec": 14.93,
+    "source": "asr"
+   },
+   {
+    "word": "It",
+    "startSec": 15.23,
+    "endSec": 15.38,
+    "source": "asr"
+   },
+   {
+    "word": "knows",
+    "startSec": 15.38,
+    "endSec": 15.58,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 15.58,
+    "endSec": 15.84,
+    "source": "asr"
+   },
+   {
+    "word": "calendar,",
+    "startSec": 15.84,
+    "endSec": 16.27,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 16.5,
+    "endSec": 16.76,
+    "source": "asr"
+   },
+   {
+    "word": "priorities,",
+    "startSec": 16.76,
+    "endSec": 17.32,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 17.67,
+    "endSec": 17.92,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 17.92,
+    "endSec": 18.06,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 18.06,
+    "endSec": 18.2,
+    "source": "asr"
+   },
+   {
+    "word": "have",
+    "startSec": 18.2,
+    "endSec": 18.5,
+    "source": "asr"
+   },
+   {
+    "word": "already",
+    "startSec": 18.5,
+    "endSec": 18.8,
+    "source": "asr"
+   },
+   {
+    "word": "decided.",
+    "startSec": 18.8,
+    "endSec": 19.29,
+    "source": "asr"
+   },
+   {
+    "word": "Keep",
+    "startSec": 20.31,
+    "endSec": 20.7,
+    "source": "asr"
+   },
+   {
+    "word": "each",
+    "startSec": 20.7,
+    "endSec": 21.1,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 21.1,
+    "endSec": 21.4,
+    "source": "asr"
+   },
+   {
+    "word": "narrow.",
+    "startSec": 21.4,
+    "endSec": 21.84,
+    "source": "asr"
+   },
+   {
+    "word": "One",
+    "startSec": 22.47,
+    "endSec": 22.8,
+    "source": "asr"
+   },
+   {
+    "word": "job,",
+    "startSec": 22.8,
+    "endSec": 23.1,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 23.49,
+    "endSec": 23.9,
+    "source": "asr"
+   },
+   {
+    "word": "set",
+    "startSec": 23.9,
+    "endSec": 24.04,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 24.04,
+    "endSec": 24.22,
+    "source": "asr"
+   },
+   {
+    "word": "tools,",
+    "startSec": 24.22,
+    "endSec": 24.58,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 25.03,
+    "endSec": 25.34,
+    "source": "asr"
+   },
+   {
+    "word": "memory.",
+    "startSec": 25.34,
+    "endSec": 25.67,
+    "source": "asr"
+   },
+   {
+    "word": "Give",
+    "startSec": 26.2,
+    "endSec": 26.7,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 26.7,
+    "endSec": 26.86,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 26.86,
+    "endSec": 27.02,
+    "source": "asr"
+   },
+   {
+    "word": "ten",
+    "startSec": 27.02,
+    "endSec": 27.32,
+    "source": "interp"
+   },
+   {
+    "word": "jobs",
+    "startSec": 27.32,
+    "endSec": 27.68,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 27.68,
+    "endSec": 28.06,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 28.06,
+    "endSec": 28.26,
+    "source": "asr"
+   },
+   {
+    "word": "forgets",
+    "startSec": 28.26,
+    "endSec": 28.72,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 28.72,
+    "endSec": 28.86,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 28.86,
+    "endSec": 28.94,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 28.94,
+    "endSec": 29.16,
+    "source": "asr"
+   },
+   {
+    "word": "for.",
+    "startSec": 29.16,
+    "endSec": 29.33,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 30.34,
+    "endSec": 30.58,
+    "source": "asr"
+   },
+   {
+    "word": "handoff",
+    "startSec": 30.58,
+    "endSec": 31.1,
+    "source": "interp"
+   },
+   {
+    "word": "is",
+    "startSec": 31.1,
+    "endSec": 31.32,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 31.34,
+    "endSec": 31.46,
+    "source": "asr"
+   },
+   {
+    "word": "part",
+    "startSec": 31.46,
+    "endSec": 31.66,
+    "source": "asr"
+   },
+   {
+    "word": "most",
+    "startSec": 31.66,
+    "endSec": 31.89,
+    "source": "asr"
+   },
+   {
+    "word": "people",
+    "startSec": 31.9,
+    "endSec": 32.24,
+    "source": "asr"
+   },
+   {
+    "word": "skip.",
+    "startSec": 32.24,
+    "endSec": 32.59,
+    "source": "asr"
+   },
+   {
+    "word": "When",
+    "startSec": 33.25,
+    "endSec": 33.42,
+    "source": "asr"
+   },
+   {
+    "word": "something",
+    "startSec": 33.42,
+    "endSec": 33.7,
+    "source": "asr"
+   },
+   {
+    "word": "urgent",
+    "startSec": 33.76,
+    "endSec": 34.12,
+    "source": "asr"
+   },
+   {
+    "word": "lands,",
+    "startSec": 34.12,
+    "endSec": 34.55,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 34.77,
+    "endSec": 34.98,
+    "source": "asr"
+   },
+   {
+    "word": "mail",
+    "startSec": 34.98,
+    "endSec": 35.22,
+    "source": "interp"
+   },
+   {
+    "word": "bot",
+    "startSec": 35.22,
+    "endSec": 35.52,
+    "source": "asr"
+   },
+   {
+    "word": "flags",
+    "startSec": 35.52,
+    "endSec": 35.86,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 35.86,
+    "endSec": 36.12,
+    "source": "asr"
+   },
+   {
+    "word": "chief",
+    "startSec": 36.12,
+    "endSec": 36.2,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 36.2,
+    "endSec": 36.42,
+    "source": "asr"
+   },
+   {
+    "word": "staff,",
+    "startSec": 36.42,
+    "endSec": 36.63,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 37.1,
+    "endSec": 37.28,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 37.28,
+    "endSec": 37.38,
+    "source": "asr"
+   },
+   {
+    "word": "chief",
+    "startSec": 37.38,
+    "endSec": 37.5,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 37.5,
+    "endSec": 37.72,
+    "source": "asr"
+   },
+   {
+    "word": "staff",
+    "startSec": 37.72,
+    "endSec": 38.0,
+    "source": "asr"
+   },
+   {
+    "word": "blocks",
+    "startSec": 38.1,
+    "endSec": 38.38,
+    "source": "asr"
+   },
+   {
+    "word": "time",
+    "startSec": 38.38,
+    "endSec": 38.68,
+    "source": "asr"
+   },
+   {
+    "word": "on",
+    "startSec": 38.68,
+    "endSec": 38.78,
+    "source": "interp"
+   },
+   {
+    "word": "your",
+    "startSec": 38.78,
+    "endSec": 38.98,
+    "source": "interp"
+   },
+   {
+    "word": "calendar.",
+    "startSec": 38.98,
+    "endSec": 39.28,
+    "source": "asr"
+   },
+   {
+    "word": "By",
+    "startSec": 40.04,
+    "endSec": 40.24,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 40.24,
+    "endSec": 40.38,
+    "source": "asr"
+   },
+   {
+    "word": "time",
+    "startSec": 40.38,
+    "endSec": 40.52,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 40.52,
+    "endSec": 40.7,
+    "source": "asr"
+   },
+   {
+    "word": "see",
+    "startSec": 40.7,
+    "endSec": 40.84,
+    "source": "asr"
+   },
+   {
+    "word": "it,",
+    "startSec": 40.84,
+    "endSec": 40.88,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 41.24,
+    "endSec": 41.42,
+    "source": "asr"
+   },
+   {
+    "word": "work",
+    "startSec": 41.42,
+    "endSec": 41.56,
+    "source": "asr"
+   },
+   {
+    "word": "has",
+    "startSec": 41.56,
+    "endSec": 41.76,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 41.76,
+    "endSec": 41.98,
+    "source": "asr"
+   },
+   {
+    "word": "slot.",
+    "startSec": 41.98,
+    "endSec": 42.22,
+    "source": "asr"
+   },
+   {
+    "word": "You",
+    "startSec": 42.73,
+    "endSec": 42.92,
+    "source": "asr"
+   },
+   {
+    "word": "decide.",
+    "startSec": 42.92,
+    "endSec": 43.38,
+    "source": "asr"
+   },
+   {
+    "word": "You",
+    "startSec": 43.38,
+    "endSec": 43.94,
+    "source": "asr"
+   },
+   {
+    "word": "don't",
+    "startSec": 43.94,
+    "endSec": 44.22,
+    "source": "asr"
+   },
+   {
+    "word": "discover.",
+    "startSec": 44.22,
+    "endSec": 44.49,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S05",
+  "audioSec": 62.96,
+  "words": [
+   {
+    "word": "Say",
+    "startSec": 0.3,
+    "endSec": 0.56,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 0.56,
+    "endSec": 0.8,
+    "source": "asr"
+   },
+   {
+    "word": "inbox",
+    "startSec": 0.8,
+    "endSec": 1.16,
+    "source": "asr"
+   },
+   {
+    "word": "eats",
+    "startSec": 1.16,
+    "endSec": 1.48,
+    "source": "asr"
+   },
+   {
+    "word": "two",
+    "startSec": 1.54,
+    "endSec": 1.84,
+    "source": "interp"
+   },
+   {
+    "word": "hours",
+    "startSec": 1.84,
+    "endSec": 2.08,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 2.08,
+    "endSec": 2.24,
+    "source": "asr"
+   },
+   {
+    "word": "day.",
+    "startSec": 2.24,
+    "endSec": 2.31,
+    "source": "asr"
+   },
+   {
+    "word": "That's",
+    "startSec": 2.82,
+    "endSec": 3.1,
+    "source": "asr"
+   },
+   {
+    "word": "ten",
+    "startSec": 3.1,
+    "endSec": 3.32,
+    "source": "interp"
+   },
+   {
+    "word": "hours",
+    "startSec": 3.32,
+    "endSec": 3.58,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 3.58,
+    "endSec": 3.76,
+    "source": "asr"
+   },
+   {
+    "word": "week.",
+    "startSec": 3.82,
+    "endSec": 3.86,
+    "source": "asr"
+   },
+   {
+    "word": "Over",
+    "startSec": 4.38,
+    "endSec": 4.64,
+    "source": "asr"
+   },
+   {
+    "word": "fifty",
+    "startSec": 4.64,
+    "endSec": 4.94,
+    "source": "interp"
+   },
+   {
+    "word": "working",
+    "startSec": 4.94,
+    "endSec": 5.28,
+    "source": "asr"
+   },
+   {
+    "word": "weeks,",
+    "startSec": 5.28,
+    "endSec": 5.53,
+    "source": "asr"
+   },
+   {
+    "word": "that's",
+    "startSec": 5.79,
+    "endSec": 5.95,
+    "source": "asr"
+   },
+   {
+    "word": "five",
+    "startSec": 6.11,
+    "endSec": 6.34,
+    "source": "interp"
+   },
+   {
+    "word": "hundred",
+    "startSec": 6.34,
+    "endSec": 6.74,
+    "source": "interp"
+   },
+   {
+    "word": "hours",
+    "startSec": 6.74,
+    "endSec": 7.3,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 7.3,
+    "endSec": 7.62,
+    "source": "asr"
+   },
+   {
+    "word": "year.",
+    "startSec": 7.62,
+    "endSec": 7.8,
+    "source": "asr"
+   },
+   {
+    "word": "Half",
+    "startSec": 8.41,
+    "endSec": 8.68,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 8.7,
+    "endSec": 8.82,
+    "source": "asr"
+   },
+   {
+    "word": "thousand",
+    "startSec": 8.82,
+    "endSec": 9.02,
+    "source": "asr"
+   },
+   {
+    "word": "hours,",
+    "startSec": 9.02,
+    "endSec": 9.4,
+    "source": "asr"
+   },
+   {
+    "word": "spent",
+    "startSec": 9.74,
+    "endSec": 9.96,
+    "source": "asr"
+   },
+   {
+    "word": "sorting.",
+    "startSec": 9.96,
+    "endSec": 10.41,
+    "source": "asr"
+   },
+   {
+    "word": "Now",
+    "startSec": 11.44,
+    "endSec": 11.68,
+    "source": "asr"
+   },
+   {
+    "word": "give",
+    "startSec": 11.68,
+    "endSec": 11.84,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 11.84,
+    "endSec": 12.04,
+    "source": "asr"
+   },
+   {
+    "word": "morning",
+    "startSec": 12.04,
+    "endSec": 12.24,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 12.24,
+    "endSec": 12.54,
+    "source": "asr"
+   },
+   {
+    "word": "two",
+    "startSec": 12.54,
+    "endSec": 12.76,
+    "source": "asr"
+   },
+   {
+    "word": "bots.",
+    "startSec": 12.76,
+    "endSec": 13.08,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 13.66,
+    "endSec": 13.84,
+    "source": "asr"
+   },
+   {
+    "word": "first",
+    "startSec": 13.84,
+    "endSec": 14.16,
+    "source": "asr"
+   },
+   {
+    "word": "reads",
+    "startSec": 14.28,
+    "endSec": 14.6,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 14.6,
+    "endSec": 14.88,
+    "source": "asr"
+   },
+   {
+    "word": "calendar",
+    "startSec": 14.88,
+    "endSec": 15.12,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 15.12,
+    "endSec": 15.48,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 15.48,
+    "endSec": 15.64,
+    "source": "asr"
+   },
+   {
+    "word": "wake.",
+    "startSec": 15.64,
+    "endSec": 15.8,
+    "source": "asr"
+   },
+   {
+    "word": "It",
+    "startSec": 16.31,
+    "endSec": 16.46,
+    "source": "asr"
+   },
+   {
+    "word": "sends",
+    "startSec": 16.46,
+    "endSec": 16.66,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 16.66,
+    "endSec": 17.18,
+    "source": "asr"
+   },
+   {
+    "word": "short",
+    "startSec": 17.18,
+    "endSec": 17.44,
+    "source": "asr"
+   },
+   {
+    "word": "brief:",
+    "startSec": 17.44,
+    "endSec": 17.63,
+    "source": "asr"
+   },
+   {
+    "word": "today's",
+    "startSec": 18.16,
+    "endSec": 18.56,
+    "source": "asr"
+   },
+   {
+    "word": "meetings,",
+    "startSec": 18.56,
+    "endSec": 18.92,
+    "source": "asr"
+   },
+   {
+    "word": "who",
+    "startSec": 19.22,
+    "endSec": 19.44,
+    "source": "asr"
+   },
+   {
+    "word": "they",
+    "startSec": 19.44,
+    "endSec": 19.6,
+    "source": "interp"
+   },
+   {
+    "word": "are",
+    "startSec": 19.6,
+    "endSec": 19.72,
+    "source": "interp"
+   },
+   {
+    "word": "with,",
+    "startSec": 19.72,
+    "endSec": 19.85,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 20.43,
+    "endSec": 20.44,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 20.44,
+    "endSec": 20.58,
+    "source": "asr"
+   },
+   {
+    "word": "prepare,",
+    "startSec": 20.58,
+    "endSec": 20.93,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 21.25,
+    "endSec": 21.38,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 21.38,
+    "endSec": 21.6,
+    "source": "asr"
+   },
+   {
+    "word": "top",
+    "startSec": 21.6,
+    "endSec": 21.8,
+    "source": "asr"
+   },
+   {
+    "word": "three",
+    "startSec": 21.8,
+    "endSec": 22.01,
+    "source": "asr"
+   },
+   {
+    "word": "things",
+    "startSec": 22.03,
+    "endSec": 22.28,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 22.28,
+    "endSec": 22.4,
+    "source": "asr"
+   },
+   {
+    "word": "get",
+    "startSec": 22.4,
+    "endSec": 22.54,
+    "source": "asr"
+   },
+   {
+    "word": "done.",
+    "startSec": 22.54,
+    "endSec": 22.68,
+    "source": "asr"
+   },
+   {
+    "word": "Every",
+    "startSec": 23.34,
+    "endSec": 23.6,
+    "source": "asr"
+   },
+   {
+    "word": "Monday,",
+    "startSec": 23.6,
+    "endSec": 23.9,
+    "source": "asr"
+   },
+   {
+    "word": "add",
+    "startSec": 24.29,
+    "endSec": 24.54,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 24.54,
+    "endSec": 24.68,
+    "source": "asr"
+   },
+   {
+    "word": "view",
+    "startSec": 24.68,
+    "endSec": 24.82,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 24.82,
+    "endSec": 24.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 24.98,
+    "endSec": 25.12,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 25.12,
+    "endSec": 25.24,
+    "source": "asr"
+   },
+   {
+    "word": "week,",
+    "startSec": 25.24,
+    "endSec": 25.53,
+    "source": "asr"
+   },
+   {
+    "word": "so",
+    "startSec": 25.71,
+    "endSec": 25.92,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 25.92,
+    "endSec": 26.06,
+    "source": "asr"
+   },
+   {
+    "word": "brief",
+    "startSec": 26.06,
+    "endSec": 26.2,
+    "source": "asr"
+   },
+   {
+    "word": "shows",
+    "startSec": 26.2,
+    "endSec": 26.42,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 26.42,
+    "endSec": 26.64,
+    "source": "asr"
+   },
+   {
+    "word": "week,",
+    "startSec": 26.64,
+    "endSec": 26.87,
+    "source": "asr"
+   },
+   {
+    "word": "not",
+    "startSec": 26.97,
+    "endSec": 27.18,
+    "source": "asr"
+   },
+   {
+    "word": "just",
+    "startSec": 27.18,
+    "endSec": 27.38,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 27.38,
+    "endSec": 27.54,
+    "source": "asr"
+   },
+   {
+    "word": "day.",
+    "startSec": 27.54,
+    "endSec": 27.59,
+    "source": "asr"
+   },
+   {
+    "word": "Keep",
+    "startSec": 28.29,
+    "endSec": 28.48,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 28.48,
+    "endSec": 28.62,
+    "source": "asr"
+   },
+   {
+    "word": "under",
+    "startSec": 28.62,
+    "endSec": 28.74,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 28.74,
+    "endSec": 28.92,
+    "source": "asr"
+   },
+   {
+    "word": "page.",
+    "startSec": 28.92,
+    "endSec": 29.21,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 29.79,
+    "endSec": 30.0,
+    "source": "asr"
+   },
+   {
+    "word": "short",
+    "startSec": 30.0,
+    "endSec": 30.16,
+    "source": "asr"
+   },
+   {
+    "word": "brief",
+    "startSec": 30.16,
+    "endSec": 30.36,
+    "source": "asr"
+   },
+   {
+    "word": "gets",
+    "startSec": 30.36,
+    "endSec": 30.6,
+    "source": "asr"
+   },
+   {
+    "word": "read.",
+    "startSec": 30.6,
+    "endSec": 30.86,
+    "source": "interp"
+   },
+   {
+    "word": "A",
+    "startSec": 31.11,
+    "endSec": 31.32,
+    "source": "asr"
+   },
+   {
+    "word": "long",
+    "startSec": 31.32,
+    "endSec": 31.52,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 31.52,
+    "endSec": 31.7,
+    "source": "asr"
+   },
+   {
+    "word": "gets",
+    "startSec": 31.7,
+    "endSec": 31.88,
+    "source": "asr"
+   },
+   {
+    "word": "skipped.",
+    "startSec": 31.88,
+    "endSec": 32.12,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 33.11,
+    "endSec": 33.26,
+    "source": "asr"
+   },
+   {
+    "word": "second",
+    "startSec": 33.26,
+    "endSec": 33.54,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 33.54,
+    "endSec": 33.71,
+    "source": "asr"
+   },
+   {
+    "word": "sorts",
+    "startSec": 33.88,
+    "endSec": 34.22,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 34.22,
+    "endSec": 34.46,
+    "source": "asr"
+   },
+   {
+    "word": "mail",
+    "startSec": 34.46,
+    "endSec": 34.68,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 34.73,
+    "endSec": 34.94,
+    "source": "asr"
+   },
+   {
+    "word": "drafts",
+    "startSec": 34.94,
+    "endSec": 35.26,
+    "source": "asr"
+   },
+   {
+    "word": "replies",
+    "startSec": 35.27,
+    "endSec": 35.58,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 35.58,
+    "endSec": 35.9,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 35.9,
+    "endSec": 36.1,
+    "source": "asr"
+   },
+   {
+    "word": "voice,",
+    "startSec": 36.12,
+    "endSec": 36.5,
+    "source": "asr"
+   },
+   {
+    "word": "using",
+    "startSec": 36.73,
+    "endSec": 36.96,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 36.96,
+    "endSec": 37.18,
+    "source": "asr"
+   },
+   {
+    "word": "messages",
+    "startSec": 37.18,
+    "endSec": 37.38,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 37.38,
+    "endSec": 37.74,
+    "source": "asr"
+   },
+   {
+    "word": "already",
+    "startSec": 37.74,
+    "endSec": 37.92,
+    "source": "asr"
+   },
+   {
+    "word": "sent",
+    "startSec": 37.92,
+    "endSec": 38.17,
+    "source": "asr"
+   },
+   {
+    "word": "as",
+    "startSec": 38.18,
+    "endSec": 38.4,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 38.4,
+    "endSec": 38.54,
+    "source": "asr"
+   },
+   {
+    "word": "example.",
+    "startSec": 38.54,
+    "endSec": 38.84,
+    "source": "asr"
+   },
+   {
+    "word": "Feed",
+    "startSec": 39.58,
+    "endSec": 39.78,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 39.78,
+    "endSec": 40.0,
+    "source": "asr"
+   },
+   {
+    "word": "twenty",
+    "startSec": 40.0,
+    "endSec": 40.3,
+    "source": "interp"
+   },
+   {
+    "word": "messages",
+    "startSec": 40.3,
+    "endSec": 40.64,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 40.64,
+    "endSec": 40.98,
+    "source": "asr"
+   },
+   {
+    "word": "sent",
+    "startSec": 40.98,
+    "endSec": 41.12,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 41.14,
+    "endSec": 41.42,
+    "source": "asr"
+   },
+   {
+    "word": "liked,",
+    "startSec": 41.42,
+    "endSec": 41.58,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 42.05,
+    "endSec": 42.14,
+    "source": "asr"
+   },
+   {
+    "word": "tell",
+    "startSec": 42.14,
+    "endSec": 42.27,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 42.29,
+    "endSec": 42.4,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 42.4,
+    "endSec": 42.52,
+    "source": "asr"
+   },
+   {
+    "word": "ones",
+    "startSec": 42.52,
+    "endSec": 42.66,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 42.66,
+    "endSec": 42.82,
+    "source": "asr"
+   },
+   {
+    "word": "would",
+    "startSec": 42.82,
+    "endSec": 43.06,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 43.06,
+    "endSec": 43.22,
+    "source": "asr"
+   },
+   {
+    "word": "send.",
+    "startSec": 43.22,
+    "endSec": 43.56,
+    "source": "asr"
+   },
+   {
+    "word": "That's",
+    "startSec": 44.03,
+    "endSec": 44.28,
+    "source": "asr"
+   },
+   {
+    "word": "how",
+    "startSec": 44.28,
+    "endSec": 44.38,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 44.38,
+    "endSec": 44.6,
+    "source": "asr"
+   },
+   {
+    "word": "learns",
+    "startSec": 44.6,
+    "endSec": 44.62,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 44.62,
+    "endSec": 44.82,
+    "source": "asr"
+   },
+   {
+    "word": "voice.",
+    "startSec": 44.82,
+    "endSec": 45.02,
+    "source": "asr"
+   },
+   {
+    "word": "For",
+    "startSec": 45.86,
+    "endSec": 45.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 45.98,
+    "endSec": 46.08,
+    "source": "asr"
+   },
+   {
+    "word": "first",
+    "startSec": 46.08,
+    "endSec": 46.26,
+    "source": "asr"
+   },
+   {
+    "word": "few",
+    "startSec": 46.26,
+    "endSec": 46.42,
+    "source": "asr"
+   },
+   {
+    "word": "weeks,",
+    "startSec": 46.42,
+    "endSec": 46.67,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 46.87,
+    "endSec": 47.06,
+    "source": "asr"
+   },
+   {
+    "word": "only",
+    "startSec": 47.06,
+    "endSec": 47.26,
+    "source": "asr"
+   },
+   {
+    "word": "drafts.",
+    "startSec": 47.26,
+    "endSec": 47.65,
+    "source": "asr"
+   },
+   {
+    "word": "Every",
+    "startSec": 48.08,
+    "endSec": 48.44,
+    "source": "interp"
+   },
+   {
+    "word": "Friday,",
+    "startSec": 48.44,
+    "endSec": 48.78,
+    "source": "interp"
+   },
+   {
+    "word": "compare",
+    "startSec": 48.78,
+    "endSec": 49.12,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 49.12,
+    "endSec": 49.28,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 49.28,
+    "endSec": 49.46,
+    "source": "asr"
+   },
+   {
+    "word": "wrote",
+    "startSec": 49.46,
+    "endSec": 49.63,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 49.76,
+    "endSec": 49.96,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 49.96,
+    "endSec": 50.1,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 50.1,
+    "endSec": 50.32,
+    "source": "asr"
+   },
+   {
+    "word": "actually",
+    "startSec": 50.32,
+    "endSec": 50.6,
+    "source": "asr"
+   },
+   {
+    "word": "sent,",
+    "startSec": 50.6,
+    "endSec": 50.77,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 51.17,
+    "endSec": 51.34,
+    "source": "asr"
+   },
+   {
+    "word": "tell",
+    "startSec": 51.34,
+    "endSec": 51.46,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 51.46,
+    "endSec": 51.52,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 51.52,
+    "endSec": 51.72,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 51.72,
+    "endSec": 51.72,
+    "source": "asr"
+   },
+   {
+    "word": "changed.",
+    "startSec": 51.72,
+    "endSec": 52.07,
+    "source": "asr"
+   },
+   {
+    "word": "Over",
+    "startSec": 52.82,
+    "endSec": 53.04,
+    "source": "asr"
+   },
+   {
+    "word": "time",
+    "startSec": 53.04,
+    "endSec": 53.44,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 53.44,
+    "endSec": 53.64,
+    "source": "asr"
+   },
+   {
+    "word": "drafts",
+    "startSec": 53.64,
+    "endSec": 53.98,
+    "source": "asr"
+   },
+   {
+    "word": "need",
+    "startSec": 53.98,
+    "endSec": 54.09,
+    "source": "asr"
+   },
+   {
+    "word": "fewer",
+    "startSec": 54.16,
+    "endSec": 54.48,
+    "source": "asr"
+   },
+   {
+    "word": "edits.",
+    "startSec": 54.48,
+    "endSec": 54.8,
+    "source": "asr"
+   },
+   {
+    "word": "That's",
+    "startSec": 55.4,
+    "endSec": 55.74,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 55.74,
+    "endSec": 55.82,
+    "source": "asr"
+   },
+   {
+    "word": "moment",
+    "startSec": 55.82,
+    "endSec": 56.0,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 56.0,
+    "endSec": 56.14,
+    "source": "asr"
+   },
+   {
+    "word": "let",
+    "startSec": 56.14,
+    "endSec": 56.24,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 56.24,
+    "endSec": 56.42,
+    "source": "asr"
+   },
+   {
+    "word": "send",
+    "startSec": 56.42,
+    "endSec": 56.58,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 56.58,
+    "endSec": 56.71,
+    "source": "asr"
+   },
+   {
+    "word": "routine",
+    "startSec": 56.72,
+    "endSec": 57.0,
+    "source": "asr"
+   },
+   {
+    "word": "ones,",
+    "startSec": 57.0,
+    "endSec": 57.29,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 57.71,
+    "endSec": 57.8,
+    "source": "asr"
+   },
+   {
+    "word": "only",
+    "startSec": 57.8,
+    "endSec": 58.02,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 58.02,
+    "endSec": 58.2,
+    "source": "asr"
+   },
+   {
+    "word": "routine",
+    "startSec": 58.2,
+    "endSec": 58.46,
+    "source": "asr"
+   },
+   {
+    "word": "ones.",
+    "startSec": 58.46,
+    "endSec": 58.71,
+    "source": "asr"
+   },
+   {
+    "word": "You",
+    "startSec": 59.25,
+    "endSec": 59.4,
+    "source": "asr"
+   },
+   {
+    "word": "open",
+    "startSec": 59.4,
+    "endSec": 59.62,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 59.62,
+    "endSec": 59.96,
+    "source": "asr"
+   },
+   {
+    "word": "short",
+    "startSec": 59.96,
+    "endSec": 60.24,
+    "source": "asr"
+   },
+   {
+    "word": "list",
+    "startSec": 60.24,
+    "endSec": 60.44,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 60.44,
+    "endSec": 60.62,
+    "source": "asr"
+   },
+   {
+    "word": "decisions,",
+    "startSec": 60.62,
+    "endSec": 60.98,
+    "source": "asr"
+   },
+   {
+    "word": "not",
+    "startSec": 61.31,
+    "endSec": 61.6,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 61.6,
+    "endSec": 61.72,
+    "source": "asr"
+   },
+   {
+    "word": "full",
+    "startSec": 61.72,
+    "endSec": 61.82,
+    "source": "asr"
+   },
+   {
+    "word": "inbox",
+    "startSec": 61.82,
+    "endSec": 62.1,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 62.1,
+    "endSec": 62.3,
+    "source": "asr"
+   },
+   {
+    "word": "process.",
+    "startSec": 62.3,
+    "endSec": 62.58,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S06",
+  "audioSec": 61.2,
+  "words": [
+   {
+    "word": "And",
+    "startSec": 0.28,
+    "endSec": 0.52,
+    "source": "asr"
+   },
+   {
+    "word": "here's",
+    "startSec": 0.52,
+    "endSec": 0.84,
+    "source": "asr"
+   },
+   {
+    "word": "where",
+    "startSec": 0.84,
+    "endSec": 1.0,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 1.0,
+    "endSec": 1.12,
+    "source": "asr"
+   },
+   {
+    "word": "stops",
+    "startSec": 1.12,
+    "endSec": 1.36,
+    "source": "asr"
+   },
+   {
+    "word": "being",
+    "startSec": 1.36,
+    "endSec": 1.62,
+    "source": "asr"
+   },
+   {
+    "word": "about",
+    "startSec": 1.62,
+    "endSec": 2.08,
+    "source": "asr"
+   },
+   {
+    "word": "work.",
+    "startSec": 2.08,
+    "endSec": 2.33,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 2.88,
+    "endSec": 3.1,
+    "source": "asr"
+   },
+   {
+    "word": "same",
+    "startSec": 3.1,
+    "endSec": 3.36,
+    "source": "asr"
+   },
+   {
+    "word": "design",
+    "startSec": 3.36,
+    "endSec": 3.96,
+    "source": "asr"
+   },
+   {
+    "word": "runs",
+    "startSec": 3.96,
+    "endSec": 4.2,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 4.2,
+    "endSec": 4.46,
+    "source": "asr"
+   },
+   {
+    "word": "life,",
+    "startSec": 4.46,
+    "endSec": 4.66,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 5.23,
+    "endSec": 5.44,
+    "source": "asr"
+   },
+   {
+    "word": "that's",
+    "startSec": 5.44,
+    "endSec": 5.88,
+    "source": "asr"
+   },
+   {
+    "word": "where",
+    "startSec": 5.88,
+    "endSec": 6.04,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 6.13,
+    "endSec": 6.24,
+    "source": "asr"
+   },
+   {
+    "word": "hours",
+    "startSec": 6.24,
+    "endSec": 6.54,
+    "source": "asr"
+   },
+   {
+    "word": "are",
+    "startSec": 6.54,
+    "endSec": 6.82,
+    "source": "asr"
+   },
+   {
+    "word": "hiding.",
+    "startSec": 6.82,
+    "endSec": 7.11,
+    "source": "asr"
+   },
+   {
+    "word": "Your",
+    "startSec": 7.88,
+    "endSec": 8.16,
+    "source": "asr"
+   },
+   {
+    "word": "people",
+    "startSec": 8.16,
+    "endSec": 8.5,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 8.5,
+    "endSec": 8.74,
+    "source": "interp"
+   },
+   {
+    "word": "remembers",
+    "startSec": 8.93,
+    "endSec": 9.42,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 9.42,
+    "endSec": 9.66,
+    "source": "asr"
+   },
+   {
+    "word": "people",
+    "startSec": 9.66,
+    "endSec": 9.9,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 9.9,
+    "endSec": 10.14,
+    "source": "asr"
+   },
+   {
+    "word": "meet.",
+    "startSec": 10.14,
+    "endSec": 10.23,
+    "source": "asr"
+   },
+   {
+    "word": "Name,",
+    "startSec": 10.82,
+    "endSec": 11.32,
+    "source": "asr"
+   },
+   {
+    "word": "spelled",
+    "startSec": 11.68,
+    "endSec": 11.9,
+    "source": "asr"
+   },
+   {
+    "word": "right,",
+    "startSec": 11.9,
+    "endSec": 12.19,
+    "source": "asr"
+   },
+   {
+    "word": "how",
+    "startSec": 12.63,
+    "endSec": 12.88,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 12.88,
+    "endSec": 13.08,
+    "source": "asr"
+   },
+   {
+    "word": "met,",
+    "startSec": 13.08,
+    "endSec": 13.22,
+    "source": "asr"
+   },
+   {
+    "word": "who",
+    "startSec": 13.66,
+    "endSec": 13.92,
+    "source": "asr"
+   },
+   {
+    "word": "they",
+    "startSec": 13.92,
+    "endSec": 14.14,
+    "source": "asr"
+   },
+   {
+    "word": "know.",
+    "startSec": 14.14,
+    "endSec": 14.33,
+    "source": "asr"
+   },
+   {
+    "word": "You",
+    "startSec": 14.91,
+    "endSec": 15.14,
+    "source": "asr"
+   },
+   {
+    "word": "tell",
+    "startSec": 15.14,
+    "endSec": 15.34,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 15.34,
+    "endSec": 15.54,
+    "source": "asr"
+   },
+   {
+    "word": "once,",
+    "startSec": 15.54,
+    "endSec": 15.74,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 15.86,
+    "endSec": 15.98,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 15.98,
+    "endSec": 16.2,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 16.2,
+    "endSec": 16.44,
+    "source": "asr"
+   },
+   {
+    "word": "forgets.",
+    "startSec": 16.44,
+    "endSec": 17.67,
+    "source": "asr"
+   },
+   {
+    "word": "Ask",
+    "startSec": 17.67,
+    "endSec": 17.9,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 17.9,
+    "endSec": 18.1,
+    "source": "asr"
+   },
+   {
+    "word": "who",
+    "startSec": 18.1,
+    "endSec": 18.22,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 18.22,
+    "endSec": 18.38,
+    "source": "asr"
+   },
+   {
+    "word": "met",
+    "startSec": 18.38,
+    "endSec": 18.52,
+    "source": "asr"
+   },
+   {
+    "word": "last",
+    "startSec": 18.52,
+    "endSec": 18.9,
+    "source": "asr"
+   },
+   {
+    "word": "month",
+    "startSec": 18.9,
+    "endSec": 19.14,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 19.24,
+    "endSec": 19.4,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 19.4,
+    "endSec": 19.52,
+    "source": "asr"
+   },
+   {
+    "word": "should",
+    "startSec": 19.52,
+    "endSec": 19.74,
+    "source": "asr"
+   },
+   {
+    "word": "introduce",
+    "startSec": 19.74,
+    "endSec": 20.14,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 20.14,
+    "endSec": 20.36,
+    "source": "asr"
+   },
+   {
+    "word": "someone,",
+    "startSec": 20.36,
+    "endSec": 20.6,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 20.94,
+    "endSec": 21.16,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 21.16,
+    "endSec": 21.38,
+    "source": "asr"
+   },
+   {
+    "word": "answers",
+    "startSec": 21.38,
+    "endSec": 21.64,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 21.64,
+    "endSec": 21.98,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 21.98,
+    "endSec": 22.22,
+    "source": "asr"
+   },
+   {
+    "word": "line.",
+    "startSec": 22.22,
+    "endSec": 22.49,
+    "source": "asr"
+   },
+   {
+    "word": "For",
+    "startSec": 23.4,
+    "endSec": 23.58,
+    "source": "asr"
+   },
+   {
+    "word": "travel,",
+    "startSec": 23.58,
+    "endSec": 23.95,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 24.31,
+    "endSec": 24.68,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 24.68,
+    "endSec": 25.0,
+    "source": "asr"
+   },
+   {
+    "word": "holds",
+    "startSec": 25.0,
+    "endSec": 25.26,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 25.26,
+    "endSec": 25.5,
+    "source": "asr"
+   },
+   {
+    "word": "preferences,",
+    "startSec": 25.5,
+    "endSec": 26.0,
+    "source": "asr"
+   },
+   {
+    "word": "compares",
+    "startSec": 26.49,
+    "endSec": 26.7,
+    "source": "asr"
+   },
+   {
+    "word": "flights",
+    "startSec": 26.7,
+    "endSec": 27.26,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 27.26,
+    "endSec": 27.54,
+    "source": "asr"
+   },
+   {
+    "word": "hotels,",
+    "startSec": 27.54,
+    "endSec": 28.05,
+    "source": "asr"
+   },
+   {
+    "word": "sends",
+    "startSec": 28.44,
+    "endSec": 28.74,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 28.74,
+    "endSec": 28.98,
+    "source": "asr"
+   },
+   {
+    "word": "top",
+    "startSec": 28.98,
+    "endSec": 29.18,
+    "source": "asr"
+   },
+   {
+    "word": "three,",
+    "startSec": 29.27,
+    "endSec": 29.6,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 29.9,
+    "endSec": 30.0,
+    "source": "asr"
+   },
+   {
+    "word": "adds",
+    "startSec": 30.09,
+    "endSec": 30.4,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 30.4,
+    "endSec": 30.62,
+    "source": "asr"
+   },
+   {
+    "word": "booking",
+    "startSec": 30.62,
+    "endSec": 30.78,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 30.78,
+    "endSec": 30.97,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 31.03,
+    "endSec": 31.18,
+    "source": "asr"
+   },
+   {
+    "word": "calendar",
+    "startSec": 31.18,
+    "endSec": 31.48,
+    "source": "asr"
+   },
+   {
+    "word": "once",
+    "startSec": 31.48,
+    "endSec": 31.76,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 31.76,
+    "endSec": 31.9,
+    "source": "asr"
+   },
+   {
+    "word": "pick",
+    "startSec": 31.9,
+    "endSec": 32.06,
+    "source": "asr"
+   },
+   {
+    "word": "one.",
+    "startSec": 32.06,
+    "endSec": 32.17,
+    "source": "asr"
+   },
+   {
+    "word": "Running",
+    "startSec": 32.86,
+    "endSec": 33.12,
+    "source": "asr"
+   },
+   {
+    "word": "late,",
+    "startSec": 33.12,
+    "endSec": 33.33,
+    "source": "asr"
+   },
+   {
+    "word": "or",
+    "startSec": 33.69,
+    "endSec": 33.84,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 33.84,
+    "endSec": 34.04,
+    "source": "asr"
+   },
+   {
+    "word": "flight",
+    "startSec": 34.04,
+    "endSec": 34.2,
+    "source": "asr"
+   },
+   {
+    "word": "moves?",
+    "startSec": 34.2,
+    "endSec": 34.55,
+    "source": "asr"
+   },
+   {
+    "word": "Tell",
+    "startSec": 35.11,
+    "endSec": 35.3,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 35.3,
+    "endSec": 35.48,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 35.48,
+    "endSec": 35.64,
+    "source": "asr"
+   },
+   {
+    "word": "readjust",
+    "startSec": 35.64,
+    "endSec": 36.0,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 36.0,
+    "endSec": 36.22,
+    "source": "asr"
+   },
+   {
+    "word": "day,",
+    "startSec": 36.22,
+    "endSec": 36.31,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 36.77,
+    "endSec": 36.94,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 36.94,
+    "endSec": 37.16,
+    "source": "asr"
+   },
+   {
+    "word": "rebuilds",
+    "startSec": 37.16,
+    "endSec": 37.66,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 37.68,
+    "endSec": 37.86,
+    "source": "asr"
+   },
+   {
+    "word": "plan",
+    "startSec": 37.86,
+    "endSec": 38.02,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 38.02,
+    "endSec": 38.16,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 38.16,
+    "endSec": 38.36,
+    "source": "asr"
+   },
+   {
+    "word": "calendar.",
+    "startSec": 38.36,
+    "endSec": 38.66,
+    "source": "asr"
+   },
+   {
+    "word": "At",
+    "startSec": 39.55,
+    "endSec": 39.78,
+    "source": "asr"
+   },
+   {
+    "word": "home,",
+    "startSec": 39.78,
+    "endSec": 40.0,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 40.33,
+    "endSec": 40.64,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 40.64,
+    "endSec": 40.84,
+    "source": "asr"
+   },
+   {
+    "word": "holds",
+    "startSec": 40.84,
+    "endSec": 41.14,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 41.14,
+    "endSec": 41.38,
+    "source": "asr"
+   },
+   {
+    "word": "kids'",
+    "startSec": 41.38,
+    "endSec": 41.52,
+    "source": "asr"
+   },
+   {
+    "word": "appointments,",
+    "startSec": 41.52,
+    "endSec": 42.16,
+    "source": "asr"
+   },
+   {
+    "word": "school",
+    "startSec": 42.47,
+    "endSec": 42.86,
+    "source": "asr"
+   },
+   {
+    "word": "events,",
+    "startSec": 42.86,
+    "endSec": 43.23,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 43.35,
+    "endSec": 43.62,
+    "source": "asr"
+   },
+   {
+    "word": "sports,",
+    "startSec": 43.62,
+    "endSec": 43.94,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 44.47,
+    "endSec": 44.68,
+    "source": "asr"
+   },
+   {
+    "word": "reminds",
+    "startSec": 44.68,
+    "endSec": 44.98,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 44.98,
+    "endSec": 45.2,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 45.2,
+    "endSec": 45.32,
+    "source": "asr"
+   },
+   {
+    "word": "night",
+    "startSec": 45.32,
+    "endSec": 45.48,
+    "source": "asr"
+   },
+   {
+    "word": "before,",
+    "startSec": 45.48,
+    "endSec": 45.79,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 46.25,
+    "endSec": 46.44,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 46.51,
+    "endSec": 46.64,
+    "source": "asr"
+   },
+   {
+    "word": "time,",
+    "startSec": 46.64,
+    "endSec": 46.99,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 47.24,
+    "endSec": 47.32,
+    "source": "asr"
+   },
+   {
+    "word": "place,",
+    "startSec": 47.32,
+    "endSec": 47.66,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 47.84,
+    "endSec": 48.02,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 48.02,
+    "endSec": 48.16,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 48.16,
+    "endSec": 48.26,
+    "source": "asr"
+   },
+   {
+    "word": "bring.",
+    "startSec": 48.26,
+    "endSec": 48.41,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 49.28,
+    "endSec": 49.5,
+    "source": "asr"
+   },
+   {
+    "word": "family",
+    "startSec": 49.5,
+    "endSec": 49.82,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 49.82,
+    "endSec": 50.02,
+    "source": "asr"
+   },
+   {
+    "word": "can",
+    "startSec": 50.11,
+    "endSec": 50.36,
+    "source": "asr"
+   },
+   {
+    "word": "even",
+    "startSec": 50.36,
+    "endSec": 50.55,
+    "source": "asr"
+   },
+   {
+    "word": "fill",
+    "startSec": 50.57,
+    "endSec": 50.74,
+    "source": "asr"
+   },
+   {
+    "word": "out",
+    "startSec": 50.74,
+    "endSec": 51.04,
+    "source": "asr"
+   },
+   {
+    "word": "forms",
+    "startSec": 51.04,
+    "endSec": 51.34,
+    "source": "asr"
+   },
+   {
+    "word": "when",
+    "startSec": 51.34,
+    "endSec": 51.58,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 51.58,
+    "endSec": 51.74,
+    "source": "asr"
+   },
+   {
+    "word": "ask,",
+    "startSec": 51.74,
+    "endSec": 51.91,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 52.34,
+    "endSec": 52.52,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 52.52,
+    "endSec": 52.64,
+    "source": "asr"
+   },
+   {
+    "word": "gets",
+    "startSec": 52.64,
+    "endSec": 52.74,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 52.74,
+    "endSec": 52.92,
+    "source": "asr"
+   },
+   {
+    "word": "okay",
+    "startSec": 52.92,
+    "endSec": 53.16,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 53.16,
+    "endSec": 53.46,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 53.46,
+    "endSec": 53.62,
+    "source": "asr"
+   },
+   {
+    "word": "submits",
+    "startSec": 53.62,
+    "endSec": 53.88,
+    "source": "asr"
+   },
+   {
+    "word": "anything.",
+    "startSec": 53.88,
+    "endSec": 54.18,
+    "source": "asr"
+   },
+   {
+    "word": "None",
+    "startSec": 55.11,
+    "endSec": 55.5,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 55.5,
+    "endSec": 55.56,
+    "source": "asr"
+   },
+   {
+    "word": "these",
+    "startSec": 55.56,
+    "endSec": 55.76,
+    "source": "asr"
+   },
+   {
+    "word": "bots",
+    "startSec": 55.76,
+    "endSec": 56.06,
+    "source": "asr"
+   },
+   {
+    "word": "decide",
+    "startSec": 56.06,
+    "endSec": 56.6,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 56.6,
+    "endSec": 57.02,
+    "source": "asr"
+   },
+   {
+    "word": "you.",
+    "startSec": 57.02,
+    "endSec": 57.1,
+    "source": "asr"
+   },
+   {
+    "word": "They",
+    "startSec": 57.63,
+    "endSec": 57.82,
+    "source": "asr"
+   },
+   {
+    "word": "remember,",
+    "startSec": 57.82,
+    "endSec": 58.21,
+    "source": "asr"
+   },
+   {
+    "word": "they",
+    "startSec": 58.55,
+    "endSec": 58.74,
+    "source": "asr"
+   },
+   {
+    "word": "remind,",
+    "startSec": 58.74,
+    "endSec": 59.18,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 59.62,
+    "endSec": 59.74,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 59.74,
+    "endSec": 59.96,
+    "source": "asr"
+   },
+   {
+    "word": "decision",
+    "startSec": 59.96,
+    "endSec": 60.24,
+    "source": "asr"
+   },
+   {
+    "word": "stays",
+    "startSec": 60.24,
+    "endSec": 60.62,
+    "source": "asr"
+   },
+   {
+    "word": "yours.",
+    "startSec": 60.62,
+    "endSec": 60.96,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S07",
+  "audioSec": 44.2,
+  "words": [
+   {
+    "word": "Now",
+    "startSec": 0.26,
+    "endSec": 0.51,
+    "source": "asr"
+   },
+   {
+    "word": "scale",
+    "startSec": 0.52,
+    "endSec": 0.74,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 0.74,
+    "endSec": 0.84,
+    "source": "asr"
+   },
+   {
+    "word": "One",
+    "startSec": 1.44,
+    "endSec": 1.84,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 1.84,
+    "endSec": 2.06,
+    "source": "asr"
+   },
+   {
+    "word": "per",
+    "startSec": 2.14,
+    "endSec": 2.38,
+    "source": "asr"
+   },
+   {
+    "word": "person",
+    "startSec": 2.38,
+    "endSec": 2.66,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 2.66,
+    "endSec": 2.92,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 2.92,
+    "endSec": 3.1,
+    "source": "asr"
+   },
+   {
+    "word": "start.",
+    "startSec": 3.1,
+    "endSec": 3.12,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 3.87,
+    "endSec": 4.14,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 4.14,
+    "endSec": 4.32,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 4.32,
+    "endSec": 4.52,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 4.52,
+    "endSec": 4.74,
+    "source": "asr"
+   },
+   {
+    "word": "team",
+    "startSec": 4.74,
+    "endSec": 5.1,
+    "source": "asr"
+   },
+   {
+    "word": "can",
+    "startSec": 5.1,
+    "endSec": 5.34,
+    "source": "asr"
+   },
+   {
+    "word": "talk",
+    "startSec": 5.34,
+    "endSec": 5.58,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 5.58,
+    "endSec": 5.78,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 5.78,
+    "endSec": 6.02,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 6.02,
+    "endSec": 6.26,
+    "source": "asr"
+   },
+   {
+    "word": "next",
+    "startSec": 6.26,
+    "endSec": 6.56,
+    "source": "asr"
+   },
+   {
+    "word": "step.",
+    "startSec": 6.56,
+    "endSec": 6.77,
+    "source": "asr"
+   },
+   {
+    "word": "Put",
+    "startSec": 7.49,
+    "endSec": 7.66,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 7.66,
+    "endSec": 7.92,
+    "source": "asr"
+   },
+   {
+    "word": "team",
+    "startSec": 7.92,
+    "endSec": 8.22,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 8.22,
+    "endSec": 8.4,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 8.47,
+    "endSec": 8.7,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 8.7,
+    "endSec": 8.86,
+    "source": "asr"
+   },
+   {
+    "word": "shared",
+    "startSec": 8.86,
+    "endSec": 9.06,
+    "source": "asr"
+   },
+   {
+    "word": "room,",
+    "startSec": 9.06,
+    "endSec": 9.5,
+    "source": "asr"
+   },
+   {
+    "word": "where",
+    "startSec": 9.76,
+    "endSec": 10.04,
+    "source": "asr"
+   },
+   {
+    "word": "everyone",
+    "startSec": 10.04,
+    "endSec": 10.36,
+    "source": "asr"
+   },
+   {
+    "word": "can",
+    "startSec": 10.36,
+    "endSec": 10.72,
+    "source": "asr"
+   },
+   {
+    "word": "ask",
+    "startSec": 10.72,
+    "endSec": 10.92,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 10.92,
+    "endSec": 10.98,
+    "source": "asr"
+   },
+   {
+    "word": "It",
+    "startSec": 11.68,
+    "endSec": 11.84,
+    "source": "asr"
+   },
+   {
+    "word": "answers",
+    "startSec": 11.84,
+    "endSec": 12.16,
+    "source": "asr"
+   },
+   {
+    "word": "from",
+    "startSec": 12.16,
+    "endSec": 12.52,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 12.52,
+    "endSec": 12.6,
+    "source": "asr"
+   },
+   {
+    "word": "same",
+    "startSec": 12.6,
+    "endSec": 12.9,
+    "source": "asr"
+   },
+   {
+    "word": "brain",
+    "startSec": 12.9,
+    "endSec": 13.28,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 13.28,
+    "endSec": 13.66,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 13.66,
+    "endSec": 13.74,
+    "source": "asr"
+   },
+   {
+    "word": "same",
+    "startSec": 13.74,
+    "endSec": 14.1,
+    "source": "asr"
+   },
+   {
+    "word": "rules.",
+    "startSec": 14.1,
+    "endSec": 14.59,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 15.17,
+    "endSec": 15.4,
+    "source": "asr"
+   },
+   {
+    "word": "new",
+    "startSec": 15.4,
+    "endSec": 15.64,
+    "source": "asr"
+   },
+   {
+    "word": "hire",
+    "startSec": 15.64,
+    "endSec": 15.92,
+    "source": "asr"
+   },
+   {
+    "word": "asks",
+    "startSec": 15.92,
+    "endSec": 16.2,
+    "source": "asr"
+   },
+   {
+    "word": "how",
+    "startSec": 16.2,
+    "endSec": 16.44,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 16.44,
+    "endSec": 16.6,
+    "source": "asr"
+   },
+   {
+    "word": "team",
+    "startSec": 16.6,
+    "endSec": 16.8,
+    "source": "asr"
+   },
+   {
+    "word": "handles",
+    "startSec": 16.8,
+    "endSec": 17.12,
+    "source": "asr"
+   },
+   {
+    "word": "refunds.",
+    "startSec": 17.12,
+    "endSec": 18.21,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 18.21,
+    "endSec": 18.34,
+    "source": "asr"
+   },
+   {
+    "word": "designer",
+    "startSec": 18.34,
+    "endSec": 18.64,
+    "source": "asr"
+   },
+   {
+    "word": "asks",
+    "startSec": 18.64,
+    "endSec": 19.02,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 19.02,
+    "endSec": 19.26,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 19.26,
+    "endSec": 19.42,
+    "source": "asr"
+   },
+   {
+    "word": "brand",
+    "startSec": 19.42,
+    "endSec": 19.6,
+    "source": "asr"
+   },
+   {
+    "word": "rules.",
+    "startSec": 19.6,
+    "endSec": 20.09,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 20.61,
+    "endSec": 20.76,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 20.76,
+    "endSec": 20.98,
+    "source": "asr"
+   },
+   {
+    "word": "answers,",
+    "startSec": 20.98,
+    "endSec": 21.3,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 21.3,
+    "endSec": 21.84,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 21.84,
+    "endSec": 21.98,
+    "source": "asr"
+   },
+   {
+    "word": "meeting",
+    "startSec": 21.98,
+    "endSec": 22.12,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 22.12,
+    "endSec": 22.46,
+    "source": "asr"
+   },
+   {
+    "word": "gets",
+    "startSec": 22.46,
+    "endSec": 22.6,
+    "source": "asr"
+   },
+   {
+    "word": "booked.",
+    "startSec": 22.7,
+    "endSec": 22.95,
+    "source": "asr"
+   },
+   {
+    "word": "One",
+    "startSec": 23.77,
+    "endSec": 24.12,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 24.12,
+    "endSec": 24.44,
+    "source": "asr"
+   },
+   {
+    "word": "answers",
+    "startSec": 24.44,
+    "endSec": 24.78,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 24.78,
+    "endSec": 25.18,
+    "source": "asr"
+   },
+   {
+    "word": "same",
+    "startSec": 25.18,
+    "endSec": 25.43,
+    "source": "asr"
+   },
+   {
+    "word": "ten",
+    "startSec": 25.49,
+    "endSec": 25.9,
+    "source": "interp"
+   },
+   {
+    "word": "questions",
+    "startSec": 25.9,
+    "endSec": 26.46,
+    "source": "asr"
+   },
+   {
+    "word": "all",
+    "startSec": 26.59,
+    "endSec": 26.96,
+    "source": "asr"
+   },
+   {
+    "word": "day.",
+    "startSec": 26.96,
+    "endSec": 27.19,
+    "source": "asr"
+   },
+   {
+    "word": "Another",
+    "startSec": 27.76,
+    "endSec": 27.98,
+    "source": "asr"
+   },
+   {
+    "word": "watches",
+    "startSec": 27.98,
+    "endSec": 28.46,
+    "source": "interp"
+   },
+   {
+    "word": "the",
+    "startSec": 28.54,
+    "endSec": 28.62,
+    "source": "asr"
+   },
+   {
+    "word": "pipeline",
+    "startSec": 28.62,
+    "endSec": 28.96,
+    "source": "asr"
+   },
+   {
+    "word": "overnight",
+    "startSec": 28.96,
+    "endSec": 29.46,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 29.46,
+    "endSec": 29.9,
+    "source": "asr"
+   },
+   {
+    "word": "flags",
+    "startSec": 29.9,
+    "endSec": 30.16,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 30.16,
+    "endSec": 30.46,
+    "source": "asr"
+   },
+   {
+    "word": "deals",
+    "startSec": 30.46,
+    "endSec": 30.56,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 30.56,
+    "endSec": 30.74,
+    "source": "asr"
+   },
+   {
+    "word": "went",
+    "startSec": 30.74,
+    "endSec": 30.86,
+    "source": "asr"
+   },
+   {
+    "word": "quiet.",
+    "startSec": 30.86,
+    "endSec": 31.23,
+    "source": "asr"
+   },
+   {
+    "word": "When",
+    "startSec": 31.94,
+    "endSec": 32.16,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 32.16,
+    "endSec": 32.26,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 32.26,
+    "endSec": 32.44,
+    "source": "asr"
+   },
+   {
+    "word": "gets",
+    "startSec": 32.44,
+    "endSec": 32.66,
+    "source": "asr"
+   },
+   {
+    "word": "something",
+    "startSec": 32.66,
+    "endSec": 32.94,
+    "source": "asr"
+   },
+   {
+    "word": "wrong,",
+    "startSec": 32.94,
+    "endSec": 33.29,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 33.57,
+    "endSec": 34.04,
+    "source": "asr"
+   },
+   {
+    "word": "person",
+    "startSec": 34.04,
+    "endSec": 34.35,
+    "source": "asr"
+   },
+   {
+    "word": "fixes",
+    "startSec": 34.42,
+    "endSec": 34.72,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 34.72,
+    "endSec": 35.02,
+    "source": "asr"
+   },
+   {
+    "word": "inside",
+    "startSec": 35.02,
+    "endSec": 35.46,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 35.46,
+    "endSec": 35.72,
+    "source": "asr"
+   },
+   {
+    "word": "bot,",
+    "startSec": 35.72,
+    "endSec": 35.87,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 36.17,
+    "endSec": 36.34,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 36.34,
+    "endSec": 36.46,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 36.46,
+    "endSec": 36.62,
+    "source": "asr"
+   },
+   {
+    "word": "team",
+    "startSec": 36.62,
+    "endSec": 36.9,
+    "source": "asr"
+   },
+   {
+    "word": "wins",
+    "startSec": 36.9,
+    "endSec": 37.1,
+    "source": "asr"
+   },
+   {
+    "word": "from",
+    "startSec": 37.1,
+    "endSec": 37.37,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 37.43,
+    "endSec": 37.52,
+    "source": "asr"
+   },
+   {
+    "word": "fix.",
+    "startSec": 37.52,
+    "endSec": 37.72,
+    "source": "asr"
+   },
+   {
+    "word": "That's",
+    "startSec": 38.53,
+    "endSec": 38.94,
+    "source": "asr"
+   },
+   {
+    "word": "how",
+    "startSec": 38.94,
+    "endSec": 39.02,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 39.02,
+    "endSec": 39.18,
+    "source": "asr"
+   },
+   {
+    "word": "team",
+    "startSec": 39.18,
+    "endSec": 39.34,
+    "source": "asr"
+   },
+   {
+    "word": "gets",
+    "startSec": 39.34,
+    "endSec": 39.64,
+    "source": "asr"
+   },
+   {
+    "word": "faster",
+    "startSec": 39.64,
+    "endSec": 40.02,
+    "source": "asr"
+   },
+   {
+    "word": "without",
+    "startSec": 40.02,
+    "endSec": 40.52,
+    "source": "asr"
+   },
+   {
+    "word": "hiring.",
+    "startSec": 40.52,
+    "endSec": 40.94,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 41.44,
+    "endSec": 41.66,
+    "source": "asr"
+   },
+   {
+    "word": "knowledge",
+    "startSec": 41.66,
+    "endSec": 41.98,
+    "source": "asr"
+   },
+   {
+    "word": "stops",
+    "startSec": 41.98,
+    "endSec": 42.3,
+    "source": "asr"
+   },
+   {
+    "word": "living",
+    "startSec": 42.3,
+    "endSec": 42.58,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 42.58,
+    "endSec": 42.86,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 42.86,
+    "endSec": 43.16,
+    "source": "asr"
+   },
+   {
+    "word": "person's",
+    "startSec": 43.16,
+    "endSec": 43.72,
+    "source": "asr"
+   },
+   {
+    "word": "head.",
+    "startSec": 43.72,
+    "endSec": 43.85,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S08",
+  "audioSec": 65.92,
+  "words": [
+   {
+    "word": "Now",
+    "startSec": 0.22,
+    "endSec": 0.61,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 0.83,
+    "endSec": 1.12,
+    "source": "asr"
+   },
+   {
+    "word": "part",
+    "startSec": 1.12,
+    "endSec": 1.36,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 1.36,
+    "endSec": 1.64,
+    "source": "asr"
+   },
+   {
+    "word": "saves",
+    "startSec": 1.64,
+    "endSec": 1.88,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 1.88,
+    "endSec": 2.18,
+    "source": "asr"
+   },
+   {
+    "word": "from",
+    "startSec": 2.18,
+    "endSec": 2.42,
+    "source": "asr"
+   },
+   {
+    "word": "building",
+    "startSec": 2.42,
+    "endSec": 2.78,
+    "source": "asr"
+   },
+   {
+    "word": "bots",
+    "startSec": 2.78,
+    "endSec": 3.2,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 3.2,
+    "endSec": 3.52,
+    "source": "asr"
+   },
+   {
+    "word": "everything.",
+    "startSec": 3.52,
+    "endSec": 3.99,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 4.66,
+    "endSec": 4.9,
+    "source": "asr"
+   },
+   {
+    "word": "factory",
+    "startSec": 4.9,
+    "endSec": 5.26,
+    "source": "asr"
+   },
+   {
+    "word": "novel",
+    "startSec": 5.26,
+    "endSec": 5.68,
+    "source": "asr"
+   },
+   {
+    "word": "from",
+    "startSec": 5.68,
+    "endSec": 5.98,
+    "source": "asr"
+   },
+   {
+    "word": "nineteen",
+    "startSec": 5.98,
+    "endSec": 6.28,
+    "source": "interp"
+   },
+   {
+    "word": "eighty",
+    "startSec": 6.28,
+    "endSec": 6.5,
+    "source": "interp"
+   },
+   {
+    "word": "four",
+    "startSec": 6.5,
+    "endSec": 6.64,
+    "source": "interp"
+   },
+   {
+    "word": "has",
+    "startSec": 6.64,
+    "endSec": 7.22,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 7.22,
+    "endSec": 7.36,
+    "source": "asr"
+   },
+   {
+    "word": "method",
+    "startSec": 7.36,
+    "endSec": 7.5,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 7.5,
+    "endSec": 7.77,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 8.27,
+    "endSec": 8.29,
+    "source": "asr"
+   },
+   {
+    "word": "Every",
+    "startSec": 8.72,
+    "endSec": 9.0,
+    "source": "asr"
+   },
+   {
+    "word": "system",
+    "startSec": 9.0,
+    "endSec": 9.46,
+    "source": "asr"
+   },
+   {
+    "word": "has",
+    "startSec": 9.46,
+    "endSec": 9.8,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 9.8,
+    "endSec": 10.26,
+    "source": "asr"
+   },
+   {
+    "word": "constraint,",
+    "startSec": 10.26,
+    "endSec": 10.73,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 11.27,
+    "endSec": 11.54,
+    "source": "asr"
+   },
+   {
+    "word": "single",
+    "startSec": 11.54,
+    "endSec": 11.92,
+    "source": "asr"
+   },
+   {
+    "word": "step",
+    "startSec": 11.92,
+    "endSec": 12.22,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 12.35,
+    "endSec": 12.66,
+    "source": "asr"
+   },
+   {
+    "word": "limits",
+    "startSec": 12.66,
+    "endSec": 12.9,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 12.9,
+    "endSec": 13.28,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 13.28,
+    "endSec": 13.46,
+    "source": "asr"
+   },
+   {
+    "word": "thing.",
+    "startSec": 13.46,
+    "endSec": 13.67,
+    "source": "asr"
+   },
+   {
+    "word": "Fix",
+    "startSec": 14.37,
+    "endSec": 14.58,
+    "source": "asr"
+   },
+   {
+    "word": "anything",
+    "startSec": 14.58,
+    "endSec": 15.02,
+    "source": "asr"
+   },
+   {
+    "word": "else",
+    "startSec": 15.02,
+    "endSec": 15.41,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 15.49,
+    "endSec": 15.72,
+    "source": "asr"
+   },
+   {
+    "word": "nothing",
+    "startSec": 15.72,
+    "endSec": 16.04,
+    "source": "asr"
+   },
+   {
+    "word": "changes.",
+    "startSec": 16.04,
+    "endSec": 16.45,
+    "source": "asr"
+   },
+   {
+    "word": "Picture",
+    "startSec": 17.18,
+    "endSec": 17.4,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 17.4,
+    "endSec": 17.82,
+    "source": "asr"
+   },
+   {
+    "word": "five",
+    "startSec": 17.82,
+    "endSec": 18.08,
+    "source": "asr"
+   },
+   {
+    "word": "lane",
+    "startSec": 18.08,
+    "endSec": 18.34,
+    "source": "asr"
+   },
+   {
+    "word": "road",
+    "startSec": 18.34,
+    "endSec": 18.67,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 18.78,
+    "endSec": 19.08,
+    "source": "asr"
+   },
+   {
+    "word": "narrows",
+    "startSec": 19.08,
+    "endSec": 19.44,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 19.44,
+    "endSec": 19.7,
+    "source": "asr"
+   },
+   {
+    "word": "one.",
+    "startSec": 19.7,
+    "endSec": 19.84,
+    "source": "asr"
+   },
+   {
+    "word": "Widening",
+    "startSec": 20.47,
+    "endSec": 21.14,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 21.14,
+    "endSec": 21.34,
+    "source": "asr"
+   },
+   {
+    "word": "five",
+    "startSec": 21.34,
+    "endSec": 21.56,
+    "source": "asr"
+   },
+   {
+    "word": "lanes",
+    "startSec": 21.56,
+    "endSec": 21.96,
+    "source": "asr"
+   },
+   {
+    "word": "changes",
+    "startSec": 21.96,
+    "endSec": 22.4,
+    "source": "asr"
+   },
+   {
+    "word": "nothing.",
+    "startSec": 22.4,
+    "endSec": 22.73,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 23.14,
+    "endSec": 23.38,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 23.38,
+    "endSec": 23.6,
+    "source": "asr"
+   },
+   {
+    "word": "lane",
+    "startSec": 23.6,
+    "endSec": 23.86,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 23.86,
+    "endSec": 24.12,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 24.12,
+    "endSec": 24.3,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 24.3,
+    "endSec": 24.52,
+    "source": "asr"
+   },
+   {
+    "word": "problem.",
+    "startSec": 24.52,
+    "endSec": 24.86,
+    "source": "asr"
+   },
+   {
+    "word": "As",
+    "startSec": 25.93,
+    "endSec": 26.18,
+    "source": "asr"
+   },
+   {
+    "word": "reported",
+    "startSec": 26.18,
+    "endSec": 26.5,
+    "source": "asr"
+   },
+   {
+    "word": "by",
+    "startSec": 26.5,
+    "endSec": 26.8,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 26.8,
+    "endSec": 26.92,
+    "source": "asr"
+   },
+   {
+    "word": "book's",
+    "startSec": 26.92,
+    "endSec": 27.24,
+    "source": "asr"
+   },
+   {
+    "word": "summaries,",
+    "startSec": 27.24,
+    "endSec": 27.66,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 28.08,
+    "endSec": 28.12,
+    "source": "asr"
+   },
+   {
+    "word": "five",
+    "startSec": 28.12,
+    "endSec": 28.44,
+    "source": "asr"
+   },
+   {
+    "word": "steps",
+    "startSec": 28.44,
+    "endSec": 28.64,
+    "source": "asr"
+   },
+   {
+    "word": "are",
+    "startSec": 28.64,
+    "endSec": 29.1,
+    "source": "asr"
+   },
+   {
+    "word": "simple.",
+    "startSec": 29.1,
+    "endSec": 29.34,
+    "source": "asr"
+   },
+   {
+    "word": "Find",
+    "startSec": 30.0,
+    "endSec": 30.3,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 30.3,
+    "endSec": 30.54,
+    "source": "asr"
+   },
+   {
+    "word": "constraint.",
+    "startSec": 30.54,
+    "endSec": 30.92,
+    "source": "asr"
+   },
+   {
+    "word": "Squeeze",
+    "startSec": 31.7,
+    "endSec": 31.96,
+    "source": "asr"
+   },
+   {
+    "word": "everything",
+    "startSec": 31.96,
+    "endSec": 32.54,
+    "source": "asr"
+   },
+   {
+    "word": "out",
+    "startSec": 32.54,
+    "endSec": 32.79,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 32.81,
+    "endSec": 32.86,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 32.86,
+    "endSec": 32.92,
+    "source": "asr"
+   },
+   {
+    "word": "Set",
+    "startSec": 33.46,
+    "endSec": 33.74,
+    "source": "asr"
+   },
+   {
+    "word": "everything",
+    "startSec": 33.79,
+    "endSec": 34.16,
+    "source": "asr"
+   },
+   {
+    "word": "else",
+    "startSec": 34.16,
+    "endSec": 34.48,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 34.48,
+    "endSec": 34.64,
+    "source": "asr"
+   },
+   {
+    "word": "its",
+    "startSec": 34.64,
+    "endSec": 34.82,
+    "source": "asr"
+   },
+   {
+    "word": "pace.",
+    "startSec": 34.82,
+    "endSec": 35.09,
+    "source": "asr"
+   },
+   {
+    "word": "Add",
+    "startSec": 35.75,
+    "endSec": 36.02,
+    "source": "asr"
+   },
+   {
+    "word": "capacity",
+    "startSec": 36.02,
+    "endSec": 36.52,
+    "source": "asr"
+   },
+   {
+    "word": "only",
+    "startSec": 36.52,
+    "endSec": 37.1,
+    "source": "asr"
+   },
+   {
+    "word": "then.",
+    "startSec": 37.1,
+    "endSec": 37.34,
+    "source": "asr"
+   },
+   {
+    "word": "And",
+    "startSec": 37.88,
+    "endSec": 38.22,
+    "source": "asr"
+   },
+   {
+    "word": "repeat,",
+    "startSec": 38.22,
+    "endSec": 38.52,
+    "source": "asr"
+   },
+   {
+    "word": "because",
+    "startSec": 38.95,
+    "endSec": 39.18,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 39.18,
+    "endSec": 39.38,
+    "source": "asr"
+   },
+   {
+    "word": "constraint",
+    "startSec": 39.38,
+    "endSec": 39.64,
+    "source": "asr"
+   },
+   {
+    "word": "moves.",
+    "startSec": 39.64,
+    "endSec": 40.08,
+    "source": "asr"
+   },
+   {
+    "word": "Apply",
+    "startSec": 41.11,
+    "endSec": 41.38,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 41.38,
+    "endSec": 41.56,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 41.56,
+    "endSec": 41.64,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 41.64,
+    "endSec": 41.82,
+    "source": "asr"
+   },
+   {
+    "word": "week.",
+    "startSec": 41.82,
+    "endSec": 42.02,
+    "source": "interp"
+   },
+   {
+    "word": "The",
+    "startSec": 42.67,
+    "endSec": 42.82,
+    "source": "asr"
+   },
+   {
+    "word": "constraint",
+    "startSec": 42.82,
+    "endSec": 43.28,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 43.28,
+    "endSec": 43.68,
+    "source": "asr"
+   },
+   {
+    "word": "usually",
+    "startSec": 43.68,
+    "endSec": 43.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 43.98,
+    "endSec": 44.3,
+    "source": "asr"
+   },
+   {
+    "word": "inbox.",
+    "startSec": 44.3,
+    "endSec": 44.73,
+    "source": "asr"
+   },
+   {
+    "word": "So",
+    "startSec": 45.12,
+    "endSec": 45.34,
+    "source": "asr"
+   },
+   {
+    "word": "exploit",
+    "startSec": 45.34,
+    "endSec": 45.72,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 45.72,
+    "endSec": 45.98,
+    "source": "asr"
+   },
+   {
+    "word": "first:",
+    "startSec": 45.98,
+    "endSec": 46.26,
+    "source": "asr"
+   },
+   {
+    "word": "clear",
+    "startSec": 46.83,
+    "endSec": 47.06,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 47.06,
+    "endSec": 47.26,
+    "source": "asr"
+   },
+   {
+    "word": "once,",
+    "startSec": 47.26,
+    "endSec": 47.56,
+    "source": "asr"
+   },
+   {
+    "word": "set",
+    "startSec": 47.89,
+    "endSec": 48.18,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 48.18,
+    "endSec": 48.4,
+    "source": "asr"
+   },
+   {
+    "word": "rules,",
+    "startSec": 48.4,
+    "endSec": 48.68,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 49.03,
+    "endSec": 49.2,
+    "source": "asr"
+   },
+   {
+    "word": "let",
+    "startSec": 49.2,
+    "endSec": 49.3,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 49.3,
+    "endSec": 49.52,
+    "source": "asr"
+   },
+   {
+    "word": "bots",
+    "startSec": 49.52,
+    "endSec": 49.72,
+    "source": "asr"
+   },
+   {
+    "word": "hold",
+    "startSec": 49.72,
+    "endSec": 49.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 49.98,
+    "endSec": 50.14,
+    "source": "asr"
+   },
+   {
+    "word": "line.",
+    "startSec": 50.14,
+    "endSec": 50.24,
+    "source": "asr"
+   },
+   {
+    "word": "Subordinate",
+    "startSec": 50.9,
+    "endSec": 51.36,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 51.36,
+    "endSec": 51.64,
+    "source": "asr"
+   },
+   {
+    "word": "rest.",
+    "startSec": 51.64,
+    "endSec": 51.84,
+    "source": "asr"
+   },
+   {
+    "word": "Meetings,",
+    "startSec": 52.32,
+    "endSec": 52.94,
+    "source": "asr"
+   },
+   {
+    "word": "chats,",
+    "startSec": 53.03,
+    "endSec": 53.55,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 53.55,
+    "endSec": 53.78,
+    "source": "asr"
+   },
+   {
+    "word": "reports",
+    "startSec": 53.8,
+    "endSec": 54.16,
+    "source": "asr"
+   },
+   {
+    "word": "all",
+    "startSec": 54.16,
+    "endSec": 54.72,
+    "source": "asr"
+   },
+   {
+    "word": "run",
+    "startSec": 54.72,
+    "endSec": 54.94,
+    "source": "asr"
+   },
+   {
+    "word": "at",
+    "startSec": 54.94,
+    "endSec": 55.13,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 55.22,
+    "endSec": 55.34,
+    "source": "asr"
+   },
+   {
+    "word": "inbox's",
+    "startSec": 55.34,
+    "endSec": 55.88,
+    "source": "asr"
+   },
+   {
+    "word": "pace,",
+    "startSec": 55.88,
+    "endSec": 56.17,
+    "source": "asr"
+   },
+   {
+    "word": "not",
+    "startSec": 56.4,
+    "endSec": 56.72,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 56.72,
+    "endSec": 56.88,
+    "source": "asr"
+   },
+   {
+    "word": "other",
+    "startSec": 56.88,
+    "endSec": 57.02,
+    "source": "asr"
+   },
+   {
+    "word": "way",
+    "startSec": 57.02,
+    "endSec": 57.16,
+    "source": "asr"
+   },
+   {
+    "word": "round.",
+    "startSec": 57.16,
+    "endSec": 57.41,
+    "source": "interp"
+   },
+   {
+    "word": "Only",
+    "startSec": 58.03,
+    "endSec": 58.34,
+    "source": "asr"
+   },
+   {
+    "word": "then",
+    "startSec": 58.34,
+    "endSec": 58.72,
+    "source": "asr"
+   },
+   {
+    "word": "add",
+    "startSec": 58.99,
+    "endSec": 59.24,
+    "source": "asr"
+   },
+   {
+    "word": "capacity,",
+    "startSec": 59.24,
+    "endSec": 59.72,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 60.26,
+    "endSec": 60.44,
+    "source": "asr"
+   },
+   {
+    "word": "new",
+    "startSec": 60.44,
+    "endSec": 60.58,
+    "source": "asr"
+   },
+   {
+    "word": "bot,",
+    "startSec": 60.58,
+    "endSec": 60.87,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 61.02,
+    "endSec": 61.22,
+    "source": "asr"
+   },
+   {
+    "word": "new",
+    "startSec": 61.22,
+    "endSec": 61.3,
+    "source": "asr"
+   },
+   {
+    "word": "routine.",
+    "startSec": 61.3,
+    "endSec": 61.71,
+    "source": "asr"
+   },
+   {
+    "word": "And",
+    "startSec": 62.37,
+    "endSec": 62.66,
+    "source": "asr"
+   },
+   {
+    "word": "when",
+    "startSec": 62.66,
+    "endSec": 62.82,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 62.82,
+    "endSec": 63.04,
+    "source": "asr"
+   },
+   {
+    "word": "inbox",
+    "startSec": 63.04,
+    "endSec": 63.32,
+    "source": "asr"
+   },
+   {
+    "word": "stops",
+    "startSec": 63.32,
+    "endSec": 63.72,
+    "source": "asr"
+   },
+   {
+    "word": "being",
+    "startSec": 63.72,
+    "endSec": 63.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 63.98,
+    "endSec": 64.12,
+    "source": "asr"
+   },
+   {
+    "word": "constraint,",
+    "startSec": 64.12,
+    "endSec": 64.54,
+    "source": "asr"
+   },
+   {
+    "word": "find",
+    "startSec": 65.02,
+    "endSec": 65.22,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 65.22,
+    "endSec": 65.34,
+    "source": "asr"
+   },
+   {
+    "word": "new",
+    "startSec": 65.34,
+    "endSec": 65.44,
+    "source": "asr"
+   },
+   {
+    "word": "one.",
+    "startSec": 65.44,
+    "endSec": 65.59,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S09",
+  "audioSec": 47.64,
+  "words": [
+   {
+    "word": "Money",
+    "startSec": 0.26,
+    "endSec": 0.66,
+    "source": "asr"
+   },
+   {
+    "word": "gets",
+    "startSec": 0.66,
+    "endSec": 1.0,
+    "source": "asr"
+   },
+   {
+    "word": "its",
+    "startSec": 1.0,
+    "endSec": 1.32,
+    "source": "asr"
+   },
+   {
+    "word": "own",
+    "startSec": 1.32,
+    "endSec": 1.5,
+    "source": "asr"
+   },
+   {
+    "word": "bot,",
+    "startSec": 1.5,
+    "endSec": 1.77,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 2.25,
+    "endSec": 2.44,
+    "source": "asr"
+   },
+   {
+    "word": "its",
+    "startSec": 2.44,
+    "endSec": 2.68,
+    "source": "asr"
+   },
+   {
+    "word": "own",
+    "startSec": 2.68,
+    "endSec": 2.88,
+    "source": "asr"
+   },
+   {
+    "word": "rule.",
+    "startSec": 2.88,
+    "endSec": 3.05,
+    "source": "asr"
+   },
+   {
+    "word": "It",
+    "startSec": 3.7,
+    "endSec": 3.86,
+    "source": "asr"
+   },
+   {
+    "word": "watches,",
+    "startSec": 3.86,
+    "endSec": 4.39,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 4.87,
+    "endSec": 5.04,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 5.04,
+    "endSec": 5.28,
+    "source": "asr"
+   },
+   {
+    "word": "moves.",
+    "startSec": 5.28,
+    "endSec": 5.59,
+    "source": "asr"
+   },
+   {
+    "word": "Every",
+    "startSec": 6.34,
+    "endSec": 6.6,
+    "source": "asr"
+   },
+   {
+    "word": "morning",
+    "startSec": 6.6,
+    "endSec": 6.9,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 6.9,
+    "endSec": 7.16,
+    "source": "asr"
+   },
+   {
+    "word": "sends",
+    "startSec": 7.16,
+    "endSec": 7.3,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 7.3,
+    "endSec": 7.7,
+    "source": "asr"
+   },
+   {
+    "word": "line:",
+    "startSec": 7.7,
+    "endSec": 7.93,
+    "source": "asr"
+   },
+   {
+    "word": "cash",
+    "startSec": 8.69,
+    "endSec": 9.0,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 9.0,
+    "endSec": 9.18,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 9.18,
+    "endSec": 9.28,
+    "source": "asr"
+   },
+   {
+    "word": "bank,",
+    "startSec": 9.28,
+    "endSec": 9.49,
+    "source": "asr"
+   },
+   {
+    "word": "yesterday's",
+    "startSec": 10.01,
+    "endSec": 10.66,
+    "source": "asr"
+   },
+   {
+    "word": "money",
+    "startSec": 10.66,
+    "endSec": 10.9,
+    "source": "asr"
+   },
+   {
+    "word": "in,",
+    "startSec": 10.9,
+    "endSec": 11.1,
+    "source": "asr"
+   },
+   {
+    "word": "yesterday's",
+    "startSec": 11.53,
+    "endSec": 12.04,
+    "source": "asr"
+   },
+   {
+    "word": "money",
+    "startSec": 12.04,
+    "endSec": 12.18,
+    "source": "asr"
+   },
+   {
+    "word": "out,",
+    "startSec": 12.18,
+    "endSec": 12.47,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 12.87,
+    "endSec": 13.16,
+    "source": "asr"
+   },
+   {
+    "word": "anything",
+    "startSec": 13.16,
+    "endSec": 13.4,
+    "source": "asr"
+   },
+   {
+    "word": "unusual.",
+    "startSec": 13.4,
+    "endSec": 13.88,
+    "source": "asr"
+   },
+   {
+    "word": "Set",
+    "startSec": 14.9,
+    "endSec": 14.92,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 14.93,
+    "endSec": 15.24,
+    "source": "asr"
+   },
+   {
+    "word": "subject",
+    "startSec": 15.24,
+    "endSec": 15.44,
+    "source": "asr"
+   },
+   {
+    "word": "line",
+    "startSec": 15.44,
+    "endSec": 15.78,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 15.79,
+    "endSec": 15.91,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 15.99,
+    "endSec": 16.16,
+    "source": "asr"
+   },
+   {
+    "word": "cash",
+    "startSec": 16.16,
+    "endSec": 16.4,
+    "source": "asr"
+   },
+   {
+    "word": "number,",
+    "startSec": 16.4,
+    "endSec": 16.66,
+    "source": "asr"
+   },
+   {
+    "word": "so",
+    "startSec": 17.09,
+    "endSec": 17.36,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 17.36,
+    "endSec": 17.52,
+    "source": "asr"
+   },
+   {
+    "word": "see",
+    "startSec": 17.52,
+    "endSec": 17.66,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 17.66,
+    "endSec": 17.84,
+    "source": "asr"
+   },
+   {
+    "word": "health",
+    "startSec": 17.84,
+    "endSec": 18.06,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 18.06,
+    "endSec": 18.28,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 18.28,
+    "endSec": 18.38,
+    "source": "asr"
+   },
+   {
+    "word": "business",
+    "startSec": 18.38,
+    "endSec": 18.68,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 18.75,
+    "endSec": 19.08,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 19.08,
+    "endSec": 19.3,
+    "source": "asr"
+   },
+   {
+    "word": "open",
+    "startSec": 19.3,
+    "endSec": 19.46,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 19.46,
+    "endSec": 19.7,
+    "source": "asr"
+   },
+   {
+    "word": "single",
+    "startSec": 19.7,
+    "endSec": 19.88,
+    "source": "asr"
+   },
+   {
+    "word": "message.",
+    "startSec": 19.88,
+    "endSec": 20.25,
+    "source": "asr"
+   },
+   {
+    "word": "Bills",
+    "startSec": 21.06,
+    "endSec": 21.52,
+    "source": "asr"
+   },
+   {
+    "word": "due",
+    "startSec": 21.52,
+    "endSec": 21.6,
+    "source": "interp"
+   },
+   {
+    "word": "this",
+    "startSec": 21.6,
+    "endSec": 21.82,
+    "source": "asr"
+   },
+   {
+    "word": "week,",
+    "startSec": 21.82,
+    "endSec": 22.01,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 22.75,
+    "endSec": 22.82,
+    "source": "asr"
+   },
+   {
+    "word": "strange",
+    "startSec": 22.82,
+    "endSec": 23.14,
+    "source": "asr"
+   },
+   {
+    "word": "charge,",
+    "startSec": 23.15,
+    "endSec": 23.84,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 23.84,
+    "endSec": 23.84,
+    "source": "interp"
+   },
+   {
+    "word": "subscription",
+    "startSec": 23.84,
+    "endSec": 24.68,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 24.68,
+    "endSec": 24.9,
+    "source": "asr"
+   },
+   {
+    "word": "forgot.",
+    "startSec": 24.9,
+    "endSec": 25.23,
+    "source": "asr"
+   },
+   {
+    "word": "It",
+    "startSec": 25.69,
+    "endSec": 25.96,
+    "source": "asr"
+   },
+   {
+    "word": "flags",
+    "startSec": 25.96,
+    "endSec": 26.28,
+    "source": "asr"
+   },
+   {
+    "word": "them.",
+    "startSec": 26.28,
+    "endSec": 26.4,
+    "source": "asr"
+   },
+   {
+    "word": "It",
+    "startSec": 27.07,
+    "endSec": 27.28,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 27.28,
+    "endSec": 27.76,
+    "source": "asr"
+   },
+   {
+    "word": "pays",
+    "startSec": 27.76,
+    "endSec": 28.06,
+    "source": "asr"
+   },
+   {
+    "word": "them.",
+    "startSec": 28.06,
+    "endSec": 28.17,
+    "source": "asr"
+   },
+   {
+    "word": "That",
+    "startSec": 28.83,
+    "endSec": 29.08,
+    "source": "asr"
+   },
+   {
+    "word": "rule",
+    "startSec": 29.08,
+    "endSec": 29.32,
+    "source": "asr"
+   },
+   {
+    "word": "isn't",
+    "startSec": 29.32,
+    "endSec": 29.58,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 29.64,
+    "endSec": 29.82,
+    "source": "asr"
+   },
+   {
+    "word": "preference.",
+    "startSec": 29.82,
+    "endSec": 30.07,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 30.84,
+    "endSec": 31.06,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 31.06,
+    "endSec": 31.18,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 31.26,
+    "endSec": 31.44,
+    "source": "asr"
+   },
+   {
+    "word": "can",
+    "startSec": 31.44,
+    "endSec": 31.64,
+    "source": "asr"
+   },
+   {
+    "word": "move",
+    "startSec": 31.64,
+    "endSec": 31.88,
+    "source": "asr"
+   },
+   {
+    "word": "money",
+    "startSec": 31.88,
+    "endSec": 32.23,
+    "source": "asr"
+   },
+   {
+    "word": "can",
+    "startSec": 32.35,
+    "endSec": 32.54,
+    "source": "asr"
+   },
+   {
+    "word": "make",
+    "startSec": 32.54,
+    "endSec": 32.7,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 32.7,
+    "endSec": 32.82,
+    "source": "asr"
+   },
+   {
+    "word": "mistake",
+    "startSec": 32.82,
+    "endSec": 33.18,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 33.18,
+    "endSec": 33.54,
+    "source": "asr"
+   },
+   {
+    "word": "can't",
+    "startSec": 33.54,
+    "endSec": 33.88,
+    "source": "asr"
+   },
+   {
+    "word": "undo.",
+    "startSec": 33.88,
+    "endSec": 34.18,
+    "source": "asr"
+   },
+   {
+    "word": "Check",
+    "startSec": 35.28,
+    "endSec": 35.4,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 35.5,
+    "endSec": 35.76,
+    "source": "asr"
+   },
+   {
+    "word": "cash",
+    "startSec": 35.76,
+    "endSec": 36.06,
+    "source": "asr"
+   },
+   {
+    "word": "line",
+    "startSec": 36.06,
+    "endSec": 36.3,
+    "source": "asr"
+   },
+   {
+    "word": "every",
+    "startSec": 36.32,
+    "endSec": 36.66,
+    "source": "asr"
+   },
+   {
+    "word": "morning",
+    "startSec": 36.66,
+    "endSec": 36.94,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 36.94,
+    "endSec": 37.2,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 37.2,
+    "endSec": 37.38,
+    "source": "asr"
+   },
+   {
+    "word": "first",
+    "startSec": 37.38,
+    "endSec": 37.6,
+    "source": "asr"
+   },
+   {
+    "word": "meeting.",
+    "startSec": 37.6,
+    "endSec": 37.77,
+    "source": "asr"
+   },
+   {
+    "word": "One",
+    "startSec": 38.4,
+    "endSec": 38.72,
+    "source": "asr"
+   },
+   {
+    "word": "number",
+    "startSec": 38.72,
+    "endSec": 39.06,
+    "source": "asr"
+   },
+   {
+    "word": "tells",
+    "startSec": 39.16,
+    "endSec": 39.38,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 39.38,
+    "endSec": 39.48,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 39.48,
+    "endSec": 39.58,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 39.58,
+    "endSec": 39.72,
+    "source": "asr"
+   },
+   {
+    "word": "fix",
+    "startSec": 39.72,
+    "endSec": 40.01,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 40.12,
+    "endSec": 40.4,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 40.4,
+    "endSec": 40.58,
+    "source": "asr"
+   },
+   {
+    "word": "becomes",
+    "startSec": 40.58,
+    "endSec": 40.76,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 40.76,
+    "endSec": 40.96,
+    "source": "asr"
+   },
+   {
+    "word": "big",
+    "startSec": 40.96,
+    "endSec": 41.1,
+    "source": "asr"
+   },
+   {
+    "word": "problem.",
+    "startSec": 41.1,
+    "endSec": 41.41,
+    "source": "asr"
+   },
+   {
+    "word": "You",
+    "startSec": 42.11,
+    "endSec": 42.46,
+    "source": "asr"
+   },
+   {
+    "word": "keep",
+    "startSec": 42.46,
+    "endSec": 42.64,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 42.64,
+    "endSec": 42.88,
+    "source": "asr"
+   },
+   {
+    "word": "send",
+    "startSec": 42.88,
+    "endSec": 43.0,
+    "source": "asr"
+   },
+   {
+    "word": "button,",
+    "startSec": 43.0,
+    "endSec": 43.28,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 43.67,
+    "endSec": 43.84,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 43.84,
+    "endSec": 44.02,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 44.02,
+    "endSec": 44.11,
+    "source": "asr"
+   },
+   {
+    "word": "keeps",
+    "startSec": 44.43,
+    "endSec": 44.7,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 44.7,
+    "endSec": 45.0,
+    "source": "asr"
+   },
+   {
+    "word": "watch.",
+    "startSec": 45.0,
+    "endSec": 45.13,
+    "source": "asr"
+   },
+   {
+    "word": "That",
+    "startSec": 45.74,
+    "endSec": 45.96,
+    "source": "asr"
+   },
+   {
+    "word": "split",
+    "startSec": 45.96,
+    "endSec": 46.24,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 46.53,
+    "endSec": 46.7,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 46.7,
+    "endSec": 46.86,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 46.86,
+    "endSec": 47.0,
+    "source": "asr"
+   },
+   {
+    "word": "rule.",
+    "startSec": 47.0,
+    "endSec": 47.08,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S10",
+  "audioSec": 67.68,
+  "words": [
+   {
+    "word": "Bots",
+    "startSec": 0.22,
+    "endSec": 0.62,
+    "source": "asr"
+   },
+   {
+    "word": "get",
+    "startSec": 0.62,
+    "endSec": 0.81,
+    "source": "asr"
+   },
+   {
+    "word": "things",
+    "startSec": 0.91,
+    "endSec": 1.22,
+    "source": "asr"
+   },
+   {
+    "word": "wrong.",
+    "startSec": 1.22,
+    "endSec": 1.54,
+    "source": "asr"
+   },
+   {
+    "word": "Picture",
+    "startSec": 2.61,
+    "endSec": 2.76,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 2.76,
+    "endSec": 3.08,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 3.08,
+    "endSec": 3.19,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 3.31,
+    "endSec": 3.6,
+    "source": "asr"
+   },
+   {
+    "word": "sends",
+    "startSec": 3.6,
+    "endSec": 3.8,
+    "source": "asr"
+   },
+   {
+    "word": "an",
+    "startSec": 3.8,
+    "endSec": 4.14,
+    "source": "asr"
+   },
+   {
+    "word": "email",
+    "startSec": 4.14,
+    "endSec": 4.45,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 4.56,
+    "endSec": 4.82,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 4.82,
+    "endSec": 4.96,
+    "source": "asr"
+   },
+   {
+    "word": "wrong",
+    "startSec": 4.96,
+    "endSec": 5.14,
+    "source": "asr"
+   },
+   {
+    "word": "name",
+    "startSec": 5.14,
+    "endSec": 5.42,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 5.42,
+    "endSec": 5.54,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 5.6,
+    "endSec": 6.14,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 6.5,
+    "endSec": 6.54,
+    "source": "asr"
+   },
+   {
+    "word": "person",
+    "startSec": 6.54,
+    "endSec": 6.84,
+    "source": "asr"
+   },
+   {
+    "word": "on",
+    "startSec": 6.84,
+    "endSec": 7.04,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 7.04,
+    "endSec": 7.18,
+    "source": "asr"
+   },
+   {
+    "word": "other",
+    "startSec": 7.18,
+    "endSec": 7.34,
+    "source": "asr"
+   },
+   {
+    "word": "end",
+    "startSec": 7.34,
+    "endSec": 7.51,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 7.8,
+    "endSec": 8.1,
+    "source": "asr"
+   },
+   {
+    "word": "knows",
+    "startSec": 8.1,
+    "endSec": 8.38,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 8.38,
+    "endSec": 8.58,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 8.58,
+    "endSec": 8.8,
+    "source": "asr"
+   },
+   {
+    "word": "wrote",
+    "startSec": 8.8,
+    "endSec": 9.0,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 9.0,
+    "endSec": 9.04,
+    "source": "asr"
+   },
+   {
+    "word": "That's",
+    "startSec": 10.04,
+    "endSec": 10.38,
+    "source": "asr"
+   },
+   {
+    "word": "why",
+    "startSec": 10.38,
+    "endSec": 10.46,
+    "source": "asr"
+   },
+   {
+    "word": "every",
+    "startSec": 10.77,
+    "endSec": 11.16,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 11.16,
+    "endSec": 11.48,
+    "source": "asr"
+   },
+   {
+    "word": "starts",
+    "startSec": 11.48,
+    "endSec": 11.8,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 11.8,
+    "endSec": 12.24,
+    "source": "asr"
+   },
+   {
+    "word": "review",
+    "startSec": 12.24,
+    "endSec": 12.64,
+    "source": "asr"
+   },
+   {
+    "word": "mode.",
+    "startSec": 12.64,
+    "endSec": 12.95,
+    "source": "asr"
+   },
+   {
+    "word": "It",
+    "startSec": 13.64,
+    "endSec": 13.86,
+    "source": "asr"
+   },
+   {
+    "word": "drafts.",
+    "startSec": 13.86,
+    "endSec": 14.78,
+    "source": "asr"
+   },
+   {
+    "word": "You",
+    "startSec": 14.78,
+    "endSec": 15.0,
+    "source": "asr"
+   },
+   {
+    "word": "send.",
+    "startSec": 15.0,
+    "endSec": 15.24,
+    "source": "asr"
+   },
+   {
+    "word": "Only",
+    "startSec": 16.21,
+    "endSec": 16.52,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 16.52,
+    "endSec": 16.7,
+    "source": "asr"
+   },
+   {
+    "word": "routine",
+    "startSec": 16.7,
+    "endSec": 17.08,
+    "source": "asr"
+   },
+   {
+    "word": "ones",
+    "startSec": 17.08,
+    "endSec": 17.44,
+    "source": "asr"
+   },
+   {
+    "word": "ever",
+    "startSec": 17.44,
+    "endSec": 17.72,
+    "source": "asr"
+   },
+   {
+    "word": "send",
+    "startSec": 17.72,
+    "endSec": 17.92,
+    "source": "asr"
+   },
+   {
+    "word": "themselves,",
+    "startSec": 17.92,
+    "endSec": 18.48,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 19.06,
+    "endSec": 19.22,
+    "source": "asr"
+   },
+   {
+    "word": "only",
+    "startSec": 19.22,
+    "endSec": 19.42,
+    "source": "asr"
+   },
+   {
+    "word": "after",
+    "startSec": 19.42,
+    "endSec": 19.68,
+    "source": "asr"
+   },
+   {
+    "word": "weeks",
+    "startSec": 19.68,
+    "endSec": 19.96,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 19.96,
+    "endSec": 20.26,
+    "source": "asr"
+   },
+   {
+    "word": "clean",
+    "startSec": 20.26,
+    "endSec": 20.46,
+    "source": "asr"
+   },
+   {
+    "word": "drafts.",
+    "startSec": 20.46,
+    "endSec": 20.88,
+    "source": "asr"
+   },
+   {
+    "word": "Money",
+    "startSec": 21.99,
+    "endSec": 22.4,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 22.4,
+    "endSec": 22.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 22.98,
+    "endSec": 23.18,
+    "source": "asr"
+   },
+   {
+    "word": "hard",
+    "startSec": 23.18,
+    "endSec": 23.36,
+    "source": "asr"
+   },
+   {
+    "word": "line.",
+    "startSec": 23.36,
+    "endSec": 23.56,
+    "source": "asr"
+   },
+   {
+    "word": "No",
+    "startSec": 24.21,
+    "endSec": 24.52,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 24.52,
+    "endSec": 24.78,
+    "source": "asr"
+   },
+   {
+    "word": "pays,",
+    "startSec": 24.78,
+    "endSec": 25.26,
+    "source": "asr"
+   },
+   {
+    "word": "no",
+    "startSec": 25.42,
+    "endSec": 25.64,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 25.64,
+    "endSec": 25.88,
+    "source": "asr"
+   },
+   {
+    "word": "moves,",
+    "startSec": 25.88,
+    "endSec": 26.28,
+    "source": "asr"
+   },
+   {
+    "word": "no",
+    "startSec": 26.57,
+    "endSec": 26.78,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 26.78,
+    "endSec": 27.02,
+    "source": "asr"
+   },
+   {
+    "word": "signs.",
+    "startSec": 27.02,
+    "endSec": 27.42,
+    "source": "asr"
+   },
+   {
+    "word": "Ask",
+    "startSec": 28.16,
+    "endSec": 28.48,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 28.5,
+    "endSec": 28.87,
+    "source": "asr"
+   },
+   {
+    "word": "paying",
+    "startSec": 28.93,
+    "endSec": 29.33,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 29.4,
+    "endSec": 29.78,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 29.78,
+    "endSec": 29.98,
+    "source": "asr"
+   },
+   {
+    "word": "rule",
+    "startSec": 29.98,
+    "endSec": 30.12,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 30.12,
+    "endSec": 30.34,
+    "source": "asr"
+   },
+   {
+    "word": "set",
+    "startSec": 30.34,
+    "endSec": 30.56,
+    "source": "asr"
+   },
+   {
+    "word": "once",
+    "startSec": 30.56,
+    "endSec": 30.9,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 30.9,
+    "endSec": 31.3,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 31.3,
+    "endSec": 31.62,
+    "source": "asr"
+   },
+   {
+    "word": "break.",
+    "startSec": 31.62,
+    "endSec": 31.85,
+    "source": "asr"
+   },
+   {
+    "word": "Passwords",
+    "startSec": 32.84,
+    "endSec": 33.34,
+    "source": "asr"
+   },
+   {
+    "word": "are",
+    "startSec": 33.34,
+    "endSec": 33.62,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 33.62,
+    "endSec": 33.82,
+    "source": "asr"
+   },
+   {
+    "word": "second",
+    "startSec": 33.82,
+    "endSec": 34.06,
+    "source": "asr"
+   },
+   {
+    "word": "line.",
+    "startSec": 34.06,
+    "endSec": 34.23,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 34.88,
+    "endSec": 35.12,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 35.12,
+    "endSec": 35.21,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 35.28,
+    "endSec": 35.58,
+    "source": "asr"
+   },
+   {
+    "word": "signs",
+    "startSec": 35.58,
+    "endSec": 35.9,
+    "source": "asr"
+   },
+   {
+    "word": "into",
+    "startSec": 35.9,
+    "endSec": 36.14,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 36.14,
+    "endSec": 36.38,
+    "source": "asr"
+   },
+   {
+    "word": "tools",
+    "startSec": 36.38,
+    "endSec": 36.78,
+    "source": "asr"
+   },
+   {
+    "word": "holds",
+    "startSec": 36.78,
+    "endSec": 37.26,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 37.26,
+    "endSec": 37.58,
+    "source": "asr"
+   },
+   {
+    "word": "keys",
+    "startSec": 37.58,
+    "endSec": 37.74,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 37.74,
+    "endSec": 37.96,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 37.96,
+    "endSec": 38.14,
+    "source": "asr"
+   },
+   {
+    "word": "life.",
+    "startSec": 38.14,
+    "endSec": 38.42,
+    "source": "asr"
+   },
+   {
+    "word": "Share",
+    "startSec": 39.04,
+    "endSec": 39.3,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 39.3,
+    "endSec": 39.56,
+    "source": "asr"
+   },
+   {
+    "word": "vault,",
+    "startSec": 39.56,
+    "endSec": 39.78,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 40.05,
+    "endSec": 40.22,
+    "source": "asr"
+   },
+   {
+    "word": "know",
+    "startSec": 40.22,
+    "endSec": 40.44,
+    "source": "asr"
+   },
+   {
+    "word": "exactly",
+    "startSec": 40.44,
+    "endSec": 40.8,
+    "source": "asr"
+   },
+   {
+    "word": "which",
+    "startSec": 40.8,
+    "endSec": 41.22,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 41.22,
+    "endSec": 41.52,
+    "source": "asr"
+   },
+   {
+    "word": "holds",
+    "startSec": 41.52,
+    "endSec": 41.82,
+    "source": "asr"
+   },
+   {
+    "word": "which",
+    "startSec": 41.82,
+    "endSec": 42.2,
+    "source": "asr"
+   },
+   {
+    "word": "key.",
+    "startSec": 42.2,
+    "endSec": 42.34,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 43.48,
+    "endSec": 43.68,
+    "source": "asr"
+   },
+   {
+    "word": "tool",
+    "startSec": 43.68,
+    "endSec": 43.98,
+    "source": "asr"
+   },
+   {
+    "word": "has",
+    "startSec": 43.98,
+    "endSec": 44.18,
+    "source": "asr"
+   },
+   {
+    "word": "its",
+    "startSec": 44.18,
+    "endSec": 44.52,
+    "source": "asr"
+   },
+   {
+    "word": "own",
+    "startSec": 44.52,
+    "endSec": 44.7,
+    "source": "asr"
+   },
+   {
+    "word": "guardrails.",
+    "startSec": 44.7,
+    "endSec": 45.22,
+    "source": "asr"
+   },
+   {
+    "word": "Sensitive",
+    "startSec": 45.7,
+    "endSec": 46.16,
+    "source": "asr"
+   },
+   {
+    "word": "actions",
+    "startSec": 46.16,
+    "endSec": 46.62,
+    "source": "asr"
+   },
+   {
+    "word": "can",
+    "startSec": 46.62,
+    "endSec": 46.92,
+    "source": "asr"
+   },
+   {
+    "word": "go",
+    "startSec": 46.92,
+    "endSec": 47.08,
+    "source": "asr"
+   },
+   {
+    "word": "through",
+    "startSec": 47.08,
+    "endSec": 47.26,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 47.26,
+    "endSec": 47.54,
+    "source": "asr"
+   },
+   {
+    "word": "review",
+    "startSec": 47.54,
+    "endSec": 47.86,
+    "source": "asr"
+   },
+   {
+    "word": "step",
+    "startSec": 47.86,
+    "endSec": 48.07,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 48.21,
+    "endSec": 48.48,
+    "source": "asr"
+   },
+   {
+    "word": "they",
+    "startSec": 48.48,
+    "endSec": 48.7,
+    "source": "asr"
+   },
+   {
+    "word": "run.",
+    "startSec": 48.7,
+    "endSec": 48.81,
+    "source": "asr"
+   },
+   {
+    "word": "Turn",
+    "startSec": 49.58,
+    "endSec": 49.82,
+    "source": "asr"
+   },
+   {
+    "word": "them",
+    "startSec": 49.82,
+    "endSec": 50.04,
+    "source": "asr"
+   },
+   {
+    "word": "on",
+    "startSec": 50.04,
+    "endSec": 50.18,
+    "source": "asr"
+   },
+   {
+    "word": "before",
+    "startSec": 50.18,
+    "endSec": 50.44,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 50.44,
+    "endSec": 50.62,
+    "source": "asr"
+   },
+   {
+    "word": "hand",
+    "startSec": 50.62,
+    "endSec": 50.78,
+    "source": "asr"
+   },
+   {
+    "word": "over",
+    "startSec": 50.78,
+    "endSec": 51.06,
+    "source": "asr"
+   },
+   {
+    "word": "anything",
+    "startSec": 51.06,
+    "endSec": 51.36,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 51.36,
+    "endSec": 51.6,
+    "source": "asr"
+   },
+   {
+    "word": "matters.",
+    "startSec": 51.6,
+    "endSec": 51.88,
+    "source": "asr"
+   },
+   {
+    "word": "Here's",
+    "startSec": 52.94,
+    "endSec": 53.2,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 53.2,
+    "endSec": 53.34,
+    "source": "asr"
+   },
+   {
+    "word": "rule",
+    "startSec": 53.34,
+    "endSec": 53.5,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 53.5,
+    "endSec": 53.64,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 53.64,
+    "endSec": 53.86,
+    "source": "asr"
+   },
+   {
+    "word": "stays",
+    "startSec": 53.86,
+    "endSec": 54.08,
+    "source": "asr"
+   },
+   {
+    "word": "human.",
+    "startSec": 54.08,
+    "endSec": 54.4,
+    "source": "asr"
+   },
+   {
+    "word": "If",
+    "startSec": 55.31,
+    "endSec": 55.46,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 55.46,
+    "endSec": 55.54,
+    "source": "asr"
+   },
+   {
+    "word": "needs",
+    "startSec": 55.54,
+    "endSec": 55.74,
+    "source": "asr"
+   },
+   {
+    "word": "judgment",
+    "startSec": 55.76,
+    "endSec": 56.12,
+    "source": "asr"
+   },
+   {
+    "word": "or",
+    "startSec": 56.12,
+    "endSec": 56.64,
+    "source": "asr"
+   },
+   {
+    "word": "an",
+    "startSec": 56.64,
+    "endSec": 56.78,
+    "source": "asr"
+   },
+   {
+    "word": "apology,",
+    "startSec": 56.78,
+    "endSec": 57.22,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 57.61,
+    "endSec": 57.74,
+    "source": "asr"
+   },
+   {
+    "word": "person",
+    "startSec": 57.74,
+    "endSec": 57.98,
+    "source": "asr"
+   },
+   {
+    "word": "does",
+    "startSec": 57.98,
+    "endSec": 58.22,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 58.22,
+    "endSec": 58.66,
+    "source": "asr"
+   },
+   {
+    "word": "If",
+    "startSec": 58.95,
+    "endSec": 59.1,
+    "source": "asr"
+   },
+   {
+    "word": "it's",
+    "startSec": 59.1,
+    "endSec": 59.36,
+    "source": "asr"
+   },
+   {
+    "word": "sorting",
+    "startSec": 59.36,
+    "endSec": 59.66,
+    "source": "asr"
+   },
+   {
+    "word": "or",
+    "startSec": 59.66,
+    "endSec": 60.14,
+    "source": "asr"
+   },
+   {
+    "word": "reminding,",
+    "startSec": 60.14,
+    "endSec": 60.5,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 60.5,
+    "endSec": 61.1,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 61.1,
+    "endSec": 61.18,
+    "source": "asr"
+   },
+   {
+    "word": "does",
+    "startSec": 61.32,
+    "endSec": 61.53,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 61.62,
+    "endSec": 61.63,
+    "source": "asr"
+   },
+   {
+    "word": "That",
+    "startSec": 62.28,
+    "endSec": 62.54,
+    "source": "asr"
+   },
+   {
+    "word": "line's",
+    "startSec": 62.54,
+    "endSec": 62.9,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 62.9,
+    "endSec": 63.18,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 63.18,
+    "endSec": 63.4,
+    "source": "asr"
+   },
+   {
+    "word": "point.",
+    "startSec": 63.4,
+    "endSec": 63.71,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 64.31,
+    "endSec": 64.52,
+    "source": "asr"
+   },
+   {
+    "word": "bots",
+    "startSec": 64.52,
+    "endSec": 64.78,
+    "source": "asr"
+   },
+   {
+    "word": "do",
+    "startSec": 64.78,
+    "endSec": 65.02,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 65.02,
+    "endSec": 65.22,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 65.22,
+    "endSec": 65.38,
+    "source": "asr"
+   },
+   {
+    "word": "work.",
+    "startSec": 65.38,
+    "endSec": 65.66,
+    "source": "asr"
+   },
+   {
+    "word": "You",
+    "startSec": 66.2,
+    "endSec": 66.52,
+    "source": "asr"
+   },
+   {
+    "word": "do",
+    "startSec": 66.52,
+    "endSec": 66.68,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 66.68,
+    "endSec": 66.88,
+    "source": "asr"
+   },
+   {
+    "word": "human",
+    "startSec": 66.88,
+    "endSec": 67.06,
+    "source": "asr"
+   },
+   {
+    "word": "work.",
+    "startSec": 67.06,
+    "endSec": 67.34,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S11",
+  "audioSec": 55.12,
+  "words": [
+   {
+    "word": "Start",
+    "startSec": 0.24,
+    "endSec": 0.58,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 0.58,
+    "endSec": 0.84,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 0.84,
+    "endSec": 1.08,
+    "source": "asr"
+   },
+   {
+    "word": "bot,",
+    "startSec": 1.08,
+    "endSec": 1.25,
+    "source": "asr"
+   },
+   {
+    "word": "not",
+    "startSec": 1.52,
+    "endSec": 1.78,
+    "source": "asr"
+   },
+   {
+    "word": "ten.",
+    "startSec": 1.78,
+    "endSec": 1.98,
+    "source": "interp"
+   },
+   {
+    "word": "Pick",
+    "startSec": 2.7,
+    "endSec": 2.88,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 2.88,
+    "endSec": 3.1,
+    "source": "asr"
+   },
+   {
+    "word": "job",
+    "startSec": 3.1,
+    "endSec": 3.34,
+    "source": "asr"
+   },
+   {
+    "word": "that",
+    "startSec": 3.34,
+    "endSec": 3.6,
+    "source": "asr"
+   },
+   {
+    "word": "eats",
+    "startSec": 3.6,
+    "endSec": 3.74,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 3.74,
+    "endSec": 4.06,
+    "source": "asr"
+   },
+   {
+    "word": "most",
+    "startSec": 4.06,
+    "endSec": 4.32,
+    "source": "asr"
+   },
+   {
+    "word": "hours.",
+    "startSec": 4.32,
+    "endSec": 4.85,
+    "source": "asr"
+   },
+   {
+    "word": "For",
+    "startSec": 5.22,
+    "endSec": 5.4,
+    "source": "asr"
+   },
+   {
+    "word": "most",
+    "startSec": 5.4,
+    "endSec": 5.6,
+    "source": "asr"
+   },
+   {
+    "word": "people,",
+    "startSec": 5.62,
+    "endSec": 5.94,
+    "source": "asr"
+   },
+   {
+    "word": "that's",
+    "startSec": 6.1,
+    "endSec": 6.38,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 6.38,
+    "endSec": 6.5,
+    "source": "asr"
+   },
+   {
+    "word": "inbox.",
+    "startSec": 6.5,
+    "endSec": 6.86,
+    "source": "asr"
+   },
+   {
+    "word": "Build",
+    "startSec": 7.62,
+    "endSec": 7.96,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 7.96,
+    "endSec": 8.3,
+    "source": "asr"
+   },
+   {
+    "word": "chief",
+    "startSec": 8.3,
+    "endSec": 8.48,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 8.48,
+    "endSec": 8.8,
+    "source": "asr"
+   },
+   {
+    "word": "staff",
+    "startSec": 8.8,
+    "endSec": 9.07,
+    "source": "asr"
+   },
+   {
+    "word": "first.",
+    "startSec": 9.21,
+    "endSec": 9.66,
+    "source": "asr"
+   },
+   {
+    "word": "Give",
+    "startSec": 10.09,
+    "endSec": 10.22,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 10.22,
+    "endSec": 10.3,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 10.43,
+    "endSec": 10.58,
+    "source": "asr"
+   },
+   {
+    "word": "calendar,",
+    "startSec": 10.58,
+    "endSec": 11.02,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 11.24,
+    "endSec": 11.44,
+    "source": "asr"
+   },
+   {
+    "word": "priorities,",
+    "startSec": 11.44,
+    "endSec": 12.06,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 12.41,
+    "endSec": 12.72,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 12.72,
+    "endSec": 12.98,
+    "source": "asr"
+   },
+   {
+    "word": "memory",
+    "startSec": 12.98,
+    "endSec": 13.28,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 13.28,
+    "endSec": 13.52,
+    "source": "asr"
+   },
+   {
+    "word": "how",
+    "startSec": 13.52,
+    "endSec": 13.74,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 13.74,
+    "endSec": 13.78,
+    "source": "asr"
+   },
+   {
+    "word": "like",
+    "startSec": 13.78,
+    "endSec": 13.98,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 13.98,
+    "endSec": 14.14,
+    "source": "asr"
+   },
+   {
+    "word": "work.",
+    "startSec": 14.14,
+    "endSec": 14.31,
+    "source": "asr"
+   },
+   {
+    "word": "Then",
+    "startSec": 14.98,
+    "endSec": 15.32,
+    "source": "asr"
+   },
+   {
+    "word": "build",
+    "startSec": 15.32,
+    "endSec": 15.56,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 15.56,
+    "endSec": 15.76,
+    "source": "asr"
+   },
+   {
+    "word": "inbox",
+    "startSec": 15.76,
+    "endSec": 15.98,
+    "source": "asr"
+   },
+   {
+    "word": "bot.",
+    "startSec": 15.98,
+    "endSec": 16.32,
+    "source": "asr"
+   },
+   {
+    "word": "One",
+    "startSec": 16.75,
+    "endSec": 17.02,
+    "source": "asr"
+   },
+   {
+    "word": "job:",
+    "startSec": 17.02,
+    "endSec": 17.28,
+    "source": "asr"
+   },
+   {
+    "word": "sort",
+    "startSec": 17.98,
+    "endSec": 17.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 17.99,
+    "endSec": 18.24,
+    "source": "asr"
+   },
+   {
+    "word": "mail",
+    "startSec": 18.24,
+    "endSec": 18.45,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 18.55,
+    "endSec": 18.76,
+    "source": "asr"
+   },
+   {
+    "word": "draft",
+    "startSec": 18.76,
+    "endSec": 18.96,
+    "source": "asr"
+   },
+   {
+    "word": "replies,",
+    "startSec": 18.96,
+    "endSec": 19.5,
+    "source": "interp"
+   },
+   {
+    "word": "and",
+    "startSec": 19.85,
+    "endSec": 20.12,
+    "source": "asr"
+   },
+   {
+    "word": "send",
+    "startSec": 20.12,
+    "endSec": 20.28,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 20.28,
+    "endSec": 20.4,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 20.4,
+    "endSec": 20.58,
+    "source": "asr"
+   },
+   {
+    "word": "short",
+    "startSec": 20.58,
+    "endSec": 20.82,
+    "source": "asr"
+   },
+   {
+    "word": "list",
+    "startSec": 20.82,
+    "endSec": 21.06,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 21.06,
+    "endSec": 21.24,
+    "source": "asr"
+   },
+   {
+    "word": "decisions",
+    "startSec": 21.24,
+    "endSec": 21.56,
+    "source": "asr"
+   },
+   {
+    "word": "every",
+    "startSec": 21.56,
+    "endSec": 22.0,
+    "source": "asr"
+   },
+   {
+    "word": "morning.",
+    "startSec": 22.0,
+    "endSec": 22.16,
+    "source": "asr"
+   },
+   {
+    "word": "Show",
+    "startSec": 22.84,
+    "endSec": 23.04,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 23.04,
+    "endSec": 23.36,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 23.36,
+    "endSec": 23.56,
+    "source": "asr"
+   },
+   {
+    "word": "workflow,",
+    "startSec": 23.56,
+    "endSec": 24.0,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 24.0,
+    "endSec": 24.56,
+    "source": "asr"
+   },
+   {
+    "word": "save",
+    "startSec": 24.56,
+    "endSec": 24.76,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 24.76,
+    "endSec": 24.94,
+    "source": "asr"
+   },
+   {
+    "word": "as",
+    "startSec": 24.94,
+    "endSec": 25.08,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 25.08,
+    "endSec": 25.2,
+    "source": "asr"
+   },
+   {
+    "word": "routine.",
+    "startSec": 25.2,
+    "endSec": 25.45,
+    "source": "asr"
+   },
+   {
+    "word": "Then",
+    "startSec": 26.19,
+    "endSec": 26.54,
+    "source": "asr"
+   },
+   {
+    "word": "add",
+    "startSec": 26.54,
+    "endSec": 27.04,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 27.04,
+    "endSec": 27.34,
+    "source": "asr"
+   },
+   {
+    "word": "handoff:",
+    "startSec": 27.34,
+    "endSec": 27.86,
+    "source": "interp"
+   },
+   {
+    "word": "when",
+    "startSec": 28.32,
+    "endSec": 28.5,
+    "source": "asr"
+   },
+   {
+    "word": "something",
+    "startSec": 28.5,
+    "endSec": 28.78,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 28.78,
+    "endSec": 29.02,
+    "source": "asr"
+   },
+   {
+    "word": "urgent,",
+    "startSec": 29.02,
+    "endSec": 29.28,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 29.7,
+    "endSec": 29.8,
+    "source": "asr"
+   },
+   {
+    "word": "inbox",
+    "startSec": 29.8,
+    "endSec": 30.06,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 30.06,
+    "endSec": 30.36,
+    "source": "asr"
+   },
+   {
+    "word": "tells",
+    "startSec": 30.53,
+    "endSec": 30.8,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 30.8,
+    "endSec": 31.02,
+    "source": "asr"
+   },
+   {
+    "word": "chief",
+    "startSec": 31.02,
+    "endSec": 31.12,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 31.18,
+    "endSec": 31.42,
+    "source": "asr"
+   },
+   {
+    "word": "staff,",
+    "startSec": 31.42,
+    "endSec": 31.68,
+    "source": "asr"
+   },
+   {
+    "word": "which",
+    "startSec": 32.0,
+    "endSec": 32.12,
+    "source": "asr"
+   },
+   {
+    "word": "blocks",
+    "startSec": 32.21,
+    "endSec": 32.46,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 32.47,
+    "endSec": 32.72,
+    "source": "asr"
+   },
+   {
+    "word": "time.",
+    "startSec": 32.72,
+    "endSec": 32.83,
+    "source": "asr"
+   },
+   {
+    "word": "Write",
+    "startSec": 33.71,
+    "endSec": 33.92,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 33.92,
+    "endSec": 34.06,
+    "source": "asr"
+   },
+   {
+    "word": "rules",
+    "startSec": 34.06,
+    "endSec": 34.2,
+    "source": "asr"
+   },
+   {
+    "word": "down.",
+    "startSec": 34.2,
+    "endSec": 34.4,
+    "source": "asr"
+   },
+   {
+    "word": "What",
+    "startSec": 34.98,
+    "endSec": 35.16,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 35.16,
+    "endSec": 35.3,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 35.3,
+    "endSec": 35.5,
+    "source": "asr"
+   },
+   {
+    "word": "may",
+    "startSec": 35.5,
+    "endSec": 35.78,
+    "source": "asr"
+   },
+   {
+    "word": "do,",
+    "startSec": 35.78,
+    "endSec": 36.03,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 36.34,
+    "endSec": 36.5,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 36.5,
+    "endSec": 36.6,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 36.6,
+    "endSec": 36.8,
+    "source": "asr"
+   },
+   {
+    "word": "never",
+    "startSec": 36.8,
+    "endSec": 37.02,
+    "source": "asr"
+   },
+   {
+    "word": "touches.",
+    "startSec": 37.02,
+    "endSec": 37.44,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 38.03,
+    "endSec": 38.22,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 38.22,
+    "endSec": 38.34,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 38.34,
+    "endSec": 38.56,
+    "source": "asr"
+   },
+   {
+    "word": "written",
+    "startSec": 38.56,
+    "endSec": 38.78,
+    "source": "asr"
+   },
+   {
+    "word": "rules",
+    "startSec": 38.78,
+    "endSec": 39.06,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 39.06,
+    "endSec": 39.28,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 39.36,
+    "endSec": 39.5,
+    "source": "asr"
+   },
+   {
+    "word": "tool.",
+    "startSec": 39.5,
+    "endSec": 39.72,
+    "source": "asr"
+   },
+   {
+    "word": "A",
+    "startSec": 40.2,
+    "endSec": 40.34,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 40.34,
+    "endSec": 40.48,
+    "source": "asr"
+   },
+   {
+    "word": "without",
+    "startSec": 40.48,
+    "endSec": 40.78,
+    "source": "asr"
+   },
+   {
+    "word": "them",
+    "startSec": 40.78,
+    "endSec": 41.08,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 41.08,
+    "endSec": 41.2,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 41.2,
+    "endSec": 41.52,
+    "source": "asr"
+   },
+   {
+    "word": "risk.",
+    "startSec": 41.52,
+    "endSec": 41.61,
+    "source": "asr"
+   },
+   {
+    "word": "If",
+    "startSec": 42.47,
+    "endSec": 42.68,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 42.68,
+    "endSec": 42.94,
+    "source": "asr"
+   },
+   {
+    "word": "inbox",
+    "startSec": 42.94,
+    "endSec": 43.22,
+    "source": "asr"
+   },
+   {
+    "word": "isn't",
+    "startSec": 43.22,
+    "endSec": 43.54,
+    "source": "asr"
+   },
+   {
+    "word": "your",
+    "startSec": 43.54,
+    "endSec": 43.76,
+    "source": "asr"
+   },
+   {
+    "word": "biggest",
+    "startSec": 43.76,
+    "endSec": 43.94,
+    "source": "asr"
+   },
+   {
+    "word": "drain,",
+    "startSec": 43.94,
+    "endSec": 44.32,
+    "source": "asr"
+   },
+   {
+    "word": "start",
+    "startSec": 44.49,
+    "endSec": 44.74,
+    "source": "asr"
+   },
+   {
+    "word": "there",
+    "startSec": 44.75,
+    "endSec": 45.02,
+    "source": "asr"
+   },
+   {
+    "word": "instead.",
+    "startSec": 45.02,
+    "endSec": 45.35,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 45.86,
+    "endSec": 46.04,
+    "source": "asr"
+   },
+   {
+    "word": "method",
+    "startSec": 46.04,
+    "endSec": 46.28,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 46.28,
+    "endSec": 46.52,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 46.52,
+    "endSec": 46.8,
+    "source": "asr"
+   },
+   {
+    "word": "same.",
+    "startSec": 46.8,
+    "endSec": 46.89,
+    "source": "asr"
+   },
+   {
+    "word": "Find",
+    "startSec": 47.33,
+    "endSec": 47.64,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 47.64,
+    "endSec": 47.82,
+    "source": "asr"
+   },
+   {
+    "word": "constraint,",
+    "startSec": 47.82,
+    "endSec": 48.11,
+    "source": "asr"
+   },
+   {
+    "word": "then",
+    "startSec": 48.6,
+    "endSec": 48.9,
+    "source": "asr"
+   },
+   {
+    "word": "build",
+    "startSec": 48.9,
+    "endSec": 49.08,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 49.08,
+    "endSec": 49.28,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 49.28,
+    "endSec": 49.4,
+    "source": "asr"
+   },
+   {
+    "word": "for",
+    "startSec": 49.46,
+    "endSec": 49.53,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 49.64,
+    "endSec": 50.08,
+    "source": "asr"
+   },
+   {
+    "word": "At",
+    "startSec": 50.29,
+    "endSec": 50.46,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 50.46,
+    "endSec": 50.58,
+    "source": "asr"
+   },
+   {
+    "word": "end",
+    "startSec": 50.58,
+    "endSec": 50.62,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 50.62,
+    "endSec": 50.82,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 50.82,
+    "endSec": 50.92,
+    "source": "asr"
+   },
+   {
+    "word": "week,",
+    "startSec": 50.92,
+    "endSec": 51.04,
+    "source": "asr"
+   },
+   {
+    "word": "count",
+    "startSec": 51.16,
+    "endSec": 51.4,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 51.4,
+    "endSec": 51.66,
+    "source": "asr"
+   },
+   {
+    "word": "hours",
+    "startSec": 51.66,
+    "endSec": 51.86,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 51.86,
+    "endSec": 52.02,
+    "source": "asr"
+   },
+   {
+    "word": "got",
+    "startSec": 52.02,
+    "endSec": 52.11,
+    "source": "asr"
+   },
+   {
+    "word": "back.",
+    "startSec": 52.2,
+    "endSec": 52.48,
+    "source": "asr"
+   },
+   {
+    "word": "Then",
+    "startSec": 52.88,
+    "endSec": 53.24,
+    "source": "asr"
+   },
+   {
+    "word": "decide",
+    "startSec": 53.24,
+    "endSec": 53.6,
+    "source": "asr"
+   },
+   {
+    "word": "what",
+    "startSec": 53.6,
+    "endSec": 53.78,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 53.78,
+    "endSec": 53.98,
+    "source": "asr"
+   },
+   {
+    "word": "second",
+    "startSec": 53.98,
+    "endSec": 54.2,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 54.2,
+    "endSec": 54.42,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 54.42,
+    "endSec": 54.6,
+    "source": "asr"
+   },
+   {
+    "word": "for.",
+    "startSec": 54.6,
+    "endSec": 54.7,
+    "source": "asr"
+   }
+  ]
+ },
+ {
+  "sceneId": "S12",
+  "audioSec": 36.24,
+  "words": [
+   {
+    "word": "The",
+    "startSec": 0.32,
+    "endSec": 0.54,
+    "source": "asr"
+   },
+   {
+    "word": "clicks",
+    "startSec": 0.54,
+    "endSec": 1.0,
+    "source": "asr"
+   },
+   {
+    "word": "aren't",
+    "startSec": 1.0,
+    "endSec": 1.33,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 1.42,
+    "endSec": 1.62,
+    "source": "asr"
+   },
+   {
+    "word": "job.",
+    "startSec": 1.62,
+    "endSec": 1.98,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 2.53,
+    "endSec": 2.68,
+    "source": "asr"
+   },
+   {
+    "word": "decisions",
+    "startSec": 2.68,
+    "endSec": 3.12,
+    "source": "asr"
+   },
+   {
+    "word": "are.",
+    "startSec": 3.12,
+    "endSec": 3.41,
+    "source": "asr"
+   },
+   {
+    "word": "Hand",
+    "startSec": 4.19,
+    "endSec": 4.46,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 4.46,
+    "endSec": 4.64,
+    "source": "asr"
+   },
+   {
+    "word": "clicks",
+    "startSec": 4.64,
+    "endSec": 4.86,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 4.86,
+    "endSec": 5.06,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 5.06,
+    "endSec": 5.22,
+    "source": "asr"
+   },
+   {
+    "word": "bots",
+    "startSec": 5.22,
+    "endSec": 5.58,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 5.58,
+    "endSec": 6.2,
+    "source": "asr"
+   },
+   {
+    "word": "keep",
+    "startSec": 6.2,
+    "endSec": 6.42,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 6.42,
+    "endSec": 6.64,
+    "source": "asr"
+   },
+   {
+    "word": "decisions.",
+    "startSec": 6.64,
+    "endSec": 7.07,
+    "source": "asr"
+   },
+   {
+    "word": "Seven",
+    "startSec": 7.93,
+    "endSec": 8.34,
+    "source": "asr"
+   },
+   {
+    "word": "in",
+    "startSec": 8.34,
+    "endSec": 8.52,
+    "source": "interp"
+   },
+   {
+    "word": "ten",
+    "startSec": 8.52,
+    "endSec": 8.78,
+    "source": "asr"
+   },
+   {
+    "word": "people",
+    "startSec": 8.78,
+    "endSec": 9.2,
+    "source": "asr"
+   },
+   {
+    "word": "say",
+    "startSec": 9.2,
+    "endSec": 9.52,
+    "source": "asr"
+   },
+   {
+    "word": "they",
+    "startSec": 9.52,
+    "endSec": 9.76,
+    "source": "asr"
+   },
+   {
+    "word": "would",
+    "startSec": 9.76,
+    "endSec": 10.0,
+    "source": "asr"
+   },
+   {
+    "word": "hand",
+    "startSec": 10.0,
+    "endSec": 10.2,
+    "source": "asr"
+   },
+   {
+    "word": "as",
+    "startSec": 10.2,
+    "endSec": 10.54,
+    "source": "asr"
+   },
+   {
+    "word": "much",
+    "startSec": 10.54,
+    "endSec": 10.78,
+    "source": "asr"
+   },
+   {
+    "word": "work",
+    "startSec": 10.78,
+    "endSec": 11.0,
+    "source": "asr"
+   },
+   {
+    "word": "as",
+    "startSec": 11.0,
+    "endSec": 11.2,
+    "source": "asr"
+   },
+   {
+    "word": "possible",
+    "startSec": 11.2,
+    "endSec": 11.57,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 11.58,
+    "endSec": 11.83,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 11.85,
+    "endSec": 11.98,
+    "source": "asr"
+   },
+   {
+    "word": "bot,",
+    "startSec": 11.98,
+    "endSec": 12.06,
+    "source": "asr"
+   },
+   {
+    "word": "to",
+    "startSec": 12.45,
+    "endSec": 12.62,
+    "source": "asr"
+   },
+   {
+    "word": "lighten",
+    "startSec": 12.62,
+    "endSec": 12.88,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 12.88,
+    "endSec": 13.02,
+    "source": "asr"
+   },
+   {
+    "word": "load.",
+    "startSec": 13.02,
+    "endSec": 13.19,
+    "source": "asr"
+   },
+   {
+    "word": "That's",
+    "startSec": 13.86,
+    "endSec": 14.18,
+    "source": "asr"
+   },
+   {
+    "word": "most",
+    "startSec": 14.18,
+    "endSec": 14.4,
+    "source": "asr"
+   },
+   {
+    "word": "of",
+    "startSec": 14.4,
+    "endSec": 14.5,
+    "source": "asr"
+   },
+   {
+    "word": "us.",
+    "startSec": 14.5,
+    "endSec": 14.67,
+    "source": "asr"
+   },
+   {
+    "word": "The",
+    "startSec": 15.4,
+    "endSec": 15.6,
+    "source": "asr"
+   },
+   {
+    "word": "only",
+    "startSec": 15.6,
+    "endSec": 15.78,
+    "source": "asr"
+   },
+   {
+    "word": "question",
+    "startSec": 15.78,
+    "endSec": 16.24,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 16.24,
+    "endSec": 16.62,
+    "source": "asr"
+   },
+   {
+    "word": "which",
+    "startSec": 16.7,
+    "endSec": 17.08,
+    "source": "asr"
+   },
+   {
+    "word": "job",
+    "startSec": 17.08,
+    "endSec": 17.36,
+    "source": "asr"
+   },
+   {
+    "word": "goes",
+    "startSec": 17.36,
+    "endSec": 17.58,
+    "source": "asr"
+   },
+   {
+    "word": "first.",
+    "startSec": 17.58,
+    "endSec": 17.95,
+    "source": "asr"
+   },
+   {
+    "word": "Start",
+    "startSec": 18.8,
+    "endSec": 19.1,
+    "source": "asr"
+   },
+   {
+    "word": "with",
+    "startSec": 19.1,
+    "endSec": 19.4,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 19.4,
+    "endSec": 19.72,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 19.72,
+    "endSec": 19.94,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 20.13,
+    "endSec": 20.42,
+    "source": "asr"
+   },
+   {
+    "word": "one",
+    "startSec": 20.42,
+    "endSec": 20.66,
+    "source": "asr"
+   },
+   {
+    "word": "routine,",
+    "startSec": 20.66,
+    "endSec": 21.08,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 21.14,
+    "endSec": 21.7,
+    "source": "asr"
+   },
+   {
+    "word": "let",
+    "startSec": 21.7,
+    "endSec": 21.84,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 21.84,
+    "endSec": 22.04,
+    "source": "asr"
+   },
+   {
+    "word": "week",
+    "startSec": 22.04,
+    "endSec": 22.19,
+    "source": "asr"
+   },
+   {
+    "word": "prove",
+    "startSec": 22.26,
+    "endSec": 22.46,
+    "source": "asr"
+   },
+   {
+    "word": "it",
+    "startSec": 22.46,
+    "endSec": 22.62,
+    "source": "asr"
+   },
+   {
+    "word": "works.",
+    "startSec": 22.62,
+    "endSec": 22.89,
+    "source": "asr"
+   },
+   {
+    "word": "That's",
+    "startSec": 23.69,
+    "endSec": 23.98,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 23.98,
+    "endSec": 24.06,
+    "source": "asr"
+   },
+   {
+    "word": "whole",
+    "startSec": 24.06,
+    "endSec": 24.24,
+    "source": "asr"
+   },
+   {
+    "word": "start.",
+    "startSec": 24.24,
+    "endSec": 24.46,
+    "source": "asr"
+   },
+   {
+    "word": "And",
+    "startSec": 25.26,
+    "endSec": 25.44,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 25.44,
+    "endSec": 25.52,
+    "source": "interp"
+   },
+   {
+    "word": "last",
+    "startSec": 25.52,
+    "endSec": 25.7,
+    "source": "asr"
+   },
+   {
+    "word": "word.",
+    "startSec": 25.7,
+    "endSec": 25.87,
+    "source": "asr"
+   },
+   {
+    "word": "This",
+    "startSec": 26.52,
+    "endSec": 26.72,
+    "source": "asr"
+   },
+   {
+    "word": "isn't",
+    "startSec": 26.72,
+    "endSec": 27.08,
+    "source": "asr"
+   },
+   {
+    "word": "financial",
+    "startSec": 27.08,
+    "endSec": 27.46,
+    "source": "asr"
+   },
+   {
+    "word": "advice,",
+    "startSec": 27.46,
+    "endSec": 27.91,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 28.29,
+    "endSec": 28.5,
+    "source": "asr"
+   },
+   {
+    "word": "nothing",
+    "startSec": 28.5,
+    "endSec": 28.78,
+    "source": "asr"
+   },
+   {
+    "word": "here",
+    "startSec": 28.78,
+    "endSec": 29.08,
+    "source": "asr"
+   },
+   {
+    "word": "promises",
+    "startSec": 29.08,
+    "endSec": 29.46,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 29.46,
+    "endSec": 29.8,
+    "source": "asr"
+   },
+   {
+    "word": "money",
+    "startSec": 29.8,
+    "endSec": 30.02,
+    "source": "asr"
+   },
+   {
+    "word": "or",
+    "startSec": 30.02,
+    "endSec": 30.28,
+    "source": "asr"
+   },
+   {
+    "word": "time",
+    "startSec": 30.28,
+    "endSec": 30.52,
+    "source": "asr"
+   },
+   {
+    "word": "back.",
+    "startSec": 30.52,
+    "endSec": 30.77,
+    "source": "asr"
+   },
+   {
+    "word": "Prices",
+    "startSec": 31.37,
+    "endSec": 31.66,
+    "source": "asr"
+   },
+   {
+    "word": "change,",
+    "startSec": 31.66,
+    "endSec": 32.24,
+    "source": "asr"
+   },
+   {
+    "word": "tools",
+    "startSec": 32.31,
+    "endSec": 32.6,
+    "source": "asr"
+   },
+   {
+    "word": "change,",
+    "startSec": 32.6,
+    "endSec": 32.96,
+    "source": "asr"
+   },
+   {
+    "word": "and",
+    "startSec": 33.49,
+    "endSec": 33.62,
+    "source": "asr"
+   },
+   {
+    "word": "a",
+    "startSec": 33.62,
+    "endSec": 33.76,
+    "source": "asr"
+   },
+   {
+    "word": "bot",
+    "startSec": 33.76,
+    "endSec": 33.95,
+    "source": "asr"
+   },
+   {
+    "word": "is",
+    "startSec": 34.03,
+    "endSec": 34.28,
+    "source": "asr"
+   },
+   {
+    "word": "only",
+    "startSec": 34.28,
+    "endSec": 34.46,
+    "source": "asr"
+   },
+   {
+    "word": "as",
+    "startSec": 34.46,
+    "endSec": 34.64,
+    "source": "asr"
+   },
+   {
+    "word": "good",
+    "startSec": 34.64,
+    "endSec": 34.8,
+    "source": "asr"
+   },
+   {
+    "word": "as",
+    "startSec": 34.8,
+    "endSec": 35.04,
+    "source": "asr"
+   },
+   {
+    "word": "the",
+    "startSec": 35.04,
+    "endSec": 35.18,
+    "source": "asr"
+   },
+   {
+    "word": "rules",
+    "startSec": 35.18,
+    "endSec": 35.42,
+    "source": "asr"
+   },
+   {
+    "word": "you",
+    "startSec": 35.42,
+    "endSec": 35.66,
+    "source": "asr"
+   },
+   {
+    "word": "give",
+    "startSec": 35.66,
+    "endSec": 35.78,
+    "source": "asr"
+   },
+   {
+    "word": "it.",
+    "startSec": 35.78,
+    "endSec": 35.91,
+    "source": "asr"
+   }
+  ]
+ }
+]

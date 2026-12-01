@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Sound preview job (audio only; no video is rendered)",
+  "type": "object",
+  "required": ["schema_version", "plan", "voice", "voiceDir"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "plan": { "type": "string", "description": "scene_plan v2 json (repo-relative)" },
+    "voice": { "type": "string", "description": "voice manifest json (repo-relative)" },
+    "voiceDir": { "type": "string", "description": "folder holding the narration wav files (repo-relative)" },
+    "timings": { "type": "string", "description": "word timings json; defaults to voice.wordTimings" },
+    "kit": { "type": "string", "description": "sound kit json; defaults to config/sound/kit.json" },
+    "music": { "type": "string", "description": "music recipe json; defaults to config/sound/music.json" },
+    "musicFile": { "type": "string", "description": "a licensed track to use instead of the generated bed (repo-relative)" },
+    "noMusic": { "type": "boolean" },
+    "pack": { "type": "string", "description": "style pack or kit id whose animation timing the sound follows (default pale-glass)" },
+    "profile": { "enum": ["minimal", "balanced", "rich"], "description": "how many sounds: minimal = key moments only, balanced (default), rich" },
+    "totalFrames": { "type": "integer", "minimum": 30 },
+    "targetLufs": { "type": "number", "minimum": -23, "maximum": -12 }
+  },
+  "additionalProperties": false
+}

@@ -2,6 +2,7 @@ import React from "react";
 import { useCurrentFrame } from "remotion";
 import { useLook, withAlpha } from "../style/StyleContext";
 import { Beat, appear, findEvent, local, unitParts } from "./common";
+import { localWindows, pick, windowP } from "../motion/cues.mjs";
 import { eased, formatNumber, decimalsOf, lerp } from "../motion/math.mjs";
 import { barDomain, barSlots, roundedTopRect } from "../motion/chart.mjs";
 import { strongestSeries } from "../motion/color.mjs";
@@ -29,8 +30,7 @@ export const BarScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   const values = beat.data.map((d) => Number(d.value)), domain = barDomain(values);
   const panel = { x: 150, y: 235, w: 1620, h: 640 }, box = { x: 130, y: 110, w: 1380, h: 410 }, slots = barSlots(n, box);
   // each bar's own 0..1 progress: windows of 70% of the event, offset so the last bar finishes with the event
-  const dur = rise.endFrame - rise.startFrame, win = dur * 0.7, off = n > 1 ? (dur - win) / (n - 1) : 0;
-  const prog = (i: number) => perBar ? eased(l.pack, byItem[i].ease, frame, byItem[i].startFrame, byItem[i].endFrame) : eased(l.pack, rise.ease, frame, rise.startFrame + i * off, rise.startFrame + i * off + win);
+  const wins = localWindows(l.pack, beat, fps), prog = (i: number) => windowP(l.pack, pick(wins, "bar", i), frame);
   const yOf = (v: number) => box.y + (1 - (v - domain.lo) / (domain.hi - domain.lo)) * box.h;
   const radius = Math.min(18, slots[0].w * 0.16);
 

@@ -11,6 +11,9 @@ import { planChunks, verifyCoverage, audioSegment } from "../lib/chunks.mjs";
 import { probe, verifyProbe } from "../lib/media.mjs";
 import { lintScenePlan, lintScript } from "../lib/lint.mjs";
 import { runMix } from "../lib/mix.mjs";
+import { planSound, checkSound, loadKit } from "../lib/sound-plan.mjs";
+import { checkPreviewJob, runSoundPreview } from "../lib/sound-preview.mjs";
+import { spawnSync } from "node:child_process";
 import { assemble, writeChunkMeta } from "../lib/assemble.mjs";
 import { qaVideo } from "../lib/qa.mjs";
 import { checkJob } from "../lib/job.mjs";
@@ -19,6 +22,7 @@ import { localChecks, onlineChecks, liveChecks, summarize } from "../lib/doctor.
 import { generateTheme, validateTheme, seedFromString, seedWithLedger } from "../lib/theme.mjs";
 import { loadStylePack } from "../lib/style.mjs";
 import { compilePlan } from "../lib/planner.mjs";
+import { designAndVerify } from "../lib/design-draft.mjs";
 import { lintPlanV2 } from "../lib/plan-v2.mjs";
 import { loadRegistry, validateRegistry, coverage } from "../lib/registry.mjs";
 import { loadKits, loadPackById, chooseKit, validateKit } from "../lib/kits.mjs";
@@ -53,6 +57,7 @@ const HELP = `ffx <command>
   motion-check <scene_plan.json> [--kit id]   camera speed limits and "dead motion" gate (also part of lint-plan)
   kit-check        validate every style kit (pack gates, tags, no two kits identical)
   registry-check   validate the variant registry and print coverage per mode (modes under the target are reported, not failed)
+  design-draft --script script.json --voice voice_manifest.json [--timings word_timings.json] [--kit id] [--overrides beats.json] [--scenes S01,S02] --out beat_design.json   draft the whole design file from the script and its verified claims, lint-checked (weak beats are listed in beat_design.report.json)
   plan-compile --script script.json --voice voice_manifest.json --design beat_design.json [--timings word_timings.json] [--scenes S01,S02] [--blocked blocked_words.json] [--kit id|auto | --style dir] --out scene_plan.json   compile script + word timing + per-beat design into a scene plan v2 (then run lint-plan)
   lint-plan <scene_plan.json> [--voice voice_manifest.json] [--script script.json] [--style dir] [--renderable]   schema + cross-checks (v1 and v2 plans; v2 = scenes > beats > typed events)
   lint-script <script.json>         schema + claim/source rules
@@ -67,6 +72,10 @@ const HELP = `ffx <command>
   chunk-meta --dir D --id N --start N --end N  write the hash sidecar for a rendered chunk (used by the render workflow)
   assemble --chunks D --job job.json --out D [--audio mix.wav]   verify chunks (hash + ffprobe + coverage), concat, mux audio
   mix-audio --voice voice_manifest.json --voice-dir D --sound sound_plan.json --sfx-dir D --frames N --out mix.wav [--music file]
+  sfx-render --out D [--kit sound-kit.json]   synthesise the sound kit to WAV files (deterministic) + manifest.json
+  sound-plan --plan plan.json --out sound_plan.json [--voice voice.json --timings t.json] [--kit k.json] [--sfx-dir D] [--pack id] [--profile minimal|balanced|rich]   sound events from the plan's event list, with checks
+  sound-check --sound sound_plan.json --sfx-dir D [--kit k.json] [--frames N]   check a sound plan (reasons, gains, density, files exist)
+  sound-preview --job jobs/sound/<name>.json --out D [--root repo]   AUDIO ONLY: sounds + music + stems + master + phone check + report/timeline (no video)
   qa-video <file> --frames N --out-dir D [--plan scene_plan.json] [--no-audio] [--human-reviewed]   QA on the real master + contact sheet
   run-init --channel @handle --video videoId [--title T] [--now ISO]   create one isolated run folder for a video (runs/<runId>/), with run_state.json
   run-set-stage <runDir> <stage> <status> [--note T]   record a stage's status in that run's run_state.json (PENDING/IN_PROGRESS/VERIFIED/FAILED/UNVERIFIED/NEEDS_HUMAN)
@@ -167,6 +176,57 @@ async function main() {
       errs.forEach((e) => console.error(`ERROR ${e}`));
       if (errs.length) process.exit(1);
       console.log(`registry OK (${reg.variants.length} variants); ${cov.filter((c) => !c.ready).length} modes below target`);
+      break;
+    }
+    case "sfx-render": {
+      if (!flags.out) { console.error("sfx-render needs --out [--kit file]"); process.exit(2); }
+      const r = spawnSync("python3", [path.join(ROOT, "tools/synth_sfx.py"), "--kit", flags.kit ?? path.join(ROOT, "config/sound/kit.json"), "--out", flags.out], { encoding: "utf8" });
+      if (r.status !== 0) { console.error((r.stderr || r.stdout || "sfx render failed").trim()); process.exit(1); }
+      console.log(r.stdout.trim()); break;
+    }
+    case "sound-plan": {
+      if (!flags.plan || !flags.out) { console.error("sound-plan needs --plan --out [--voice --timings --kit --sfx-dir]"); process.exit(2); }
+      const plan = readJson(flags.plan), kit = loadKit(flags.kit ?? path.join(ROOT, "config/sound/kit.json")), voice = flags.voice ? readJson(flags.voice) : undefined;
+      const timings = flags.timings ? readJson(flags.timings) : voice?.wordTimings, fps = Number(flags.fps ?? c.video.fps);
+      const manifest = flags["sfx-dir"] ? readJson(path.join(flags["sfx-dir"], "manifest.json")) : undefined, pack = loadPackById(ROOT, flags.pack ?? "pale-glass").pack;
+      if (!manifest) console.error("note: no --sfx-dir, so sounds are placed by their start, not their hit moment (render them with sfx-render and pass --sfx-dir for sample-accurate placement)");
+      const { sound, report } = planSound({ plan, kit, pack, manifest, profile: flags.profile, fps, voice, timings });
+      const bad = [...validate(readJson(path.join(ROOT, "schemas/sound_plan.schema.json")), sound), ...checkSound({ sound, kit, manifest, fps })];
+      writeJson(flags.out, sound); writeJson(flags.out.replace(/\.json$/, "") + ".report.json", report);
+      console.log(`wrote ${flags.out}: ${sound.events.length} sounds, ${report.dropped.length} dropped for density, ${Object.values(report.skipped).reduce((a, b) => a + b, 0)} motions left silent on purpose${report.unknown.length ? `; no sound defined for: ${report.unknown.join(", ")}` : ""}`);
+      if (bad.length) { bad.forEach((b) => console.error(`PROBLEM ${b}`)); process.exit(1); }
+      break;
+    }
+    case "sound-preview": {
+      if (!flags.job || !flags.out) { console.error("sound-preview needs --job <file> --out <dir> [--root <repo>]"); process.exit(2); }
+      const repoRoot = path.resolve(flags.root ?? path.join(ROOT, "..")), job = readJson(flags.job);
+      const problems = checkPreviewJob(job, { schema: readJson(path.join(ROOT, "schemas/sound_preview_job.schema.json")), root: repoRoot });
+      if (problems.length) { problems.forEach((x) => console.error(`PROBLEM ${x}`)); process.exit(1); }
+      try {
+        const rep = runSoundPreview({ job, root: repoRoot, factory: ROOT, outDir: flags.out, fps: Number(flags.fps ?? c.video.fps), log: (m) => console.error(`[sound-preview] ${m}`) });
+        console.log(JSON.stringify({ out: flags.out, sounds: rep.sounds, perMinute: rep.soundsPerMinute, master: rep.mix.master, voiceLufs: rep.mix.voiceLufs, warnings: rep.mix.warnings }, null, 2));
+        if (rep.mix.warnings.length) process.exit(3);
+      } catch (e) { console.error(`PROBLEM ${e.message}`); process.exit(1); }
+      break;
+    }
+    case "sound-check": {
+      if (!flags.sound) { console.error("sound-check needs --sound [--sfx-dir --kit --frames]"); process.exit(2); }
+      const sound = readJson(flags.sound), kit = loadKit(flags.kit ?? path.join(ROOT, "config/sound/kit.json"));
+      const bad = [...validate(readJson(path.join(ROOT, "schemas/sound_plan.schema.json")), sound), ...checkSound({ sound, kit, manifest: flags["sfx-dir"] ? readJson(path.join(flags["sfx-dir"], "manifest.json")) : undefined, totalFrames: flags.frames ? Number(flags.frames) : undefined, fps: Number(flags.fps ?? c.video.fps) })];
+      if (bad.length) { bad.forEach((b) => console.error(`PROBLEM ${b}`)); process.exit(1); }
+      console.log(`sound plan ok: ${sound.events.length} sounds`); break;
+    }
+    case "design-draft": {
+      if (!flags.script || !flags.voice || !flags.out) { console.error("design-draft needs --script --voice --out [--timings] [--kit id] [--overrides file] [--scenes S01,S02]"); process.exit(2); }
+      const script = readJson(flags.script), voice = readJson(flags.voice), timings = flags.timings ? readJson(flags.timings) : voice.wordTimings;
+      if (!timings) { console.error("no word timings: pass --timings or use a voice manifest that contains wordTimings"); process.exit(2); }
+      const r0 = loadPackById(ROOT, flags.kit ?? "pale-glass"); if (r0.problems.length) { console.error(`style problems: ${r0.problems.join("; ")}`); process.exit(1); }
+      const res = designAndVerify({ script, voice, timings, pack: r0.pack, root: ROOT, overrides: flags.overrides ? readJson(flags.overrides).beats ?? readJson(flags.overrides) : {}, run: flags.run ?? "draft", scenes: flags.scenes ? String(flags.scenes).split(",") : undefined });
+      const rep = res.traceReport ?? res.report;
+      writeJson(flags.out, res.design); writeJson(flags.out.replace(/\.json$/, "") + ".report.json", { schema_version: "1.0", errors: res.errors, rounds: res.rounds, beats: rep });
+      const low = rep.filter((x) => x.confidence === "low");
+      console.log(`wrote ${flags.out}: ${rep.length} beats, ${res.errors.length} lint problems after ${res.rounds} repair rounds; modes ${[...new Set(rep.map((x) => x.mode))].join(", ")}; ${low.length} low-confidence beats (${low.map((x) => x.beat).join(" ") || "none"}); see the .report.json`);
+      if (res.errors.length) { res.errors.forEach((e) => console.error(`PROBLEM ${e}`)); process.exit(1); }
       break;
     }
     case "plan-compile": {

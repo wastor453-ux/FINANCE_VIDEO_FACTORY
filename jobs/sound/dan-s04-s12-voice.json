@@ -1,0 +1,90 @@
+{
+ "schema_version": "1.0",
+ "provider": "gemini-tts",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "en-us-enzo",
+ "style": "Maintain the exact American male voice identity and pitch without variation. Deliver with the casual, authoritative realism of a native American financial podcaster speaking one-on-one with a client. Use natural American inflections, unhurried measured pacing, and grounded, controlled expression.",
+ "temperature": 0.8,
+ "temperatureSent": true,
+ "mode": "per_scene",
+ "sampleRateHz": 24000,
+ "scenes": [
+  {
+   "sceneId": "S04",
+   "file": "S04.wav",
+   "style": "Native American financial podcaster and documentary narrator. Calm, measured, analytical clarity, objective.",
+   "durationMs": 45040,
+   "sha256": "dc196267cebecd778a817fd5ce026ab46fb8b941a6217d4d4c96cd627ea25290",
+   "startMs": 0
+  },
+  {
+   "sceneId": "S05",
+   "file": "S05.wav",
+   "style": "Native American financial podcaster and documentary narrator. Casual, authoritative, warm conversational delivery.",
+   "durationMs": 62960,
+   "sha256": "36d8b9678d9698c683f82d60f36a198915c7afef3c40d74a733befcc4f32d639",
+   "startMs": 45240
+  },
+  {
+   "sceneId": "S06",
+   "file": "S06.wav",
+   "style": "Native American financial podcaster and documentary narrator. Casual, authoritative, warm conversational delivery.",
+   "durationMs": 61200,
+   "sha256": "dfd2e6acd2b29ae15cb1969557c9ffcaaebe49083c72c33cd5a1c43ab7d9c902",
+   "startMs": 108400
+  },
+  {
+   "sceneId": "S07",
+   "file": "S07.wav",
+   "style": "Native American financial podcaster and documentary narrator. Casual, authoritative, warm conversational delivery.",
+   "durationMs": 44200,
+   "sha256": "6154ead793dc780596aa32eebeac6c295985e3ee28ae9bb70d13d83f1831915c",
+   "startMs": 169800
+  },
+  {
+   "sceneId": "S08",
+   "file": "S08.wav",
+   "style": "Native American financial podcaster and documentary narrator. Calm, measured, analytical clarity, objective.",
+   "durationMs": 65920,
+   "sha256": "a80b0522ea658dea1181a3fc57a3ef4940c554bbb9f1af67cb6407246738b1a8",
+   "startMs": 214200
+  },
+  {
+   "sceneId": "S09",
+   "file": "S09.wav",
+   "style": "Native American financial podcaster and documentary narrator. Casual, authoritative, warm conversational delivery.",
+   "durationMs": 47640,
+   "sha256": "680ca8c3e5a1c2c02b45e3641d31e3c85ab7582f3df9ae9abadb953759b2b57e",
+   "startMs": 280320
+  },
+  {
+   "sceneId": "S10",
+   "file": "S10.wav",
+   "style": "Native American financial podcaster and documentary narrator. Calm, direct, realistic cautionary tone.",
+   "durationMs": 67680,
+   "sha256": "be186acd102a26e9640759997533ab4bc961584c8023d59f091f063adf54d2ed",
+   "startMs": 328160
+  },
+  {
+   "sceneId": "S11",
+   "file": "S11.wav",
+   "style": "Native American financial podcaster and documentary narrator. Casual, authoritative, warm conversational delivery.",
+   "durationMs": 55120,
+   "sha256": "7ca85e821077a43557a5b768a16873ec48db8fdb500af6bc70fd9e8444737c19",
+   "startMs": 396040
+  },
+  {
+   "sceneId": "S12",
+   "file": "S12.wav",
+   "style": "Native American financial podcaster and documentary narrator. Reflective, warm, clear, closing delivery.",
+   "durationMs": 36240,
+   "sha256": "e871124bef48ca89382c23d782c5a8c5e8bbbc05ebb96d50287e35f34a6fc1a3",
+   "startMs": 451360
+  }
+ ],
+ "totalMs": 487600,
+ "approved": true,
+ "approvedBy": "owner",
+ "approvedAt": "2026-11-05T10:20:19.430Z",
+ "approvalNote": null
+}

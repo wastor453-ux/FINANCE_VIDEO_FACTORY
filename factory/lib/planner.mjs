@@ -85,6 +85,7 @@ export function compilePlan({ script, voice, timings, design, pack, recipes, sce
     for (const e of prev.bt.events) { if (e.holdUntilFrame === old) e.holdUntilFrame = ns; if (e.exitFrame === old) e.exitFrame = ns; if (e.endFrame > ns) e.endFrame = ns; }
     prev.bt.endFrame = ns; bt.startFrame = ns;
     for (const e of bt.events) if (e.recipe === "camera_push" && e.startFrame < ns) e.startFrame = ns;
+    bt.events = bt.events.filter((e) => !(e.recipe === "camera_push" && e.endFrame - e.startFrame < Math.round(recipes.recipes.camera_push.sec[0] * fps)));   // a push shortened below the minimum is dropped
     if (prev.sc !== sc) { prev.sc.endFrame = ns; sc.startFrame = ns; if (bt.transitionIn) { const d = bt.transitionIn.endFrame - bt.transitionIn.startFrame; bt.transitionIn = { ...bt.transitionIn, startFrame: ns, endFrame: ns + d }; } }
     notes.push(`${bt.id}: first element waits ${(gap / fps).toFixed(1)} s for its cue, so the cut was moved ${((ns - old) / fps).toFixed(1)} s later and ${prev.bt.id} stays up`);
   }

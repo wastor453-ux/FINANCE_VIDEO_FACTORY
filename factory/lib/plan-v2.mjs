@@ -164,7 +164,8 @@ export function lintPlanV2(plan, ctx) {
     const marks = [b.startFrame, ...starts.sort((p, q) => p - q), b.endFrame], cap = lim.maxSecBetweenEventStarts * fps;
     for (let i = 1; i < marks.length; i++) {
       const gap = marks[i] - marks[i - 1]; if (gap <= cap) continue;
-      const covered = cover.some(([s0, s1]) => s0 <= marks[i - 1] + 1 && s1 >= marks[i] - 1);
+      // with the life layer the camera, background and cards never stop (checked by the motion gate), so a long hold is allowed up to scene.life.limits.maxStaticSec of unchanged content
+      const life = pack.scene?.life, covered = cover.some(([s0, s1]) => s0 <= marks[i - 1] + 1 && s1 >= marks[i] - 1) || (life && gap <= life.limits.maxStaticSec * fps);
       if (!covered) (gap > cap * 1.6 ? E : W)(at(`${(gap / fps).toFixed(1)} s with no new event, camera move or ambient motion (frames ${marks[i - 1]}-${marks[i]})`));
     }
   }

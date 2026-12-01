@@ -2,6 +2,7 @@ import React from "react";
 import { useCurrentFrame } from "remotion";
 import { useLook, withAlpha } from "../style/StyleContext";
 import { Beat, appear, findEvent, unitParts } from "./common";
+import { localWindows, pick, windowP } from "../motion/cues.mjs";
 import { eased, countValue, formatNumber, decimalsOf, lerp } from "../motion/math.mjs";
 import { smoothPath } from "./KpiCard";
 import { strongestSeries } from "../motion/color.mjs";
@@ -19,7 +20,7 @@ export const HeroScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   const series: number[] | undefined = d.series;
   const stagger = Math.round(sc.staggerSec * fps);
   const step = (i: number) => eased(l.pack, up.ease, frame, up.startFrame + i * stagger, up.endFrame + i * stagger);
-  const settle = step(0), t = eased(l.pack, up.ease, frame, up.startFrame, up.endFrame);
+  const settle = step(0), t = windowP(l.pack, pick(localWindows(l.pack, beat, fps), "count"), frame);
   const pillP = appear(l, pill, frame), camP = cam ? eased(l.pack, cam.ease, frame, cam.startFrame, cam.endFrame) : 0;
   const exit = up.exitFrame === undefined ? 1 : 1 - eased(l.pack, "exit", frame, up.exitFrame - Math.round(l.pack.motion.durationSec.clean_wipe[0] * fps), up.exitFrame);
   const shown = `${prefix}${formatNumber(countValue(Number(d.value), t, dec), dec)}${suffix}`;
@@ -38,7 +39,7 @@ export const HeroScene: React.FC<{ beat: Beat }> = ({ beat }) => {
     const pts: [number, number][] = series.map((v, i) => [pad + (i / (series.length - 1)) * (W - 2 * pad), pad + (1 - (v - lo) / (hi - lo || 1)) * (H - 2 * pad)]);
     path = smoothPath(pts); last = pts[pts.length - 1]; area = `${path} L${last[0]} ${H} L${pts[0][0]} ${H} Z`;
   }
-  const drawn = eased(l.pack, up.ease, frame, up.startFrame + stagger, up.endFrame + stagger);
+  const drawn = windowP(l.pack, pick(localWindows(l.pack, beat, fps), "draw"), frame);
   const gid = `hs-${beat.id}`;
   // no series and not a percentage: nothing honest to chart, so the figure stands alone, centred; percentages get a ring gauge of that same value
   const variant: string = (beat as any).variant ?? (series ? "panel" : "number");

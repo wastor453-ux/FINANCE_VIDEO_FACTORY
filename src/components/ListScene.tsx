@@ -3,6 +3,7 @@ import { useCurrentFrame } from "remotion";
 import { useLook, withAlpha } from "../style/StyleContext";
 import { Beat, local } from "./common";
 import { Stage, useGlass, exitOf, SourceTile } from "./stage";
+import { localWindows, pick, windowP } from "../motion/cues.mjs";
 import { eased, lerp } from "../motion/math.mjs";
 import { textOn } from "../motion/color.mjs";
 import { findEvent } from "./common";
@@ -31,8 +32,7 @@ export const ListScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   const settle = eased(l.pack, build.ease, frame, first - Math.round(l.fps * 0.5), first + Math.round(l.fps * 0.1));
   const title = content.headline ?? beat.onScreenText[0];
   const titleP = eased(l.pack, "ease-out", frame, Math.max(0, first - Math.round(l.fps * 0.45)), first);
-  const dur = build.endFrame - build.startFrame, win = dur * 0.6, off = n > 1 ? (dur - win) / (n - 1) : 0;
-  const prog = (i: number) => perItem ? eased(l.pack, evs[i].ease, frame, evs[i].startFrame, evs[i].endFrame) : eased(l.pack, build.ease, frame, build.startFrame + i * off, build.startFrame + i * off + win);
+  const wins = localWindows(l.pack, beat, l.fps), prog = (i: number) => windowP(l.pack, pick(wins, "item", i), frame);
 
   let body: React.ReactNode;
   if (beat.mode === "action_checklist") {
