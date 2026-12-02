@@ -27,7 +27,7 @@ test("every kit passes the motion gate (speed limits and no dead stretches) on t
 
 test("the gate really catches a dead camera and a too-fast one", () => {
   const { pack } = loadPackById(ROOT, "pale-glass"), plan = planFor("pale-glass");
-  const dead = { ...pack.scene.life, panPx: 0, zoomMax: 0, rollDeg: 0, handheldPx: 0, handheldRollDeg: 0 };
+  const dead = { ...pack.scene.life, panPx: 0, zoomMax: 0, rollDeg: 0, handheldPx: 0, handheldRollDeg: 0, orbitPx: 0 };
   assert.ok(motionReport(plan, dead).problems.some((p) => p.startsWith("dead motion")));
   const fast = { ...pack.scene.life, amp: 1.5, panPx: 90, zoomMax: 0.08, rollDeg: 1.2 };
   assert.ok(motionReport(plan, fast).problems.length > 0);

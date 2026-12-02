@@ -21,11 +21,11 @@ export function buildCameraKeys(plan, life) {
 
 /** Speed limiter: if the seeded path would move faster than the pack limits (short beats, high amp), shrink the move size, never the timing. */
 function limitKeys(keys, life, fps) {
-  const L = life.limits, end = keys[keys.length - 1].f, hh = life.handheldPx * (life.amp ?? 1) * 0.9;
+  const L = life.limits, end = keys[keys.length - 1].f, hh = life.handheldPx * (life.amp ?? 1) * 0.9, os = orbitShape(life), orbitSpeed = os.R * os.w;   // the orbit uses part of the speed budget
   const rate = (get) => { let m = 0, p = get(0); for (let f = 1; f <= end; f++) { const v = get(f); m = Math.max(m, Math.abs(v - p) * fps); p = v; } return m; };
   const ch = (k) => (f) => hermite(keys, k, f);
   const pan = Math.max(rate(ch("x")), rate(ch("y"))), zoom = rate(ch("zoom")), roll = rate(ch("roll"));
-  const sp = Math.min(1, (L.maxPxPerSec * 0.8 - hh * 2.5) / Math.max(pan, 1e-6)), sz = Math.min(1, (L.maxZoomPerSec * 0.8) / Math.max(zoom, 1e-9)), sr = Math.min(1, (L.maxRollDegPerSec * 0.8) / Math.max(roll, 1e-9));
+  const sp = Math.min(1, (L.maxPxPerSec * 0.8 - hh * 2.5 - orbitSpeed) / Math.max(pan, 1e-6)), sz = Math.min(1, (L.maxZoomPerSec * 0.8) / Math.max(zoom, 1e-9)), sr = Math.min(1, (L.maxRollDegPerSec * 0.8) / Math.max(roll, 1e-9));
   return keys.map((k) => ({ ...k, x: k.x * sp, y: k.y * sp, zoom: 1 + (k.zoom - 1) * sz, roll: k.roll * sr }));
 }
 
@@ -39,12 +39,29 @@ function hermite(keys, key, f) {
   return (2 * u ** 3 - 3 * u ** 2 + 1) * k0[key] + (u ** 3 - 2 * u ** 2 + u) * m0 + (-2 * u ** 3 + 3 * u ** 2) * k1[key] + (u ** 3 - u ** 2) * m1;
 }
 
+/**
+ * Slow circular drift on top of the keyed path. The keyed path reverses direction at beat keys, and at a reversal it nearly stops; with long beats that
+ * becomes seconds of a frozen-looking frame. A circle never stops: its x and y speeds are 90 degrees apart, so the faster of the two is always at least
+ * speed/sqrt(2), whatever the keyed path is doing. Size comes from the pack's own motion gate (`limits.minPxPerSec`) unless the pack sets `orbitPx`
+ * (0 turns it off), so the camera can never be built to fail the gate it is checked by.
+ */
+function orbitShape(life) {
+  const L = life.limits ?? {}, w = (2 * Math.PI) / (life.orbitPeriodSec ?? 14), R = life.orbitPx ?? ((L.minPxPerSec ?? 0) * (life.orbitMargin ?? 2.2) * Math.SQRT2) / w;
+  return { w, R: R > 0 ? R * (life.amp ?? 1) : 0 };
+}
+export function orbitAt(t, life, seed = "") {
+  const { w, R } = orbitShape(life); if (!(R > 0)) return { x: 0, y: 0 };
+  const p = rng(hashStr(`orbit|${seed}`))() * 2 * Math.PI;
+  return { x: R * Math.cos(w * t + p), y: R * Math.sin(w * t + p) };
+}
+
 /** Camera state at an absolute frame: { x, y (px), zoom, roll (deg) } = path + handheld wobble (slow sines with periods that never line up). */
 export function cameraAt(frame, keys, life, fps = 30, seed = "") {
   const t = frame / fps, amp = life.amp ?? 1, ph = rng(hashStr(`hh|${seed}`));
   const wob = (period, p) => Math.sin((2 * Math.PI * t) / period + p * 6.2832);
   const hx = life.handheldPx * amp * (wob(7.3, ph()) + 0.6 * wob(3.1, ph())) / 1.6, hy = life.handheldPx * amp * (wob(9.1, ph()) + 0.6 * wob(4.3, ph())) / 1.6, hr = life.handheldRollDeg * amp * wob(11.7, ph());
-  return { x: hermite(keys, "x", frame) + hx, y: hermite(keys, "y", frame) + hy, zoom: hermite(keys, "zoom", frame), roll: hermite(keys, "roll", frame) + hr, ox: hermite(keys, "ox", frame), oy: hermite(keys, "oy", frame) };
+  const o = orbitAt(t, life, seed);
+  return { x: hermite(keys, "x", frame) + hx + o.x, y: hermite(keys, "y", frame) + hy + o.y, zoom: hermite(keys, "zoom", frame), roll: hermite(keys, "roll", frame) + hr, ox: hermite(keys, "ox", frame), oy: hermite(keys, "oy", frame) };
 }
 
 /** CSS transform for the beat layer (foreground, moves with the camera). */
