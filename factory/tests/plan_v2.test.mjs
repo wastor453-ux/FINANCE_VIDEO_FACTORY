@@ -19,7 +19,12 @@ const expectErr = (p, re, extra) => { const r = lint(p, extra); assert.ok(r.erro
 
 test("valid fixture passes schema and lint with no errors or warnings", () => {
   assert.deepEqual(validate(schema, base()), []);
-  const r = lint(base()); assert.deepEqual(r.errors, []); assert.deepEqual(r.warnings, []);
+  const r = lint(base()); assert.deepEqual(r.errors, []); assert.deepEqual(r.warnings.filter((w) => !/research/.test(w)), []);   // visual-quality gate warnings ("research ...") are covered below
+});
+test("visual-quality gate warns on a beat with nothing new for over 4 s and on too many words", () => {
+  const p = base(); p.scenes[0].beats[0].onScreenText = [Array(25).fill("word").join(" ")];
+  const r = lint(p); assert.ok(r.warnings.some((w) => /words on screen/.test(w)), JSON.stringify(r.warnings));
+  assert.ok(r.warnings.some((w) => /nothing new on screen/.test(w)));
 });
 test("every visual mode has a recipe entry, and every listed recipe exists", () => {
   for (const m of modes.modes) assert.ok(recipes.modes[m.id], `mode ${m.id} missing`);

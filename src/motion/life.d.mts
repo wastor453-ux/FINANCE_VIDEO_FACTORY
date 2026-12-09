@@ -7,3 +7,5 @@ export function motionReport(plan: any, life: any): { problems: string[]; stats:
 export function cameraOrigin(c: any): string;
 export function floatAt(frame: number, life: any, fps?: number, layer?: string): number;
 export function sheenAt(frame: number, life: any, fps?: number): { pos: number; alpha: number } | null;
+export function buildPlannedKeys(plan: any, life: any): any[];
+export function lockedShare(segs: any[]): number;

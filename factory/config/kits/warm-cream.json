@@ -147,6 +147,36 @@
       },
       "life": {
         "amp": 0.85
+      },
+      "atmosphere": {
+        "blurPx": 85,
+        "follow": 0.12,
+        "limits": {
+          "maxOpacity": 0.55,
+          "maxDriftPx": 120,
+          "minPeriodSec": 18,
+          "maxFollow": 0.3
+        },
+        "blooms": [
+          {
+            "role": "primary",
+            "xPct": 10,
+            "yPct": 8,
+            "radiusPx": 900,
+            "opacity": 0.2,
+            "driftPx": 55,
+            "periodSec": 29
+          },
+          {
+            "role": "cyan",
+            "xPct": 94,
+            "yPct": 96,
+            "radiusPx": 760,
+            "opacity": 0.2,
+            "driftPx": 50,
+            "periodSec": 35
+          }
+        ]
       }
     },
     "provenance": {

@@ -170,6 +170,17 @@ export function lintPlanV2(plan, ctx) {
     }
   }
 
+  // visual-quality gate (research pack, long-form thresholds). Warnings, reported to the owner with the plan.
+  {
+    const gateSec = lim.visualChangeSec ?? 4, maxWords = lim.maxWordsOnScreen ?? 18, modeCap = lim.maxModeShare ?? 0.5;
+    for (const { beat: b } of allBeats) {
+      const words = b.onScreenText.join(" ").trim().split(/\s+/).filter(Boolean).length + (b.content?.items ?? []).reduce((n, it) => n + it.label.trim().split(/\s+/).length, 0);
+      if (words > maxWords) W(`${b.id}: ${words} words on screen (research limit ${maxWords}); long-form viewers read at most this much per beat`);
+      const marks = [b.startFrame, ...b.events.filter((e) => e.role !== "ambient" && e.recipe !== "camera_push").map((e) => e.startFrame).sort((p, q) => p - q), b.endFrame];
+      for (let i = 1; i < marks.length; i++) if ((marks[i] - marks[i - 1]) / fps > gateSec) W(`${b.id}: nothing new on screen for ${((marks[i] - marks[i - 1]) / fps).toFixed(1)} s (research: change at least every ${gateSec} s)`);
+    }
+    if (allBeats.length >= 8) { const n = {}; allBeats.forEach((x) => { n[x.beat.mode] = (n[x.beat.mode] || 0) + 1; }); for (const [m, c] of Object.entries(n)) if (c / allBeats.length > modeCap) W(`visual mode "${m}" is ${Math.round((c / allBeats.length) * 100)}% of all beats (limit ${Math.round(modeCap * 100)}%); mix in other worlds`); }
+  }
   // anchors: share of low-confidence per scene
   for (const s of scenes) {
     const anchored = s.beats.flatMap((b) => b.events.filter((e) => e.anchor));

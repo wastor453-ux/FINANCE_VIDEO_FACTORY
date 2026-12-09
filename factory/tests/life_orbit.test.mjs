@@ -1,6 +1,6 @@
 import test from "node:test"; import assert from "node:assert/strict"; import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url";
 import { buildCameraKeys, cameraAt, motionReport, orbitAt } from "../../src/motion/life.mjs";
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."), life = JSON.parse(fs.readFileSync(path.join(ROOT, "config/styles/owner-pale-glass/style.json"), "utf8")).scene.life;
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."), life = JSON.parse(fs.readFileSync(path.join(ROOT, "config/styles/owner-pale-glass/style.json"), "utf8")).scene.life; life.mode = "continuous";
 const modes = ["hero_number", "annotation_callout", "action_checklist", "line_chart", "bar_chart", "process_flow"];
 const mkPlan = (seed, beatFrames) => { let f = 0; const beats = Array.from({ length: 24 }, (_, i) => { const b = { id: `S01B${i + 1}`, mode: modes[i % modes.length], startFrame: f, endFrame: f + beatFrames }; f += beatFrames; return b; }); return { fps: 30, seed, width: 1920, height: 1080, totalFrames: f, style: { packId: "owner-pale-glass" }, scenes: [{ id: "S01", beats }] }; };
 

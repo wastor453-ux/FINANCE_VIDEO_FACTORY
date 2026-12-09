@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
 import { StyleProvider } from "./style/StyleContext";
 import { BeatView } from "./components/BeatView";
+import { Atmosphere } from "./components/Atmosphere";
 import { eased } from "./motion/math.mjs";
 import { buildCameraKeys, cameraAt, cameraTransform, cameraOrigin, backgroundAt, backgroundTransform } from "./motion/life.mjs";
 import { extendBeat, transitionStyles } from "./motion/transition.mjs";
@@ -32,6 +33,7 @@ export const Video: React.FC<VideoProps> = ({ plan, pack, backgrounds }) => {
     <StyleProvider pack={pack} fps={plan.fps} width={plan.width}>
       <AbsoluteFill style={{ backgroundColor: pack.color.canvas, overflow: "hidden" }}>
         <AbsoluteFill style={{ backgroundImage: `url(${bgFor(plan.style.background)})`, backgroundSize: "cover", transform: backgroundTransform(bg) }} />
+        <Atmosphere frame={frame} cam={cam} seed={seed} width={plan.width} height={plan.height} />
         <AbsoluteFill style={{ transform: cameraTransform(cam), transformOrigin: cameraOrigin(cam) }}>
         {beats.map((b, i) => {
           const next = beats[i + 1], tin = tr(b), tout = next ? tr(next) : undefined;

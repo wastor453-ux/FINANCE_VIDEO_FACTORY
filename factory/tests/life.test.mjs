@@ -27,14 +27,14 @@ test("every kit passes the motion gate (speed limits and no dead stretches) on t
 
 test("the gate really catches a dead camera and a too-fast one", () => {
   const { pack } = loadPackById(ROOT, "pale-glass"), plan = planFor("pale-glass");
-  const dead = { ...pack.scene.life, panPx: 0, zoomMax: 0, rollDeg: 0, handheldPx: 0, handheldRollDeg: 0, orbitPx: 0 };
+  const dead = { ...pack.scene.life, mode: "continuous", panPx: 0, zoomMax: 0, rollDeg: 0, handheldPx: 0, handheldRollDeg: 0, orbitPx: 0 };
   assert.ok(motionReport(plan, dead).problems.some((p) => p.startsWith("dead motion")));
-  const fast = { ...pack.scene.life, amp: 1.5, panPx: 90, zoomMax: 0.08, rollDeg: 1.2 };
+  const fast = { ...pack.scene.life, mode: "continuous", amp: 1.5, panPx: 90, zoomMax: 0.08, rollDeg: 1.2 };
   assert.ok(motionReport(plan, fast).problems.length > 0);
 });
 
 test("background follows the camera slower than the foreground and stays over-scaled", () => {
-  const { pack } = loadPackById(ROOT, "pale-glass"), life = pack.scene.life, plan = planFor("pale-glass"), keys = buildCameraKeys(plan, life);
+  const { pack } = loadPackById(ROOT, "pale-glass"), life = { ...pack.scene.life, mode: "continuous" }, plan = planFor("pale-glass"), keys = buildCameraKeys(plan, life);
   for (let f = 0; f < plan.totalFrames; f += 7) { const c = cameraAt(f, keys, life, 30, "s"), bg = backgroundAt(f, c, life, 30, "s"); assert.ok(bg.scale >= 1.09); assert.ok(Math.abs(bg.x) <= life.bgDriftPx + life.panPx * life.bgFollow + 1); }
 });
 
@@ -58,7 +58,7 @@ test("no empty screens: a late first cue moves the cut, and the lint rejects a p
 
 test("camera origin follows the focus table and stays inside the frame; float and sheen stay within pack limits", async () => {
   const { floatAt, sheenAt, cameraOrigin } = await import("../../src/motion/life.mjs");
-  const { pack } = loadPackById(ROOT, "pale-glass"), life = pack.scene.life, plan = planFor("pale-glass"), keys = buildCameraKeys(plan, life);
+  const { pack } = loadPackById(ROOT, "pale-glass"), life = { ...pack.scene.life, mode: "continuous" }, plan = planFor("pale-glass"), keys = buildCameraKeys(plan, life);
   for (let f = 0; f < plan.totalFrames; f += 11) { const c = cameraAt(f, keys, life, 30, "s"); assert.ok(c.ox >= 30 && c.ox <= 70 && c.oy >= 30 && c.oy <= 70, cameraOrigin(c)); }
   let moved = 0; for (let f = 0; f < 600; f++) { const a = floatAt(f, life, 30, "front"); assert.ok(Math.abs(a) <= life.floatPx + 1e-9); moved += Math.abs(floatAt(f + 1, life, 30) - a); }
   assert.ok(moved > 3, "cards must actually float");

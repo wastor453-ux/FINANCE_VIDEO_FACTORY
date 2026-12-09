@@ -262,7 +262,13 @@
      120,
      0.28
     ]
-   ]
+   ],
+   "rim": {
+    "offsetPx": 2,
+    "alpha": 0.9,
+    "glowPx": 28,
+    "glowAlpha": 0.35
+   }
   },
   "limits": {
    "maxTiltDeg": 15,
@@ -303,7 +309,13 @@
     "maxAmp": 1.5,
     "maxEmptySec": 0.6,
     "maxFloatPx": 10,
-    "maxStaticSec": 14
+    "maxStaticSec": 14,
+    "minLockedShare": 0.7,
+    "planned": {
+     "maxPxPerSec": 340,
+     "maxZoomPerSec": 0.36,
+     "note": "Peak speed of a cubic-bezier(0.16,1,0.3,1) push (about 6x its average); the average stays under 0.05 zoom/s."
+    }
    },
    "floatPx": 5,
    "floatPeriodSec": 6.5,
@@ -349,7 +361,55 @@
      50,
      50
     ]
+   },
+   "mode": "planned",
+   "planned": {
+    "moveSec": 1.4,
+    "returnSec": 1.2,
+    "minGapSec": 2.0,
+    "pushZoom": 0.06,
+    "ambientScale": 0.5,
+    "note": "Research pack R-camera: locked by default, one meaning-driven push per beat with a calm pull-back, ambient wobble only."
    }
+  },
+  "atmosphere": {
+   "blurPx": 85,
+   "follow": 0.12,
+   "limits": {
+    "maxOpacity": 0.55,
+    "maxDriftPx": 120,
+    "minPeriodSec": 18,
+    "maxFollow": 0.3
+   },
+   "blooms": [
+    {
+     "role": "seriesFill0",
+     "xPct": 8,
+     "yPct": 6,
+     "radiusPx": 900,
+     "opacity": 0.34,
+     "driftPx": 70,
+     "periodSec": 26
+    },
+    {
+     "role": "lavender",
+     "xPct": 96,
+     "yPct": 98,
+     "radiusPx": 820,
+     "opacity": 0.24,
+     "driftPx": 60,
+     "periodSec": 31
+    },
+    {
+     "role": "cyan",
+     "xPct": 72,
+     "yPct": 14,
+     "radiusPx": 560,
+     "opacity": 0.16,
+     "driftPx": 45,
+     "periodSec": 37
+    }
+   ]
   }
  },
  "trustRules": {

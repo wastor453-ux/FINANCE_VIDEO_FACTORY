@@ -1,3 +1,4 @@
+import { bezier } from "./math.mjs";
 // "Life layer": one continuous virtual camera for the whole video (not per beat), plus slow background drift and a tiny handheld wobble.
 // Pure functions of (plan, pack.scene.life, frame): same input, same output. Every number comes from the style pack (`scene.life`); kits scale it with `amp`.
 const hashStr = (s) => { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
@@ -5,6 +6,7 @@ const rng = (seed) => () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t =
 
 /** Camera keys: one per beat (at its middle), plus the first and last frame. Push modes move in, overview modes pull back; direction and size are seeded per beat id. */
 export function buildCameraKeys(plan, life) {
+  if (life.mode === "planned") return buildPlannedKeys(plan, life);
   const beats = plan.scenes.flatMap((s) => s.beats), amp = life.amp ?? 1, keys = [];
   const total = plan.totalFrames ?? (beats.length ? beats[beats.length - 1].endFrame : 1);
   const push = new Set(life.pushModes ?? []);
@@ -60,6 +62,10 @@ export function cameraAt(frame, keys, life, fps = 30, seed = "") {
   const t = frame / fps, amp = life.amp ?? 1, ph = rng(hashStr(`hh|${seed}`));
   const wob = (period, p) => Math.sin((2 * Math.PI * t) / period + p * 6.2832);
   const hx = life.handheldPx * amp * (wob(7.3, ph()) + 0.6 * wob(3.1, ph())) / 1.6, hy = life.handheldPx * amp * (wob(9.1, ph()) + 0.6 * wob(4.3, ph())) / 1.6, hr = life.handheldRollDeg * amp * wob(11.7, ph());
+  if (life.mode === "planned") {
+    const k = life.planned.ambientScale, p = plannedAt(frame, keys);
+    return { x: hx * k, y: hy * k, zoom: p.zoom, roll: hr * k, ox: p.ox, oy: p.oy };
+  }
   const o = orbitAt(t, life, seed);
   return { x: hermite(keys, "x", frame) + hx + o.x, y: hermite(keys, "y", frame) + hy + o.y, zoom: hermite(keys, "zoom", frame), roll: hermite(keys, "roll", frame) + hr, ox: hermite(keys, "ox", frame), oy: hermite(keys, "oy", frame) };
 }
@@ -90,9 +96,14 @@ export function motionReport(plan, life) {
     const p = pos(f), c = cameraAt(f, keys, life, fps, seed); let v = 0; for (let i = 0; i < p.length; i++) v = Math.max(v, Math.abs(p[i] - prev[i])); v *= fps;
     maxV = Math.max(maxV, v); maxZ = Math.max(maxZ, Math.abs(c.zoom - pc.zoom) * fps); maxR = Math.max(maxR, Math.abs(c.roll - pc.roll) * fps); speeds.push(v); prev = p; pc = c;
   }
-  if (maxV > L.maxPxPerSec) problems.push(`camera too fast: ${maxV.toFixed(0)} px/s (limit ${L.maxPxPerSec})`);
-  if (maxZ > L.maxZoomPerSec) problems.push(`camera zoom too fast: ${maxZ.toFixed(3)}/s (limit ${L.maxZoomPerSec})`);
+  const LP = life.mode === "planned" ? { ...L, ...(L.planned ?? {}) } : L;   // planned moves are short eased pushes: their peak speed is higher than a drift's, so they have their own limits
+  if (maxV > LP.maxPxPerSec) problems.push(`camera too fast: ${maxV.toFixed(0)} px/s (limit ${LP.maxPxPerSec})`);
+  if (maxZ > LP.maxZoomPerSec) problems.push(`camera zoom too fast: ${maxZ.toFixed(3)}/s (limit ${LP.maxZoomPerSec})`);
   if (maxR > L.maxRollDegPerSec) problems.push(`camera roll too fast: ${maxR.toFixed(2)} deg/s (limit ${L.maxRollDegPerSec})`);
+  if (life.mode === "planned") {
+    const ls = lockedShare(keys); if (ls < L.minLockedShare) problems.push(`camera moves too often: locked only ${(ls * 100).toFixed(0)}% of the video (minimum ${(L.minLockedShare * 100).toFixed(0)}%)`);
+    return { problems, stats: { maxPxPerSec: +maxV.toFixed(1), maxZoomPerSec: +maxZ.toFixed(4), maxRollDegPerSec: +maxR.toFixed(3), lockedShare: +ls.toFixed(3) } };
+  }
   let worst = Infinity;
   for (let s = 0; s + win <= speeds.length; s += Math.round(fps / 2)) { let m = 0; for (let k = s; k < s + win; k++) m += speeds[k]; worst = Math.min(worst, m / win); }
   if (speeds.length >= win && worst < L.minPxPerSec) problems.push(`dead motion: average ${worst.toFixed(1)} px/s over ${L.deadWindowSec} s (minimum ${L.minPxPerSec})`);
@@ -109,3 +120,35 @@ export function sheenAt(frame, life, fps = 30) {
   const sh = life.sheen, t = frame / fps - sh.startSec; if (t < 0 || t > sh.durSec) return null;
   const u = t / sh.durSec, e = u * u * (3 - 2 * u); return { pos: 100 - 100 * e, alpha: sh.alpha * Math.sin(Math.PI * u) };
 }
+
+// ---- Planned camera (mode "planned") -----------------------------------------------------------------------------------------------------------
+// Research-pack rule: the camera is LOCKED by default and moves only for meaning. Each beat that carries a `camera_push` event gets one push toward its focus
+// point (cubic-bezier(0.16,1,0.3,1), 1.2-1.6 s) and one calm pull-back that finishes exactly at the beat's end. Everything else is locked, apart from a tiny
+// ambient wobble so the frame never looks frozen. Segments are plain data: [{ f0, f1, zoom, ox, oy, ease }]; state between segments is the previous target.
+const PLAN_EASE = { push: [0.16, 1, 0.3, 1], back: [0.65, 0, 0.35, 1] };
+export function buildPlannedKeys(plan, life) {
+  const P = life.planned, fps = plan.fps ?? 30, mv = Math.round(P.moveSec * fps), ret = Math.round(P.returnSec * fps), segs = [];
+  let rest = 1, minGap = Math.round(P.minGapSec * fps), lastEnd = -1e9, moved = 0;
+  const budget = 1 - (life.limits?.minLockedShare ?? 0.7) - 0.04;           // share of the video the camera may spend moving (with a safety margin below the gate)
+  for (const b of plan.scenes.flatMap((s) => s.beats)) {
+    const e = b.events.find((x) => x.recipe === "camera_push"); if (!e) continue;
+    const f0 = Math.max(e.startFrame, lastEnd + minGap), f1 = f0 + mv, b0 = b.endFrame - ret;
+    if (f1 > b0) continue;                                                  // not enough room for push + calm pull-back inside this beat: stay locked
+    if (moved + (f1 - f0) + ret > budget * b.endFrame) continue;           // cumulative budget: the camera moves only where it has "earned" it, so most of the video is locked
+    const zoom = 1 + (life.amp ?? 1) * P.pushZoom, [ox, oy] = life.focus?.[b.mode] ?? [50, 50];
+    segs.push({ f0, f1, zoom, ox, oy, ease: "push" }, { f0: b0, f1: b.endFrame, zoom: rest, ox, oy, ease: "back" }); lastEnd = b.endFrame; moved += (f1 - f0) + ret;
+  }
+  segs.planned = true; segs.total = plan.totalFrames ?? (plan.scenes.at(-1)?.endFrame ?? 1);
+  return segs;
+}
+function plannedAt(frame, segs) {
+  let zoom = 1, ox = 50, oy = 50;
+  for (const s of segs) {
+    if (frame < s.f0) break;
+    const u = frame >= s.f1 ? 1 : (frame - s.f0) / (s.f1 - s.f0), e = bezier(PLAN_EASE[s.ease])(u);
+    zoom = zoom + (s.zoom - zoom) * e; ox = s.ox; oy = s.oy;
+  }
+  return { zoom, ox, oy };
+}
+/** Share of the video (0..1) during which the planned camera is not moving. */
+export function lockedShare(segs) { let moving = 0; for (const s of segs) moving += s.f1 - s.f0; return 1 - moving / Math.max(1, segs.total); }

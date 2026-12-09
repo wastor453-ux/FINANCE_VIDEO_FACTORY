@@ -37,6 +37,36 @@
       },
       "life": {
         "amp": 0.7
+      },
+      "atmosphere": {
+        "blurPx": 85,
+        "follow": 0.12,
+        "limits": {
+          "maxOpacity": 0.55,
+          "maxDriftPx": 120,
+          "minPeriodSec": 18,
+          "maxFollow": 0.3
+        },
+        "blooms": [
+          {
+            "role": "seriesFill0",
+            "xPct": 50,
+            "yPct": 110,
+            "radiusPx": 1000,
+            "opacity": 0.22,
+            "driftPx": 40,
+            "periodSec": 32
+          },
+          {
+            "role": "lavender",
+            "xPct": 0,
+            "yPct": 0,
+            "radiusPx": 700,
+            "opacity": 0.14,
+            "driftPx": 40,
+            "periodSec": 27
+          }
+        ]
       }
     }
   },

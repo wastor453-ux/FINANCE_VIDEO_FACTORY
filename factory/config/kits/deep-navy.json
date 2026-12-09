@@ -145,6 +145,45 @@
       },
       "glass": {
         "radiusAtReference": 26
+      },
+      "atmosphere": {
+        "blurPx": 85,
+        "follow": 0.12,
+        "limits": {
+          "maxOpacity": 0.55,
+          "maxDriftPx": 120,
+          "minPeriodSec": 18,
+          "maxFollow": 0.3
+        },
+        "blooms": [
+          {
+            "role": "primary",
+            "xPct": 85,
+            "yPct": 10,
+            "radiusPx": 950,
+            "opacity": 0.4,
+            "driftPx": 60,
+            "periodSec": 28
+          },
+          {
+            "role": "cyan",
+            "xPct": 8,
+            "yPct": 100,
+            "radiusPx": 800,
+            "opacity": 0.22,
+            "driftPx": 50,
+            "periodSec": 33
+          },
+          {
+            "role": "lavender",
+            "xPct": 50,
+            "yPct": 50,
+            "radiusPx": 600,
+            "opacity": 0.1,
+            "driftPx": 40,
+            "periodSec": 41
+          }
+        ]
       }
     },
     "provenance": {

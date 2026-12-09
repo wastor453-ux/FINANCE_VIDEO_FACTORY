@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { contrast, luminance } from "./theme.mjs";
+import { checkAtmosphere } from "../../src/motion/atmosphere.mjs";
 
 const HEX = /^#[0-9A-Fa-f]{6}$/;
 
@@ -61,6 +62,13 @@ export function validateStylePack(pack, dir) {
       if (!(lf.bgScale >= 1 + (lf.bgDriftPx * (lf.amp ?? 1) + lf.panPx * lf.bgFollow * (lf.amp ?? 1)) / 960)) f.push("scene.life.bgScale too small: background edges would show");
     }
     if (!["on", "off"].includes(sn.sourceTag)) f.push("scene.sourceTag must be \"on\" or \"off\"");
+    for (const m of checkAtmosphere(sn.atmosphere)) f.push(m);
+    if (sn.life?.mode === "planned") {
+      const P = sn.life.planned;
+      if (!P || !(P.moveSec >= 1.2 && P.moveSec <= 1.6)) f.push("scene.life.planned.moveSec must be 1.2-1.6 s (research: camera moves take 1200-1600 ms)");
+      else if (!(P.pushZoom >= 0 && P.pushZoom <= L.maxPushScale && P.returnSec >= 1 && P.ambientScale >= 0 && P.ambientScale <= 1)) f.push("scene.life.planned: pushZoom must stay within the push limit, returnSec >= 1, ambientScale 0-1");
+      if (!(sn.life.limits?.minLockedShare >= 0.7)) f.push("scene.life.limits.minLockedShare must be at least 0.7 (camera locked at least 70% of the video)");
+    }
     if (!(sn.perspectivePx >= 1000)) f.push("scene perspective too strong (distortion)");
     if (!(sn.layerZ.back < 0 && sn.layerZ.main > sn.layerZ.back && sn.layerZ.near > sn.layerZ.main)) f.push("scene layers must be ordered back < main < near");
     if (!(sn.glass.radiusAtReference > 0 && sn.glass.shadow.length >= 2)) f.push("scene glass spec incomplete");
