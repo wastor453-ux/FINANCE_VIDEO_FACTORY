@@ -52,8 +52,8 @@ export const HeroScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   return (
     <div style={{ position: "absolute", inset: 0, overflow: "hidden", opacity: exit }}>
       {/* parallax background layers (far moves most) */}
-      <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.far * camP}px)`, background: `radial-gradient(ellipse 900px 700px at 8% 0%, ${withAlpha(S[0].fill, 0.3)}, transparent), radial-gradient(ellipse 800px 650px at 100% 100%, ${withAlpha(c.lavender, 0.2)}, transparent)` }} />
-      <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.mid * camP}px)`, background: `radial-gradient(circle 260px at 48% 22%, ${withAlpha(c.cyan, 0.14)}, transparent)` }} />
+      {!(sc.atmosphere) && <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.far * camP}px)`, background: `radial-gradient(ellipse 900px 700px at 8% 0%, ${withAlpha(S[0].fill, 0.3)}, transparent), radial-gradient(ellipse 800px 650px at 100% 100%, ${withAlpha(c.lavender, 0.2)}, transparent)` }} />}
+      {!(sc.atmosphere) && <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.mid * camP}px)`, background: `radial-gradient(circle 260px at 48% 22%, ${withAlpha(c.cyan, 0.14)}, transparent)` }} />}
       {series ? (
         <svg style={{ position: "absolute", left: px(640), top: px(520), opacity: 0.5, transform: `translateX(${sc.parallaxPx.mid * 1.6 * camP}px)`, filter: `blur(${px(6)}px)` }} width={px(1500)} height={px(520)} viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none">
           <path d={area} fill={S[0].fill} opacity={0.2} />

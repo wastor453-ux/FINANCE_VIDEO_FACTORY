@@ -24,10 +24,15 @@ export const LineScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   const exitFrame = line.exitFrame, exit = exitFrame === undefined ? 1 : 1 - eased(l.pack, "exit", frame, exitFrame - Math.round(l.pack.motion.durationSec.clean_wipe[0] * fps), exitFrame);
 
   const pillCol = strongestSeries(c), d0 = beat.data[0], { prefix, suffix } = unitParts(d0.unit);
-  const values = beat.data.map((d) => Number(d.value)), domain = lineDomain(values);
+  const values = beat.data.map((d) => Number(d.value));
+  // Optional comparison series (data[].compare + compareLabel): a calm neutral baseline line, with the gap to the hero line shaded. One accent, one baseline.
+  const cmp = beat.data.every((d: any) => typeof d.compare === "number") ? beat.data.map((d: any) => Number(d.compare)) : null, cmpLabel = (beat.data[beat.data.length - 1] as any).compareLabel as string | undefined;
+  const domain = lineDomain(cmp ? [...values, ...cmp] : values);
   const panel = { x: 150, y: 235, w: 1620, h: 640 }, box = { x: 130, y: 96, w: 1380, h: 424 };
   const pts = plotPoints(values, domain, box), path = smoothPath(pts), last = pts[pts.length - 1];
-  const area = `${path} L${last[0]} ${box.y + box.h} L${pts[0][0]} ${box.y + box.h} Z`;
+  const pts2 = cmp ? plotPoints(cmp, domain, box) : null, path2 = pts2 ? smoothPath(pts2) : "", last2 = pts2 ? pts2[pts2.length - 1] : [0, 0];
+  const area = pts2 ? `${path} ${smoothPath(pts2.slice().reverse()).replace(/^M/, "L")} Z` : `${path} L${last[0]} ${box.y + box.h} L${pts[0][0]} ${box.y + box.h} Z`;
+  const baseP = Math.min(1, axesP * 1.0);
   const gid = `ls-${beat.id}`, every = Math.ceil(beat.data.length / 6);
   const decLast = decimalsOf(values[values.length - 1]), lastText = `${prefix}${formatNumber(values[values.length - 1], decLast)}${suffix}`;
 
@@ -38,14 +43,14 @@ export const LineScene: React.FC<{ beat: Beat }> = ({ beat }) => {
 
   return (
     <div style={{ position: "absolute", inset: 0, overflow: "hidden", opacity: exit }}>
-      <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.far * camP}px)`, background: `radial-gradient(ellipse 900px 700px at 8% 0%, ${withAlpha(S[0].fill, 0.3)}, transparent), radial-gradient(ellipse 800px 650px at 100% 100%, ${withAlpha(c.lavender, 0.2)}, transparent)` }} />
-      <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.mid * camP}px)`, background: `radial-gradient(circle 260px at 70% 12%, ${withAlpha(c.cyan, 0.14)}, transparent)` }} />
+      {!(sc.atmosphere) && <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.far * camP}px)`, background: `radial-gradient(ellipse 900px 700px at 8% 0%, ${withAlpha(S[0].fill, 0.3)}, transparent), radial-gradient(ellipse 800px 650px at 100% 100%, ${withAlpha(c.lavender, 0.2)}, transparent)` }} />}
+      {!(sc.atmosphere) && <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.mid * camP}px)`, background: `radial-gradient(circle 260px at 70% 12%, ${withAlpha(c.cyan, 0.14)}, transparent)` }} />}
 
       {beat.onScreenText[0] ? <div style={{ position: "absolute", left: 150, top: 96, ...rise(0), fontFamily: l.font.display, fontWeight: 700, fontSize: l.size.title, letterSpacing: "-0.02em", color: c.ink, whiteSpace: "nowrap" }}>{beat.onScreenText[0]}</div> : null}
 
       <div style={{ position: "absolute", inset: 0, perspective: sc.perspectivePx, perspectiveOrigin: `${sc.perspectiveOriginPct[0]}% ${sc.perspectiveOriginPct[1]}%` }}>
         <div style={{ position: "absolute", inset: 0, transformStyle: "preserve-3d", transform: `scale(${1 + sc.cameraPushScale * camP}) rotateX(${sc.settleTiltDeg.x * tilt}deg) rotateY(${lerp(sc.entryTiltDegY * tilt, sc.settleTiltDeg.y * tilt, settle)}deg)` }}>
-          <div style={{ position: "absolute", left: panel.x + 40, top: panel.y - 30, width: panel.w, height: panel.h, ...glass, opacity: 0.5 * step(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+          <div style={{ position: "absolute", left: panel.x + 40, top: panel.y - 30, width: panel.w, height: panel.h, ...glass, opacity: (sc.ghostPanel ?? 0.5) * step(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
           <div style={{ position: "absolute", left: panel.x, top: panel.y, width: panel.w, height: panel.h, ...glass, transformStyle: "preserve-3d", ...rise(1), transform: `translateZ(${sc.layerZ.main}px) translate3d(0, ${lerp(36, 0, step(1))}px, 0)` }}>
             <div style={{ position: "absolute", left: 40, top: 26, fontFamily: l.font.body, fontWeight: 600, fontSize: l.size.caption, letterSpacing: "0.14em", textTransform: "uppercase", color: c.inkSecondary, opacity: axesP }}>{d0.unit}</div>
             <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={panel.w} height={panel.h} viewBox={`0 0 ${panel.w} ${panel.h}`}>
@@ -60,9 +65,11 @@ export const LineScene: React.FC<{ beat: Beat }> = ({ beat }) => {
                     <text x={box.x - 24} y={y + 10} textAnchor="end" fontFamily={l.font.body} fontWeight={500} fontSize={l.size.caption} fill={c.inkSecondary}>{compact(t)}</text></g>); })}
                 {beat.data.map((d, i) => (i % every === 0 && (beat.data.length - 1 - i === 0 || beat.data.length - 1 - i > every / 2)) || i === beat.data.length - 1 ? <text key={i} x={pts[i][0]} y={box.y + box.h + 56} textAnchor="middle" fontFamily={l.font.body} fontWeight={500} fontSize={l.size.caption} fill={c.inkSecondary}>{d.label}</text> : null)}
               </g>
+              {pts2 ? <path d={path2} fill="none" stroke={S[4].stroke} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" opacity={0.85} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - baseP} /> : null}
               <path d={area} fill={`url(#${gid})`} mask={`url(#${gid}-m)`} />
               <path d={path} fill="none" stroke={S[0].fill} strokeWidth={12} opacity={0.3} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - drawn} strokeLinecap="round" />
               <path d={path} fill="none" stroke={S[0].stroke} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - drawn} />
+              {pts2 && cmpLabel ? <text x={last2[0] + 22} y={last2[1] + 10} fontFamily={l.font.body} fontWeight={600} fontSize={l.size.caption} fill={S[4].text} opacity={baseP}>{cmpLabel}</text> : null}
               <g opacity={drawn > 0.98 ? 1 : 0}><circle cx={last[0]} cy={last[1]} r={24} fill={S[0].fill} opacity={0.25} /><circle cx={last[0]} cy={last[1]} r={10} fill={S[0].stroke} stroke={c.surface} strokeWidth={4} /></g>
             </svg>
             <div style={{ position: "absolute", left: last[0], top: last[1] - 92, opacity: pillP, transform: `translate3d(-50%, ${lerp(10, 0, pillP)}px, 0)`, padding: "12px 30px", borderRadius: 999, background: pillCol.fill, color: textOn(pillCol.fill, c), fontFamily: l.font.display, fontWeight: 700, fontSize: l.size.subtitle * 0.8, whiteSpace: "nowrap", boxShadow: `0 14px 30px -10px ${withAlpha(pillCol.fill, 0.5)}` }}>{lastText}</div>

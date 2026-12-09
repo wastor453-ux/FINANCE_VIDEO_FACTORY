@@ -235,7 +235,7 @@
    "tile": 110,
    "near": 150
   },
-  "cameraPushScale": 0.05,
+  "cameraPushScale": 0,
   "parallaxPx": {
    "far": -70,
    "mid": -35
@@ -279,7 +279,7 @@
   },
   "staggerSec": 0.08,
   "maxStaggerSec": 0.15,
-  "chartTiltScale": 0.5,
+  "chartTiltScale": 0,
   "sourceTag": "off",
   "sourceTagNote": "on = a 'Source: ..., year' tile under charts and figures; off = no tile (sources go to the video description). Per data point: showSource true/false overrides.",
   "life": {
@@ -410,7 +410,9 @@
      "periodSec": 37
     }
    ]
-  }
+  },
+  "ghostPanel": 0,
+  "barColoring": "hero"
  },
  "trustRules": {
   "source": "Graph Atlas, Story System and Motion Grammar boards",

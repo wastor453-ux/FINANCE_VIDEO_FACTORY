@@ -33,6 +33,9 @@ export const BarScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   const wins = localWindows(l.pack, beat, fps), prog = (i: number) => windowP(l.pack, pick(wins, "bar", i), frame);
   const yOf = (v: number) => box.y + (1 - (v - domain.lo) / (domain.hi - domain.lo)) * box.h;
   const radius = Math.min(18, slots[0].w * 0.16);
+  // Hero colouring (research: one accent that means something): the marked bar (data[].hero) or else the largest bar takes the brand accent, every other bar is calm neutral.
+  const heroIdx = beat.data.some((d: any) => d.hero) ? beat.data.findIndex((d: any) => d.hero) : values.indexOf(Math.max(...values));
+  const colorOf = (i: number) => (sc.barColoring === "hero" ? (i === heroIdx ? S[0] : S[4]) : S[i % S.length]);
 
   const shadow = sc.glass.shadow.map(([x, y, b, o]: number[]) => `${x}px ${y}px ${b}px ${withAlpha(strongestSeries(c).fill, o)}`).join(",") + `, inset 0 1px 0 ${c.surface}`;
   const glass: React.CSSProperties = { background: `linear-gradient(145deg, ${withAlpha(c.surface, 0.94)}, ${withAlpha(c.surface, 0.7)})`, border: `${sc.glass.borderPx}px solid ${withAlpha(c.surface, 0.95)}`, borderRadius: l.px(sc.glass.radiusAtReference), boxShadow: shadow };
@@ -41,18 +44,18 @@ export const BarScene: React.FC<{ beat: Beat }> = ({ beat }) => {
 
   return (
     <div style={{ position: "absolute", inset: 0, overflow: "hidden", opacity: exit }}>
-      <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.far * camP}px)`, background: `radial-gradient(ellipse 900px 700px at 8% 0%, ${withAlpha(S[0].fill, 0.3)}, transparent), radial-gradient(ellipse 800px 650px at 100% 100%, ${withAlpha(c.lavender, 0.2)}, transparent)` }} />
-      <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.mid * camP}px)`, background: `radial-gradient(circle 260px at 70% 12%, ${withAlpha(c.cyan, 0.14)}, transparent)` }} />
+      {!(sc.atmosphere) && <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.far * camP}px)`, background: `radial-gradient(ellipse 900px 700px at 8% 0%, ${withAlpha(S[0].fill, 0.3)}, transparent), radial-gradient(ellipse 800px 650px at 100% 100%, ${withAlpha(c.lavender, 0.2)}, transparent)` }} />}
+      {!(sc.atmosphere) && <div style={{ position: "absolute", top: 0, bottom: 0, left: -160, right: -160, transform: `translateX(${sc.parallaxPx.mid * camP}px)`, background: `radial-gradient(circle 260px at 70% 12%, ${withAlpha(c.cyan, 0.14)}, transparent)` }} />}
       {beat.onScreenText[0] ? <div style={{ position: "absolute", left: 150, top: 96, ...rr(0), fontFamily: l.font.display, fontWeight: 700, fontSize: l.size.title, letterSpacing: "-0.02em", color: c.ink, whiteSpace: "nowrap" }}>{beat.onScreenText[0]}</div> : null}
 
       <div style={{ position: "absolute", inset: 0, perspective: sc.perspectivePx, perspectiveOrigin: `${sc.perspectiveOriginPct[0]}% ${sc.perspectiveOriginPct[1]}%` }}>
         <div style={{ position: "absolute", inset: 0, transformStyle: "preserve-3d", transform: `scale(${1 + sc.cameraPushScale * camP}) rotateX(${sc.settleTiltDeg.x * tilt}deg) rotateY(${lerp(sc.entryTiltDegY * tilt, sc.settleTiltDeg.y * tilt, settle)}deg)` }}>
-          <div style={{ position: "absolute", left: panel.x + 40, top: panel.y - 30, width: panel.w, height: panel.h, ...glass, opacity: 0.5 * step(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+          <div style={{ position: "absolute", left: panel.x + 40, top: panel.y - 30, width: panel.w, height: panel.h, ...glass, opacity: (sc.ghostPanel ?? 0.5) * step(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
           <div style={{ position: "absolute", left: panel.x, top: panel.y, width: panel.w, height: panel.h, ...glass, opacity: step(1) * exit, transform: `translateZ(${sc.layerZ.main}px) translate3d(0, ${lerp(36, 0, step(1))}px, 0)` }}>
             <div style={{ position: "absolute", left: 40, top: 26, fontFamily: l.font.body, fontWeight: 600, fontSize: l.size.caption, letterSpacing: "0.14em", textTransform: "uppercase", color: c.inkSecondary, opacity: axesP }}>{d0.unit}</div>
             <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={panel.w} height={panel.h} viewBox={`0 0 ${panel.w} ${panel.h}`}>
               <defs>
-                {beat.data.map((_, i) => { const s = S[i % S.length]; return <linearGradient key={i} id={`${gid}-${i}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={s.fill} /><stop offset="1" stopColor={s.stroke} stopOpacity={0.9} /></linearGradient>; })}
+                {beat.data.map((_, i) => { const s = colorOf(i); return <linearGradient key={i} id={`${gid}-${i}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={s.fill} /><stop offset="1" stopColor={s.stroke} stopOpacity={0.9} /></linearGradient>; })}
               </defs>
               <g opacity={axesP}>
                 {domain.ticks.map((t: number) => { const y = yOf(t); return (

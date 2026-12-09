@@ -38,7 +38,7 @@ export const ListScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   if (beat.mode === "action_checklist") {
     const panel = { x: 150, y: 300, w: 1620 }, rowH = Math.min(150, 560 / n), h = 70 + n * rowH, fs = n <= 3 ? l.size.subtitle : l.size.subtitle - 8;
     body = (<>
-      <div style={{ position: "absolute", left: panel.x + 40, top: panel.y - 26, width: panel.w, height: h, ...glass, opacity: 0.5 * prog(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+      <div style={{ position: "absolute", left: panel.x + 40, top: panel.y - 26, width: panel.w, height: h, ...glass, opacity: (sc.ghostPanel ?? 0.5) * prog(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
       <div style={{ position: "absolute", left: panel.x, top: panel.y, width: panel.w, height: h, ...solid, opacity: Math.min(1, prog(0) * 3) * exit, transform: `translateZ(${sc.layerZ.main}px)` }}>
         {items.map((it, i) => {
           const p = prog(i), ck = Math.max(0, (p - 0.35) / 0.65), col = S[i % S.length], top = 35 + i * rowH;
@@ -80,7 +80,7 @@ export const ListScene: React.FC<{ beat: Beat }> = ({ beat }) => {
         const p = prog(i), col = S[i % S.length], tone = it.tone ?? "watch", cx = area.x + (i % cols) * (cw + gap), cy = area.y + Math.floor(i / cols) * (ch + gap);
         return (
           <React.Fragment key={i}>
-            <div style={{ position: "absolute", left: cx + 24, top: cy - 18, width: cw, height: ch, ...glass, opacity: 0.45 * p * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+            <div style={{ position: "absolute", left: cx + 24, top: cy - 18, width: cw, height: ch, ...glass, opacity: (sc.ghostPanel ?? 0.45) * p * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
             <div style={{ position: "absolute", left: cx, top: cy, width: cw, height: ch, ...solid, padding: "36px 40px", display: "flex", flexDirection: "column", justifyContent: "space-between", opacity: p * exit, transform: `translateZ(${sc.layerZ.main + (i % 2) * 30}px) translate3d(0, ${lerp(48, 0, p)}px, 0)` }}>
               {icon(tone, col, p)}
               <div>

@@ -72,3 +72,17 @@ test("camera_push events are positioned by the planner on beats long enough for 
     assert.deepEqual(problems, [], k.id);
   }
 });
+
+import fs from "node:fs";
+test("flat chart world: no tilt, no ghost panel, hero bar colouring, and the scene components honour them", () => {
+  const { pack } = loadPackById(ROOT, "pale-glass"), sc = pack.scene;
+  assert.equal(sc.chartTiltScale, 0); assert.equal(sc.cameraPushScale, 0); assert.equal(sc.ghostPanel, 0); assert.equal(sc.barColoring, "hero");
+  const src = (f) => fs.readFileSync(path.join(ROOT, "..", "src/components", f), "utf8");
+  for (const f of ["LineScene.tsx", "BarScene.tsx", "ListScene.tsx", "DiagramScene.tsx"]) assert.match(src(f), /sc\.ghostPanel \?\?/, f);
+  for (const f of ["LineScene.tsx", "BarScene.tsx", "HeroScene.tsx", "stage.tsx"]) assert.match(src(f), /!\(sc\.atmosphere\)/, `${f} must not paint its own glow when the atmosphere layer exists`);
+  assert.match(src("BarScene.tsx"), /barColoring === "hero"/);
+});
+test("comparison series is part of the plan schema (data[].compare + compareLabel)", async () => {
+  const schema = JSON.parse(fs.readFileSync(path.join(ROOT, "schemas/scene_plan_v2.schema.json"), "utf8"));
+  const dp = schema.definitions.dataPoint.properties; assert.equal(dp.compare.type, "number"); assert.equal(dp.compareLabel.type, "string");
+});

@@ -384,6 +384,13 @@
             "type": "number"
           }
         },
+        "compare": {
+          "type": "number"
+        },
+        "compareLabel": {
+          "type": "string",
+          "minLength": 1
+        },
         "claimId": {
           "type": "string",
           "minLength": 1

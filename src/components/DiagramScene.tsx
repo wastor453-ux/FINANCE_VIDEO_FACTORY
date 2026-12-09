@@ -75,7 +75,7 @@ export const DiagramScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   if (beat.mode === "process_flow" && variant === "vertical") {
     const gy = 22, rh = Math.min(150, (560 - (n - 1) * gy) / n), H = n * rh + (n - 1) * gy, top = 330 + (560 - H) / 2, railX = 250, cx = 360, cw = 1300, fs = rh >= 140 ? l.size.subtitle : l.size.body + 2, showSub = rh >= 120, cy = (i: number) => top + i * (rh + gy) + rh / 2;
     body = (<>
-      <div style={{ position: "absolute", left: cx + 36, top: top - 24, width: cw, height: H + 48, ...glass, opacity: 0.45 * nodeP(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+      <div style={{ position: "absolute", left: cx + 36, top: top - 24, width: cw, height: H + 48, ...glass, opacity: (sc.ghostPanel ?? 0.45) * nodeP(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
       {items.map((it, i) => { const p = nodeP(i); return (
         <div key={i} style={{ position: "absolute", left: cx, top: top + i * (rh + gy), width: cw, height: rh, ...solid, padding: "0 48px", opacity: p * exit, transform: `translateZ(${sc.layerZ.main + (i % 2) * 24}px) translate3d(${lerp(70, 0, p)}px, 0, 0)`, display: "flex", flexDirection: "column", justifyContent: "center", gap: 6 }}>
           <div style={{ fontFamily: l.font.display, fontWeight: 700, fontSize: fs, lineHeight: 1.12, letterSpacing: "-0.01em", color: c.ink }}>{it.label}</div>
@@ -104,7 +104,7 @@ export const DiagramScene: React.FC<{ beat: Beat }> = ({ beat }) => {
   } else if (beat.mode === "process_flow") {
     const gap = 120, area = { x: 150, y: 340, w: 1620 }, cw = (area.w - gap * (n - 1)) / n, ch = 360, fs = n <= 3 ? l.size.subtitle + 8 : n === 4 ? l.size.subtitle : l.size.body + 4;
     body = (<>
-      <div style={{ position: "absolute", left: area.x + 36, top: area.y - 24, width: area.w, height: ch + 60, ...glass, opacity: 0.45 * nodeP(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+      <div style={{ position: "absolute", left: area.x + 36, top: area.y - 24, width: area.w, height: ch + 60, ...glass, opacity: (sc.ghostPanel ?? 0.45) * nodeP(0) * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
       {items.map((it, i) => { const p = nodeP(i), x = area.x + i * (cw + gap); return (
         <div key={i} style={{ position: "absolute", left: x, top: area.y, width: cw, height: ch, ...solid, padding: "40px 36px", justifyContent: "space-between", opacity: p * exit, transform: `translateZ(${sc.layerZ.main + (i % 2) * 30}px) translate3d(0, ${lerp(44, 0, p)}px, 0)`, display: "flex", flexDirection: "column", gap: 22 }}>
           {chip(i, 80, p)}
@@ -120,7 +120,7 @@ export const DiagramScene: React.FC<{ beat: Beat }> = ({ beat }) => {
     const ch = Math.min(170, (520 - (k - 1) * 28) / k), top0 = 330 + (520 - (k * ch + (k - 1) * 28)) / 2, cw = 640, ex = 1060, ew = 700, eh = 420, ey = 330 + (520 - eh) / 2;
     const pe = prog(n - 1);  // arrows converge as the effect card arrives
     body = (<>
-      <div style={{ position: "absolute", left: ex + 36, top: ey - 22, width: ew, height: eh + 40, ...glass, opacity: 0.45 * pe * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+      <div style={{ position: "absolute", left: ex + 36, top: ey - 22, width: ew, height: eh + 40, ...glass, opacity: (sc.ghostPanel ?? 0.45) * pe * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
       {causes.map((it, i) => { const p = prog(i); return (
         <div key={i} style={{ position: "absolute", left: 150, top: top0 + i * (ch + 28), width: cw, height: ch, ...solid, padding: "0 34px", opacity: p * exit, transform: `translateZ(${sc.layerZ.main}px) translate3d(${lerp(-50, 0, p)}px, 0, 0)`, display: "flex", alignItems: "center", gap: 24 }}>
           {chip(i, 68, p)}<div style={{ fontFamily: l.font.display, fontWeight: 700, fontSize: l.size.subtitle - 4, lineHeight: 1.12, color: c.ink }}>{it.label}</div>
@@ -151,7 +151,7 @@ export const DiagramScene: React.FC<{ beat: Beat }> = ({ beat }) => {
       </div>
     </>);
     else body = (<>
-      <div style={{ position: "absolute", left: 230 + 40, top: 330 - 30, width: 1460, height: 520, ...glass, opacity: 0.45 * p * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
+      <div style={{ position: "absolute", left: 230 + 40, top: 330 - 30, width: 1460, height: 520, ...glass, opacity: (sc.ghostPanel ?? 0.45) * p * exit, transform: `translateZ(${sc.layerZ.back}px) rotateZ(1.2deg)` }} />
       <div style={{ position: "absolute", left: 230, top: 330, width: 1460, height: 520, ...solid, padding: "0 90px", opacity: p * exit, transform: `translateZ(${sc.layerZ.main}px) translate3d(0, ${lerp(44, 0, p)}px, 0)`, display: "flex", alignItems: "center" }}>
         <div style={{ position: "absolute", left: 40, top: 36, fontFamily: l.font.display, fontWeight: 700, fontSize: 150, lineHeight: 1, color: withAlpha(S[0].fill, 0.35) }}>“</div>
         <div style={{ fontFamily: l.font.display, fontWeight: 700, fontSize: fit, lineHeight: 1.16, letterSpacing: "-0.02em", color: c.ink }}>
